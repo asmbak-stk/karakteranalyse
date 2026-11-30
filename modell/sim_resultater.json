@@ -1,0 +1,29 @@
+{
+  "n_simuleringer": 20000,
+  "seed": 42,
+  "uten_tilfeldigheter_5_9": {
+    "snitt": 5.91,
+    "poeng": 63.1
+  },
+  "kurve_medisin_pst": {
+    "5.5": 1.2,
+    "5.6": 4.8,
+    "5.7": 13.9,
+    "5.8": 30.2,
+    "5.9": 52.4,
+    "6.0": 73.6,
+    "6.1": 88.1,
+    "6.2": 95.8
+  },
+  "fem_8_slaar_seks_0_pst": 15.1,
+  "fem_8_slaar_seks_0_halvert_laerer_skole_pst": 12.1,
+  "streng_vs_snill_skole_5_9_pst": {
+    "streng": 18.6,
+    "snill": 81
+  },
+  "gruppert_spenn_p5_p95_poeng": {
+    "standpunkt_laerer_og_skole": 2.6,
+    "eksamen_samlet": 1.7,
+    "trekk_alene": 0.5
+  }
+}

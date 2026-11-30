@@ -1,0 +1,100 @@
+---
+title: "Blant de beste avgjør flaksen"
+subtitle: "En empirisk og simuleringsbasert undersøkelse av karakterstøy, standpunktpraksis og opptak til prestisjestudier"
+date: 2026-11-28
+format:
+  html: default
+  typst:
+    toc: true
+    number-sections: true
+---
+
+> **Sammendrag:** Ved å kombinere åpne karakterdata fra Utdanningsdirektoratet (380 videregående skoler, 2014–2026) og DBH med en Monte Carlo-simulering (20 000 gjennomkjøringer per nivå), kvantifiserer dette notatet hvor mye ikke-kompetansebasert variasjon betyr ved opptak til medisin ved NTNU (førstegangskvoten, 61,0–62,5 skolepoeng). For en elev med et underliggende nivå som uten vurderingsstøy gir 6 i samtlige 18 standpunktfag (5,91 i snitt; 63,1 skolepoeng), faller opptakssjansen til 52 % under realistisk støy. Hovedkilden er standpunktvurdering (skole og lærere, samlet P5–P95-spenn 2,6 skolepoeng), ikke eksamen (1,7–1,8 skolepoeng). På tvers av 380 skoler skiller en streng skole (10. persentil) og en snill skole (90. persentil) mellom 19 % og 81 % opptakssjanse for samme elev.
+
+---
+
+## 1. Problemstilling
+
+Hvert år søker over seks hundre ungdommer medisin ved NTNU som førstevalg, og rundt hundre og femti får plass. Blant dem som kommer inn og dem som ender på venteliste, finnes det elever som i praksis har samme faglige kompetanse og innsats gjennom tre år på videregående.
+
+Formålet med denne undersøkelsen er å tallfeste hvor stor rolle ikke-faglige tilfeldigheter spiller helt øverst på karakterskalaen – og å sammenligne betydningen av eksamen med betydningen av standpunktvurdering (skole og lærere).
+
+## 2. Simuleringen: én elev, 20 000 ganger
+
+I simuleringen ([kjørbar her](simulator.qmd), kildekode i `modell/3_modell_sim.js`) gjennomfører én og samme elev videregående skole 20 000 ganger med identisk faglig kompetanse og innsats. Bare seks eksterne faktorer varierer mellom forsøkene:
+
+1. Hvilke eksamener eleven trekkes ut i, og om de er skriftlige eller muntlige
+2. Hvilke sensorer som vurderer besvarelsen
+3. Vanskelighetsgraden i årets oppgavesett
+4. Dagsformen på eksamensdagen
+5. Hvilke faglærere eleven får i standpunkt
+6. Hvor strengt eller snilt skolen setter standpunktkarakterer (samt avsmitting til muntlig eksamen)
+
+Alle poengtall i simuleringen gjelder **kvoten for førstegangsvitnemål** under dagens regler (snitt × 10 + 4 realfagspoeng for studiespesialisering med R1, R2, Fysikk 1 og 2, Kjemi 1 og 2; 18 standpunktkarakterer inkludert kroppsøving + 5–6 eksamener). Fra opptaket i 2028 halveres realfagspoengene, slik at grensene trolig faller med rundt to poeng – mens karaktersnittet som kreves, og dermed effekten av flaks, endres lite. Opptaksgrensen trekkes likt blant NTNU medisin Trondheim 2020–2025: 62,0 · 62,0 · 62,5 · 61,9 · 61,6 · 61,0.
+
+## 3. Helt i toppen blir det nesten myntkast
+
+Ta en helt jevn elev med underliggende nivå 5,9 (kompetanse på karakterskalaen før avrunding og støy). Uten noen tilfeldigheter, og med et fast, typisk eksamenstrekk, får eleven 6 i samtlige 18 standpunktfag, et samlet snitt på **5,91** og **63,1 skolepoeng** – over inntaksgrensen til NTNU medisin hvert eneste år i perioden. Med realistisk vurderingsstøy kommer den samme eleven likevel inn i bare rundt halvparten (**52 %**) av simuleringene.
+
+| Underliggende nivå | Opptakssjanse NTNU medisin |
+|---:|---:|
+| 5,5 | 1 % |
+| 5,6 | 5 % |
+| 5,7 | 14 % |
+| 5,8 | 30 % |
+| **5,9** | **52 %** |
+| 6,0 | 74 % |
+| 6,1 | 88 % |
+| 6,2 | 96 % |
+
+*Kilde: Egen Monte Carlo-simulering (20 000 forsøk per nivå, `modell/reproduser_simulering.js`).*
+
+Årsaken er takeffekten ved karakteren 6. For en elev rundt 4 i snitt jevner tilfeldig flaks og uflaks seg stort sett ut over rundt 23 karakterer. Når en elev allerede ligger på 6 i alle standpunktfag, kan en snill lærer ikke gi 7, mens en streng lærer kan trekke karakteren ned til 5.
+
+Hele overgangen fra «nesten umulig» (1 % ved 5,5) til «nesten sikkert» (96 % ved 6,2) skjer innenfor 0,7 karakterpoeng. Innenfor dette beltet slår en elev på nivå 5,8 en elev på 6,0 i **15 %** (rundt én av sju) av simuleringene.
+
+Opptakstallene fra DBH (tabell 571) viser trengselen i toppen: i 2025 hadde 634 søkere medisin ved NTNU som førstevalg, og 158 møtte til studiestart. Samlet for begge kvoter hadde de som møtte **5,73** i karaktersnitt fra videregående (trukket noe ned av ordinær kvote med tilleggspoeng; i førstegangskvoten krever grensene 61,0–62,5 et snitt på minst 5,70–5,85 med fulle realfagspoeng). Hvor mange av de avviste som lå like under grensen, viser ikke de åpne tallene. Lignende trengsel finnes ved [psykologi profesjon ved UiO](https://utdanning.no/utdanning/uio.no/profesjonsstudiet_i_psykologi) (rundt 56 poeng i førstegangskvoten i 2025) og [NHH BEDS](https://www.nhh.no/nhh-bulletin/artikkelarkiv/2025/juli/rekordhoye-poenggrenser-for-nhh-studier/) (59,2).
+
+## 4. Lotteriet i klasserommet
+
+Skriftlig eksamen har veldokumentert sensorstøy: i norsk hovedmål gir de to sensorene samme foreløpige karakter i bare 42,7 % av besvarelsene før fellessensur, mot 72–77 % i Kjemi 2 og Matematikk R1 (Björnsson & Skar, 2021).
+
+Likevel dominerer standpunktvurderingen. Rundt tre av fire karakterer på vitnemålet settes av elevens egne lærere. Egen analyse av Udirs åpne skolenivådata for 380 videregående skoler over fire skoleår (2022–23 til 2025–26, 14 021 skole–fag–år-observasjoner) viser varige forskjeller i avviket mellom standpunkt og skriftlig eksamen relativt til landssnittet:
+
+- **Fagmiljø betyr mer enn skole som helhet:** Den varige `skole × fag`-komponenten har standardavvik **0,27** (korrelasjon 0,33 mellom år), hvorav **0,23** er fagspesifikt og **0,13** er felles på tvers av ulike fag i ulike år på samme skole. Skolefelles komponent samsvarer godt med SSBs tall fra ungdomsskolen (Galloway mfl., 2011). Over et 9-årsperspektiv (2015–2026) faller korrelasjonen i skolens samlede avvik fra **0,59** (1 års avstand) til **0,30–0,34** (8–11 års avstand).
+- **Skoleeffekten alene gir store utslag i toppen:** For eksempeleleven (nivå 5,9) gir en streng skole (−1,28 SD) rundt **19 %** sjanse for medisin, mot **81 %** på en tilsvarende snill skole (+1,28 SD).
+- **Standpunkt veier tyngre enn hele eksamen:** Fordi norske data stopper på skolenivå, er lærerparameteren (SD = 0,30 per fag) kalibrert mot både den norske `skole × fag`-variasjonen (nedre grense, siden skolenivå jevner ut flere lærere) og et fransk eksperiment med 1 644 lærere (Dagorn, Parkes & Prati, 2026). Med dette anslaget gir standpunkt samlet (lærere + skole) et P5–P95-spenn på **2,6 skolepoeng**, mot **1,7–1,8 skolepoeng** for alt rundt eksamen samlet og **0,5 poeng** for eksamenstrekket alene.
+- **Seksere:** For medisinsøkere er andelen seksere avgjørende. Her skjuler Udir tall for små grupper (prikking), og for norsk hovedmål (`NOR1267`) viser tilgjengelige data ingen varig skoleforskjell (korrelasjon 0,08).
+- **Muntlig eksamen:** På landsbasis (2023–26) ligger muntlig eksamen omtrent identisk med standpunkt (−0,001), altså rundt en halv karakter høyere enn skriftlig eksamen. Regresjon på skole–år-nivå (n = 2 094) viser at skolens muntlige nivå følger skolens standpunktnivå langt tettere enn skriftlig nivå ($\text{mu} = 0{,}55\cdot\text{sp} + 0{,}22\cdot\text{ex}$ samme år; $0{,}47\cdot\text{sp} + 0{,}19\cdot\text{ex}$ på tvers av år). At egen faglærer er eksaminator er én nærliggende forklaring; ulik vektlegging av muntlig undervisning er en annen.
+- **Kjønn:** I **38 av 41** fag med minst 200 eksamenselever per kjønn per år (2023–26) er forskjellen mellom standpunkt og skriftlig eksamen større for jenter enn for gutter, i snitt med **0,12 karakterpoeng** (≈ 1 skolepoeng for en gjennomsnittselev, ≈ 0,5 nær toppen). I Kjemi 2 ligger gutter 0,1–0,2 karakterpoeng over jenter på eksamen, mens standpunktsnittet er omtrent likt. Tallene viser at standpunkt og eksamen rangerer kjønnene ulikt, ikke hvilken målestokk som er riktigst.
+
+## 5. Metode, begrensninger og hva tallene ikke sier
+
+Full teknisk spesifikasjon og kjørbare skript ligger på [Metode & data](metode.qmd). Seks viktige begrensninger må leses sammen med resultatene:
+
+1. **Lærerparameteren er lånt:** Norske data har ikke lærernivå; SD = 0,30 bygger på Dagorn mfl. (2026) støttet av norsk `skole × fag`-variasjon. Følsomhetstest: halveres både lærer- og skoleeffektene, slår nivå 5,8 fortsatt nivå 6,0 i **12 %** av simuleringene.
+2. **Årsak til avvik er ikke identifisert:** Stort avvik mellom standpunkt og eksamen kan skyldes raus karaktersetting, svak eksamensforberedelse eller ulike konstrukter. Kobling mot Udirs skolebidrag (2016–2019, 323 skoler) viser at elevgrunnlaget forklarer omtrent **23 %** (knapt en fjerdedel) av den varige skolevariasjonen, og at skoler med stort standpunktoverskudd i snitt har *lavere* skolebidrag ($r = -0{,}49$).
+3. **Utvalgsskjevhet i eksamensdata:** Eksamen gjelder uttrukne elever (ofte 15–30 per skole og fag), mens standpunkt gjelder alle.
+4. **Uavhengige lærere i modellen:** Modellen trekker uavhengig lærer i hvert fag. I virkeligheten har samme lærer ofte eleven i flere fag (f.eks. alle tre norskkarakterene), noe som ville økt lærervariansen.
+5. **Ukjent søkerfordeling rundt grensen:** Fordelingen av avviste søkere rett under grensen er ikke offentlig.
+6. **Etikk og enkeltskoler:** På små skoler med én faglærer tilsvarer skolenivået enkeltpersoner. Ingen enkeltskoler navngis i denne analysen.
+
+**Åpenhet om KI-bruk:** Analyseoppsett, Python-/JavaScript-kode, tekstbearbeiding og to runder med kritisk metode- og kildekontroll er gjennomført i samarbeid med språkmodeller (Claude Opus 5.5 og Gemini 4 Neon). Alle tall i dette notatet og på metodesiden er deterministisk reprodusert direkte fra åpne CSV-filer fra Udir og DBH og verifisert mot primærkildene under.
+
+## 6. Implikasjoner
+
+Problemet er ikke at vurdering har støy, men at opptakssystemet behandler karakterpoeng som om de måler med millimeterpresisjon (61,9 mot 61,7). To retninger peker seg ut:
+
+- **Jevnere standpunktvurdering** på tvers av lærere og skoler – gjennom kalibrering, fellessensur eller ekstern kvalitetskontroll – treffer der mesteparten av variansen faktisk ligger.
+- **Vektet loddtrekning over en faglig terskel** (slik Nederland har brukt ved medisinopptak) fjerner ikke flaksen, men slutter å omtale tilfeldigheter som fortjeneste.
+
+## 7. Kilder
+
+- **Interaktiv modell og kode:** [Simulator](simulator.qmd) · [Metode og reproduserbare skript](metode.qmd)
+- **Björnsson, J. K. & Skar, G. B. (2021):** [Sensorreliabilitet på skriftlig eksamen i videregående opplæring](https://www.udir.no/tall-og-forskning/finn-forskning/rapporter/sensorreliabilitet-pa-skriftlig-eksamen-i-videregaende-opplaring/), Udir/UiO/NTNU.
+- **Bueie, A. A. & Skovholt, K. (2025):** [Konsistens eller variasjon?](https://nordicliteracy.net/index.php/njlr/article/download/6797/11861/84889), *Nordic Journal of Literacy Research*.
+- **Dagorn, E., Parkes, I. & Prati, A. (2026):** [Teachers' leniency: experimental evidence](https://cep.lse.ac.uk/pubs/download/dp2204.pdf), LSE CEP Discussion Paper 2204.
+- **Galloway, T. A., Kirkebøen, L. J. & Rønning, M. (2011):** [Karakterpraksis i grunnskoler](https://www.ssb.no/utdanning/artikler-og-publikasjoner/karakterpraksis-i-grunnskoler), Statistisk sentralbyrå.
+- **Utdanningsdirektoratet:** [Statistikkportalen – Karakterer og skolebidrag i videregående skole](https://statistikkportalen.udir.no/api/rapportering/rest/v1/Tekst/visTekst/3) (egne uttrekk 2014–2026).
+- **DBH / HK-dir:** [Tabell 571 – Gjennomsnittlige opptakspoeng for søkere](https://dbh.hkdir.no/datainnhold/tabell-dokumentasjon/571), NTNU medisin (`CMED`), 2019–2025.
+- **NTNU:** [Opptak til medisinstudiet – tidligere poenggrenser](https://www.ntnu.no/studier/cmed/opptak).

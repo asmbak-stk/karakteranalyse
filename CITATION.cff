@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Bruk denne referansen ved sitering av analysen eller simuleringsmodellen."
+title: "Blant de beste avgjør flaksen: Karakterstøy, standpunktpraksis og opptak til prestisjestudier"
+type: software
+version: "1.0.0"
+date-released: "2026-11-28"
+authors:
+  - family-names: "Bakkevig"
+    given-names: "Åsmund"
+license: "MIT"
+keywords:
+  - videregående skole
+  - standpunktkarakterer
+  - eksamen
+  - karakterpraksis
+  - Monte Carlo-simulering
+  - utdanningsstatistikk

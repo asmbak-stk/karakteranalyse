@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flaks i vitnemålet – medisin</title>
+<style>
+.viz-root{color-scheme:light;--bg:#f4f3ef;--surface-1:#fcfcfb;--border:#e2e0d9;--text-primary:#0b0b0b;--text-secondary:#52514e;--text-muted:#7a7974;
+ --series-1:#2a78d6;--series-2:#eb6834;--neutral:#c9c7bf;--band:rgba(235,104,52,.10);--grid:#ebe9e3;--good:#008300;--critical:#c4302b}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;--bg:#111110;--surface-1:#1a1a19;--border:#2e2d2a;--text-primary:#f0efec;--text-secondary:#c3c2b7;--text-muted:#8f8e86;
+ --series-1:#3987e5;--series-2:#d95926;--neutral:#4a4944;--band:rgba(217,89,38,.11);--grid:#262523;--good:#0ca30c;--critical:#e66767}}
+:root[data-theme="dark"] .viz-root{color-scheme:dark;--bg:#111110;--surface-1:#1a1a19;--border:#2e2d2a;--text-primary:#f0efec;--text-secondary:#c3c2b7;--text-muted:#8f8e86;
+ --series-1:#3987e5;--series-2:#d95926;--neutral:#4a4944;--band:rgba(217,89,38,.11);--grid:#262523;--good:#0ca30c;--critical:#e66767}
+*{box-sizing:border-box}
+body{margin:0}
+.viz-root{background:var(--bg);color:var(--text-primary);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh;padding:16px 14px 48px}
+.wrap{max-width:980px;margin:0 auto}
+h1{font-size:24px;line-height:1.2;margin:4px 0 6px;letter-spacing:-.01em}
+h2{font-size:17px;margin:0 0 4px}
+.lede{color:var(--text-secondary);margin:0 0 16px;max-width:68ch}
+.card{background:var(--surface-1);border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:14px}
+.sub{color:var(--text-secondary);font-size:13.5px;margin:0 0 12px}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px 20px}
+label.ctl{display:flex;flex-direction:column;gap:4px;font-size:13.5px;color:var(--text-secondary)}
+label.ctl b{color:var(--text-primary);font-weight:600}
+input[type=range]{width:100%;accent-color:var(--series-1)}
+select{font:inherit;padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--surface-1);color:var(--text-primary)}
+.toggles{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tg{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--border);border-radius:999px;padding:5px 11px;font-size:13px;cursor:pointer;user-select:none;background:var(--surface-1)}
+.tg input{accent-color:var(--series-1);margin:0}
+details summary{cursor:pointer;color:var(--text-secondary);font-size:13.5px;margin-top:12px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:14px}
+.tile{background:var(--surface-1);border:1px solid var(--border);border-radius:12px;padding:14px 16px}
+.tile .k{font-size:13px;color:var(--text-secondary)}
+.tile .v{font-size:30px;font-weight:650;letter-spacing:-.02em;line-height:1.15;margin:2px 0;font-variant-numeric:tabular-nums}
+.tile .s{font-size:12.5px;color:var(--text-muted)}
+.chart{position:relative;width:100%}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--text-secondary);margin:0 0 8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-2px}
+.tip{position:absolute;pointer-events:none;background:var(--surface-1);border:1px solid var(--border);border-radius:8px;padding:7px 10px;font-size:12.5px;box-shadow:0 4px 14px rgba(0,0,0,.12);white-space:nowrap;opacity:0;transition:opacity .1s;z-index:5}
+.tip b{font-variant-numeric:tabular-nums}
+.duel{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.scen{border:1px solid var(--border);border-radius:10px;padding:12px 14px}
+.scen h3{margin:0 0 2px;font-size:15px}
+.scen .big{font-size:26px;font-weight:650;font-variant-numeric:tabular-nums}
+.scen table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}
+.scen td{padding:3px 0;border-top:1px solid var(--grid)}
+.scen td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pill{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:999px;border:1px solid var(--border);color:var(--text-secondary);margin-left:6px}
+.status-in{color:var(--good);font-weight:600}.status-out{color:var(--critical);font-weight:600}
+.note{font-size:13px;color:var(--text-secondary)}
+.insight{font-size:15px;margin:10px 0 0;max-width:70ch}
+.src li{margin-bottom:6px;font-size:13.5px;color:var(--text-secondary)}
+.src a{color:var(--series-1)}
+.assump{width:100%;border-collapse:collapse;font-size:13px}
+.assump td,.assump th{text-align:left;padding:5px 6px;border-top:1px solid var(--grid);vertical-align:top}
+.assump th{color:var(--text-secondary);font-weight:600}
+.tag{font-size:11px;padding:1px 6px;border-radius:4px;border:1px solid var(--border);white-space:nowrap}
+</style>
+</head>
+<body>
+<div class="viz-root"><div class="wrap">
+  <h1>Flaks eller fortjeneste?</h1>
+  <p class="lede">Én og samme elev, med samme kompetanse og samme innsats, går gjennom videregående 20 000 ganger. Det eneste som endrer seg, er det eleven ikke styrer: hvilke eksamener som trekkes, sensorene, oppgavesettet, dagsformen, hvilke lærere eleven får og hvor strengt skolen setter karakterer. Eksempel: medisin ved NTNU, kvote for førstegangsvitnemål (søkere rett fra videregående). Poengene følger dagens regler; fra opptaket i 2028 halveres realfagspoengene (maks 2), og grensene vil trolig falle med rundt to poeng.</p>
+
+  <div class="card" id="kontroller">
+    <h2>Eleven</h2>
+    <div class="controls">
+      <label class="ctl">Underliggende faglig nivå (før avrunding) <b id="lvlOut"></b>
+        <input type="range" id="level" min="4.5" max="6.2" step="0.05" value="5.9"></label>
+      <label class="ctl">Fagprofil
+        <select id="profile"><option value="jevn" selected>Helt jevn i alle fag</option><option value="real">Sterk i realfag, svakere i norsk/språk</option><option value="spraak">Sterk i norsk/språk, svakere i realfag</option></select></label>
+      <label class="ctl">Tilleggspoeng (realfag/språk, maks 4) <b id="tilOut"></b>
+        <input type="range" id="tillegg" min="0" max="4" step="0.5" value="4"></label>
+    </div>
+    <div class="toggles" id="toggles"></div>
+    <details><summary>Juster antakelsene (standardavvik)</summary>
+      <div class="controls" style="margin-top:10px">
+        <label class="ctl">Lærerforskjeller, per fag <b id="sd_laererOut"></b><input type="range" id="sd_laerer" min="0" max="0.6" step="0.05" value="0.3"></label>
+        <label class="ctl">Skoleforskjeller, alle fag <b id="sd_skoleOut"></b><input type="range" id="sd_skole" min="0" max="0.5" step="0.01" value="0.13"></label>
+        <label class="ctl">Sensorstøy (1 = forskningsbasert) <b id="sd_sensorScaleOut"></b><input type="range" id="sd_sensorScale" min="0" max="1.5" step="0.1" value="1"></label>
+        <label class="ctl">Dagsform per eksamen <b id="sd_dagOut"></b><input type="range" id="sd_dag" min="0" max="0.6" step="0.05" value="0.3"></label>
+        <label class="ctl">Vanskelighetsgrad i årets oppgavesett <b id="sd_oppgaveOut"></b><input type="range" id="sd_oppgave" min="0" max="0.4" step="0.05" value="0.15"></label>
+        <label class="ctl">Fast poenggrense (når «Poenggrensa varierer» er av) <b id="fastOut"></b><input type="range" id="fast" min="58" max="64" step="0.1" value="61.8"></label>
+      </div>
+    </details>
+  </div>
+
+  <div class="tiles">
+    <div class="tile"><div class="k">Sjanse for å komme inn</div><div class="v" id="tP">–</div><div class="s" id="tPs"></div></div>
+    <div class="tile"><div class="k">Spenn i skolepoeng (90 % av utfallene)</div><div class="v" id="tR">–</div><div class="s" id="tRs"></div></div>
+    <div class="tile"><div class="k">Uten tilfeldigheter</div><div class="v" id="tK">–</div><div class="s" id="tKs"></div></div>
+  </div>
+
+  <div class="card" id="fordeling">
+    <h2>Samme elev, 20 000 vitnemål</h2>
+    <p class="sub">Skolepoeng i kvoten for førstegangsvitnemål (snitt × 10 + realfagspoeng, dagens regler). Den skraverte stripen viser hvor poenggrensa har ligget i årene 2020–2025.</p>
+    <div class="legend"><span><i style="background:var(--series-1)"></i>Over snittgrensa</span><span><i style="background:var(--neutral)"></i>Under snittgrensa</span><span><i style="background:var(--band);border:1px solid var(--series-2)"></i>Poenggrense 2020–25</span></div>
+    <div class="chart" id="hist"></div>
+    <p class="insight" id="histTxt"></p>
+  </div>
+
+  <div class="card" id="flaks-uflaks">
+    <h2>Maks flaks og maks uflaks</h2>
+    <p class="sub">To nivåer. <b>Realistisk</b>: det beste og det verste av 100 vitnemål for samme elev. <b>Teoretisk</b>: alle tilfeldigheter slår samme vei samtidig, med to standardavvik (svært usannsynlig).</p>
+    <div class="duel" id="duel"></div>
+    <p class="note" id="theo" style="margin-top:12px"></p>
+  </div>
+
+  <div class="card" id="faktorer">
+    <h2>Hvilke tilfeldigheter betyr mest?</h2>
+    <p class="sub">Linjen viser spennet der 90 % av utfallene havner (5.–95. persentil) når gruppen eller faktoren slås på alene, og prikken viser medianen. Øverst vises <b>standpunkt samlet</b> mot <b>eksamen samlet</b>; enkeltfaktorene under er sortert etter hvor mye totalvariansen faller når faktoren slås av fra full modell (fordi avrundingsterskler kan blåse opp enkeltfaktorer i isolasjon).</p>
+    <div class="chart" id="torn"></div>
+    <p class="insight" id="tornTxt"></p>
+  </div>
+
+  <div class="card" id="antakelser">
+    <h2>Modell og antakelser</h2>
+    <p class="sub">Vitnemålet: studiespesialisering med realfag (R1, R2, Fysikk 1 og 2, Kjemi 1 og 2 – til sammen 4 realfagspoeng), 18 standpunktkarakterer inkludert kroppsøving, og 5–6 eksamenskarakterer. Hver karakter teller én gang. «Underliggende nivå» er elevens kompetanse på karakterskalaen før avrunding. Over rundt 5,8 ville eleven fått 6 i alle standpunktfag med helt nøytral vurdering; høyere nivå betyr da bare større margin mot tilfeldig nedtrekk, fordi ingen kan få mer enn 6. Eleven har også et fast, lite avvik (±0,2) mellom fagene, så ikke alle fagene ligger på samme avrundingsgrense.</p>
+    <table class="assump">
+      <tr><th>Faktor</th><th>Verdi i modellen</th><th>Grunnlag</th></tr>
+      <tr><td>Trekk</td><td>Vg1: 20 % trekkes til én eksamen. Vg2: én eksamen. Vg3: norsk hovedmål skriftlig + to skriftlige + én muntlig. Fysikk 1 og Kjemi 1 har bare muntlig(-praktisk) eksamen.</td><td><span class="tag">Regelverk, forenklet</span></td></tr>
+      <tr><td>Eksamen mot standpunkt</td><td>Skriftlig eksamen ligger lavere enn standpunkt, per fag: norsk hovedmål −0,45, sidemål −0,4, engelsk −0,3, spansk −0,55, 1T og R1 −0,6, Kjemi 2 −0,65, Fysikk 2 −0,7, R2 −0,75. Muntlig ligger på ±0.</td><td><span class="tag">Statistikk</span> Udir, landstall 2023–26.</td></tr>
+      <tr><td>Sensorstøy (SD)</td><td>Norsk og engelsk 0,42, samfunnsfag 0,46, realfag 0,17, muntlig 0,55.</td><td><span class="tag">Kalibrert</span> Björnsson & Skar (2021): de to sensorene ga samme karakter i 42,7 % av besvarelsene i norsk hovedmål, 42,8 % i engelsk, 39,6 % i sosialkunnskap og 72–77 % i Kjemi 2 og R1. Omregnet til SD per sensor og delt på √2 etter fellessensur. Muntlig: 37 lærere som vurderte samme muntlige eksamen på 10. trinn, spriket med SD 0,66–0,88.</td></tr>
+      <tr><td>Skolens karakterpraksis (SD)</td><td>0,13, felles for alle fag på skolen</td><td><span class="tag">Udir-data, egen analyse</span> Grunnlaget er 14 021 kombinasjoner av skole, fag og år i videregående (380 skoler, 2022–23 til 2025–26). Når en skole er snillere enn snittet i ett fag ett år, er den det også i andre fag andre år. Den delen tilsvarer SD 0,13 (0,10–0,16 i følsomhetssjekkene). SSBs tall for ungdomsskolen gir ≈ 0,12.</td></tr>
+      <tr><td>Lærer, per fag (SD)</td><td>0,30</td><td><span class="tag">Udir-data og forskning</span> Skolens snillhet i et bestemt fag går igjen fra år til år med SD 0,26, og av det er 0,23 spesifikt for faget. Det er et snitt over alle lærerne i faget, så for den enkelte lærer er spredningen større. Et fransk eksperiment gir ≈ 0,3.</td></tr>
+      <tr><td>Muntlig eksamen og skolen</td><td>Muntlig eksamen får 0,6 × skolens karakterpraksis.</td><td><span class="tag">Udir-data, egen analyse</span> Skolenes muntlige eksamensresultater følger skolens standpunktnivå (vekt ≈ 0,6) mye tettere enn skriftlig nivå (≈ 0,1–0,2). Eksaminatoren kommer fra elevens egen skole.</td></tr>
+      <tr><td>Dagsform og oppgavesett (SD)</td><td>0,30 per eksamen og 0,15 per skriftlig fag</td><td><span class="tag">Anslag</span> Årssnittet i norsk hovedmål svinger med ~0,1.</td></tr>
+      <tr><td>Poenggrense</td><td>NTNU medisin (Trondheim), førstegangsvitnemål: 62,0 · 62,0 · 62,5 · 61,9 · 61,6 · 61,0 (2020–2025). Hvert år er like sannsynlig.</td><td><span class="tag">Statistikk</span></td></tr>
+    </table>
+    <p class="note" style="margin-top:12px"><b>Ikke med i modellen:</b> privatisteksamen (beste karakter teller, så uflaks kan repareres, men det koster tid og penger), klage, sykdom med utsatt eksamen, og at samme lærer ofte har eleven i flere fag. Det siste ville gjort lærerflaksen større. Nye opptaksregler kan dessuten endre tilleggspoengene.</p>
+    <h2 style="margin-top:16px">Kilder</h2>
+    <ul class="src">
+      <li>Björnsson & Skar (2021): <a href="https://www.udir.no/tall-og-forskning/finn-forskning/rapporter/sensorreliabilitet-pa-skriftlig-eksamen-i-videregaende-opplaring/">Sensorreliabilitet på skriftlig eksamen i videregående opplæring</a> (Udir/UiO/NTNU). Over 700 000 besvarelser. Reliabiliteten er høy i realfag og lav i norsk, engelsk og samfunnsfag, og eksamen skiller i snitt bare rundt tre nivåer.</li>
+      <li>Udir (2026): <a href="https://www.udir.no/tall-og-forskning/statistikk/statistikk-videregaende-skole/analyser/2026/lavere-snittkarakterer-i-realfag-enn-i-andre-programfag/">Lavere snittkarakterer i realfag enn i andre programfag</a>. Norsk hovedmål: standpunkt 4,09 og eksamen 3,64. 47 % fikk lavere karakter på eksamen.</li>
+      <li>Karakterportalen (Udir-data 2024–25): <a href="https://www.karakterportalen.no/blogg/betyr-skolen-noe-vgs">Betyr det noe hvilken skole du går på?</a> og <a href="https://www.karakterportalen.no/vgs">standpunkt mot eksamen per fag</a></li>
+      <li>Udir statistikkportal, «Karakterer i videregående skole» (ResultatFagV), standpunkt og skriftlig eksamen per skole og fag, 2022–23 til 2025–26. Egen analyse: avvik fra fagets landssnitt, og hvor mye av det som går igjen mellom år og mellom fag.</li>
+      <li>Galloway, Kirkebøen & Rønning (2011): <a href="https://www.ssb.no/utdanning/artikler-og-publikasjoner/karakterpraksis-i-grunnskoler">Karakterpraksis i grunnskoler</a> (SSB). Skoleforskjeller i standpunkt for elever med samme eksamenskarakter, fra 10. trinn 2001–2008.</li>
+      <li>Dagorn, Parkes & Prati (2026): <a href="https://cep.lse.ac.uk/pubs/download/dp2204.pdf">Teachers' leniency: experimental evidence</a> (LSE CEP). 1 644 franske lærere vurderte de samme fiktive elevprofilene.</li>
+      <li>Bueie & Skovholt (2025): <a href="https://nordicliteracy.net/index.php/njlr/article/download/6797/11861/84889">Konsistens eller variasjon?</a> (Nordic Journal of Literacy Research). 37 lærere vurderte samme muntlige eksamen.</li>
+      <li>Trekkordning: <a href="https://afk.no/bjertnes-vgs/_f/p20/iee3d46ac-8ade-4f31-8436-85324e3791f0/2026-eksamen-standpunkt-og-klageadgang-hjemmeside.pdf">Trekkregler våren 2026</a> og <a href="https://www.telemarkfylke.no/globalassets/skoler/skien-vgs/dokumenter/eksamensplan-2026-skien-vgs.pdf">eksamensplan 2026</a></li>
+      <li>Poenggrenser: <a href="https://www.ntnu.no/studier/cmed/opptak">NTNU – Medisinstudiet, opptak</a></li>
+    </ul>
+  </div>
+</div></div>
+<script>
+// ---- Simuleringsmodell: tilfeldigheter i vitnemålet (studiespesialisering, realfag) ----
+const SUBJ = [
+  // off = landssnitt skriftlig eksamen minus standpunkt (Udir 2023–26); muntlig ≈ 0
+  {id:'eng', n:'Engelsk', y:1, g:'spraak', f:['s','m'], off:-0.3},
+  {id:'1t',  n:'Matematikk 1T', y:1, g:'real', f:['s','m'], off:-0.6},
+  {id:'nat', n:'Naturfag', y:1, g:'real', f:['m'], off:0},
+  {id:'sam', n:'Samfunnskunnskap', y:1, g:'samf', f:['m'], off:0},
+  {id:'geo', n:'Geografi', y:1, g:'samf', f:['m'], off:0},
+  {id:'spa', n:'Spansk II', y:2, g:'spraak', f:['s','m'], off:-0.55},
+  {id:'r1',  n:'Matematikk R1', y:2, g:'real', f:['s','m'], off:-0.6},
+  {id:'fy1', n:'Fysikk 1', y:2, g:'real', f:['m'], off:0},
+  {id:'ke1', n:'Kjemi 1', y:2, g:'real', f:['m'], off:0},
+  {id:'nhs', n:'Norsk hovedmål', y:3, g:'norsk', f:['s'], off:-0.45},
+  {id:'nsm', n:'Norsk sidemål', y:3, g:'norsk', f:['s'], off:-0.4},
+  {id:'nmu', n:'Norsk muntlig', y:3, g:'norsk', f:['m'], off:0},
+  {id:'his', n:'Historie', y:3, g:'samf', f:['m'], off:0},
+  {id:'rle', n:'Religion og etikk', y:3, g:'samf', f:['m'], off:0},
+  {id:'kro', n:'Kroppsøving', y:3, g:'kro', f:[], off:0},
+  {id:'r2',  n:'Matematikk R2', y:3, g:'real', f:['s','m'], off:-0.75},
+  {id:'ke2', n:'Kjemi 2', y:3, g:'real', f:['s','m'], off:-0.65},
+  {id:'fy2', n:'Fysikk 2', y:3, g:'real', f:['s','m'], off:-0.7},
+];
+const BY = Object.fromEntries(SUBJ.map(s => [s.id, s]));
+// Fast, elevspesifikk variasjon mellom fag (samme i alle simuleringer), så ikke alle fag ligger på samme avrundingsgrense
+const JIT = [0.18,-0.12,0.05,-0.2,0.1,-0.05,0.22,-0.15,0.0,0.12,-0.08,0.15,-0.22,0.07,0.03,-0.1,0.2,-0.17];
+SUBJ.forEach((s, i) => s.j = JIT[i]);
+const POOL = {
+  vg1: ['eng','1t','nat','sam','geo'],
+  vg2: ['spa','r1','fy1','ke1'],
+  vg3w: ['nsm','r2','ke2','fy2'],
+  vg3m: ['nmu','his','rle','r2','ke2','fy2'],
+};
+// Sensorstøy (SD på endelig karakter). Kalibrert mot Björnsson & Skar (2021): eksakt enighet norsk 42,7 %, engelsk 42,8 %,
+// sosialkunnskap 39,6 %, R1 ~77 %, Kjemi 2 ~72 % → SD per sensor, delt på √2 etter fellessensur. Muntlig: anslag.
+const SENSOR = {norsk:0.42, spraak:0.42, samf:0.46, real:0.17, m:0.55};
+const PROFILES = {
+  jevn:   {norsk:0, spraak:0, samf:0, real:0, kro:0},
+  real:   {norsk:-0.3, spraak:-0.3, samf:0, real:0.25, kro:0},
+  spraak: {norsk:0.25, spraak:0.25, samf:0.1, real:-0.3, kro:0},
+};
+const CUTOFFS = [ // NTNU medisin Trondheim, førstegangsvitnemål
+  {y:2020, p:62.0},{y:2021, p:62.0},{y:2022, p:62.5},{y:2023, p:61.9},{y:2024, p:61.6},{y:2025, p:61.0}];
+const FROZEN = {vg1:null, vg2:['r1','s'], vg3:[['nhs','s'],['r2','s'],['ke2','s'],['his','m']]};
+
+function rngFrom(seed){ // mulberry32
+  let a = seed >>> 0;
+  const u = () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a);
+    t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+  const g = () => { let x = 0, y = 0; while (x === 0) x = u(); y = u();
+    return Math.sqrt(-2 * Math.log(x)) * Math.cos(2 * Math.PI * y); };
+  return {u, g};
+}
+const clampRound = x => Math.min(6, Math.max(1, Math.round(x)));
+
+// P: {level, profile, tillegg, on:{trekk,sensor,oppgave,dag,laerer,skole,grense}, sd:{laerer,skole,dag,oppgave,sensorScale}}
+// mode: 'random' | 'worst' | 'best'
+function runOne(P, seed, mode, detail){
+  const R = rngFrom(seed);
+  const prof = PROFILES[P.profile];
+  const z = mode === 'worst' ? () => -2 : mode === 'best' ? () => 2 : R.g;
+  const on = P.on, sd = P.sd;
+  const skole = (P.fixedSkole !== undefined) ? P.fixedSkole : (on.skole ? z() * sd.skole : 0);
+  const grades = []; const stand = [];
+  for (const s of SUBJ){
+    const t = on.laerer ? z() * sd.laerer : 0;
+    const raw = P.level + prof[s.g] + s.j + skole + t;
+    const gr = clampRound(raw);
+    grades.push(gr); stand.push({n:s.n, g:gr, fair:clampRound(P.level + prof[s.g] + s.j)});
+  }
+  const examGrade = (id, form) => {
+    const s = BY[id];
+    const off = form === 's' ? s.off : 0;
+    const sens = on.sensor ? z() * SENSOR[form === 's' ? s.g : 'm'] * sd.sensorScale : 0;
+    const opp = (on.oppgave && form === 's') ? z() * sd.oppgave : 0;
+    const skoleMu = form === 'm' ? 0.6 * skole : 0; // muntlig eksamen følger skolens praksis (Udir-data)
+    const dag = on.dag ? z() * sd.dag : 0;
+    return clampRound(P.level + prof[s.g] + s.j + off + sens + opp + dag + skoleMu);
+  };
+  const expected = (id, form) => P.level + prof[BY[id].g] + BY[id].j + (form === 's' ? BY[id].off : 0);
+  const pickForm = id => { const f = BY[id].f; return f.length === 1 ? f[0] : (R.u() < 0.5 ? 's' : 'm'); };
+  const exams = [];
+  const opts = ids => ids.flatMap(id => BY[id].f.map(f => [id, f]));
+  const extreme = (list, worst) => list.reduce((a, b) => (worst ? expected(...b) < expected(...a) : expected(...b) > expected(...a)) ? b : a);
+
+  if (!on.trekk || mode === 'random'){
+    let vg1 = null, vg2, vg3;
+    if (!on.trekk){ vg1 = FROZEN.vg1; vg2 = FROZEN.vg2; vg3 = FROZEN.vg3; }
+    else {
+      if (R.u() < 0.2){ const id = POOL.vg1[Math.floor(R.u()*POOL.vg1.length)]; vg1 = [id, pickForm(id)]; }
+      const id2 = POOL.vg2[Math.floor(R.u()*POOL.vg2.length)]; vg2 = [id2, pickForm(id2)];
+      vg3 = [['nhs','s']]; const used = new Set(['nhs']);
+      for (let k = 0; k < 2; k++){ const wp = POOL.vg3w.filter(x => !used.has(x)); const w = wp[Math.floor(R.u()*wp.length)]; vg3.push([w,'s']); used.add(w); }
+      const mp = POOL.vg3m.filter(x => !used.has(x)); const m = mp[Math.floor(R.u()*mp.length)]; vg3.push([m,'m']);
+    }
+    for (const e of [vg1, vg2, ...vg3]) if (e) exams.push({id:e[0], f:e[1], y:BY[e[0]].y, g:examGrade(e[0], e[1])});
+  } else {
+    const worst = mode === 'worst';
+    const v2 = extreme(opts(POOL.vg2), worst);
+    exams.push({id:v2[0], f:v2[1], y:2, g:examGrade(v2[0], v2[1])});
+    exams.push({id:'nhs', f:'s', y:3, g:examGrade('nhs','s')});
+    const used = new Set(['nhs']);
+    for (let k = 0; k < 2; k++){ const w = extreme(POOL.vg3w.filter(x => !used.has(x)).map(x => [x,'s']), worst); used.add(w[0]); exams.push({id:w[0], f:'s', y:3, g:examGrade(w[0],'s')}); }
+    const m = extreme(POOL.vg3m.filter(x => !used.has(x)).map(x => [x,'m']), worst); used.add(m[0]);
+    exams.push({id:m[0], f:'m', y:3, g:examGrade(m[0],'m')});
+    // Vg1: uflaks = trukket ut i verste; flaks = trukket ut bare hvis det løfter snittet
+    const v1 = extreme(opts(POOL.vg1), worst); const g1 = examGrade(v1[0], v1[1]);
+    const cur = [...grades, ...exams.map(e => e.g)]; const mean = cur.reduce((a,b)=>a+b,0)/cur.length;
+    if (worst || g1 > mean) exams.unshift({id:v1[0], f:v1[1], y:1, g:g1});
+  }
+  const all = [...grades, ...exams.map(e => e.g)];
+  const snitt = Math.round(all.reduce((a,b)=>a+b,0) / all.length * 100) / 100;
+  const poeng = Math.round((snitt * 10 + P.tillegg) * 10) / 10;
+  const out = {poeng, snitt, n:all.length, nEx:exams.length};
+  if (detail){ out.exams = exams.map(e => ({...e, n:BY[e.id].n, fair:clampRound(expected(e.id, e.f))}));
+    out.stand = stand; }
+  return out;
+}
+
+function simulate(P, n, seed){
+  const poeng = new Float64Array(n);
+  for (let i = 0; i < n; i++) poeng[i] = runOne(P, seed + i * 7919, 'random', false).poeng;
+  return poeng;
+}
+function quantile(sorted, q){ const i = (sorted.length - 1) * q, lo = Math.floor(i), hi = Math.ceil(i);
+  return sorted[lo] + (sorted[hi] - sorted[lo]) * (i - lo); }
+function pInn(poeng, P){
+  if (!P.on.grense){ const c = P.fastGrense; let k = 0; for (const p of poeng) if (p >= c) k++; return k / poeng.length; }
+  let tot = 0; for (const c of CUTOFFS){ let k = 0; for (const p of poeng) if (p >= c.p) k++; tot += k / poeng.length; }
+  return tot / CUTOFFS.length;
+}
+
+
+</script>
+<script>
+const $ = id => document.getElementById(id);
+const fmt = (x, d=1) => x.toFixed(d).replace('.', ',');
+const FACT = [
+  ['trekk','Eksamenstrekk (antall, fag, form)'],['sensor','Sensor'],['oppgave','Årets oppgavesett'],
+  ['dag','Dagsform'],['laerer','Lærere (standpunkt)'],['skole','Skolens karakterpraksis'],['grense','Poenggrensa varierer']];
+const tg = $('toggles');
+for (const [k, n] of FACT){ const l = document.createElement('label'); l.className = 'tg';
+  l.innerHTML = `<input type="checkbox" id="on_${k}" checked><span></span>`; l.querySelector('span').textContent = n; tg.appendChild(l); }
+
+function params(){
+  const on = {}; for (const [k] of FACT) on[k] = $('on_' + k).checked;
+  return {level:+$('level').value, profile:$('profile').value, tillegg:+$('tillegg').value, fastGrense:+$('fast').value, on,
+    sd:{laerer:+$('sd_laerer').value, skole:+$('sd_skole').value, sensorScale:+$('sd_sensorScale').value, dag:+$('sd_dag').value, oppgave:+$('sd_oppgave').value}};
+}
+const SEED = 20261123, N = 20000;
+const cutMin = Math.min(...CUTOFFS.map(c=>c.p)), cutMax = Math.max(...CUTOFFS.map(c=>c.p));
+const cutMean = CUTOFFS.reduce((a,c)=>a+c.p,0)/CUTOFFS.length;
+const svgNS = 'http://www.w3.org/2000/svg';
+function el(tag, attrs, parent){ const e = document.createElementNS(svgNS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+function tipFor(container){ let t = container.querySelector('.tip'); if (!t){ t = document.createElement('div'); t.className = 'tip'; container.appendChild(t); } return t; }
+function showTip(container, html, x, y){ const t = tipFor(container); t.innerHTML = html; t.style.opacity = 1;
+  const w = container.clientWidth, tw = t.offsetWidth; t.style.left = Math.max(0, Math.min(w - tw, x - tw/2)) + 'px'; t.style.top = (y - t.offsetHeight - 10) + 'px'; }
+function hideTip(container){ const t = container.querySelector('.tip'); if (t) t.style.opacity = 0; }
+const css = v => getComputedStyle(document.querySelector('.viz-root')).getPropertyValue(v).trim();
+
+let last = null;
+function render(){
+  const P = params();
+  $('lvlOut').textContent = fmt(P.level, 2); $('tilOut').textContent = fmt(P.tillegg);
+  for (const k of ['laerer','skole','sensorScale','dag','oppgave']) $('sd_' + k + 'Out').textContent = fmt(P.sd[k], 2);
+  $('fastOut').textContent = fmt(P.fastGrense);
+  const raw = simulate(P, N, SEED); const sorted = Array.from(raw).sort((a,b)=>a-b);
+  const p = pInn(sorted, P), q05 = quantile(sorted,.05), q50 = quantile(sorted,.5), q95 = quantile(sorted,.95);
+  const nGr = runOne(P, SEED, 'random', false).n;
+  $('tP').textContent = Math.round(p*100) + ' %';
+  $('tPs').textContent = P.on.grense ? `Snitt over grensene 2020–25 (${fmt(cutMin)}–${fmt(cutMax)})` : `Fast grense ${fmt(P.fastGrense)}`;
+  $('tR').textContent = `${fmt(q05)}–${fmt(q95)}`;
+  $('tRs').textContent = `${fmt(q95-q05)} poeng mellom 5. og 95. persentil, median ${fmt(q50)}`;
+  const none = {}; for (const [k] of FACT) none[k] = false;
+  const base0 = runOne({...P, on:none}, 1, 'random', false);
+  $('tK').textContent = fmt(base0.snitt, 2) + ' · ' + fmt(base0.poeng) + ' p';
+  $('tKs').textContent = `Snitt og skolepoeng uten noen tilfeldigheter (fast, typisk eksamenstrekk). Grensa har vært ${fmt(cutMin)}–${fmt(cutMax)}. Ett karaktertrinn i ett fag er verdt ≈ ${fmt(10/nGr,2)} poeng.`;
+  drawHist(sorted, P);
+  const txtCut = P.on.grense ? cutMean : P.fastGrense;
+  const below = sorted.filter(x => x < txtCut).length / sorted.length;
+  $('histTxt').textContent = `Eleven er den samme i alle 20 000 forsøkene. Likevel havner ${Math.round(below*100)} % under ${fmt(txtCut)} og ${Math.round((1-below)*100)} % over. Spennet på ${fmt(q95-q05)} poeng mellom 5. og 95. persentil skyldes bare tilfeldigheter.`;
+  drawDuel(P, sorted, raw);
+  drawTornado(P);
+}
+
+function drawHist(sorted, P){
+  const box = $('hist'); box.querySelectorAll('svg').forEach(s=>s.remove());
+  const W = Math.max(300, box.clientWidth), H = W < 500 ? 220 : 260, m = {l:36, r:8, t:10, b:30};
+  const lo = Math.floor(2*Math.min(sorted[Math.floor(sorted.length*0.002)], cutMin - 1))/2, hi = Math.ceil(Math.max(sorted[sorted.length-1], cutMax + 1));
+  const bw = 0.5, nb = Math.round((hi-lo)/bw), counts = new Array(nb).fill(0);
+  for (const x of sorted){ const i = Math.floor((x - lo)/bw + 1e-9); if (i >= 0 && i < nb) counts[i]++; }
+  const maxC = Math.max(...counts);
+  const svg = el('svg', {viewBox:`0 0 ${W} ${H}`, role:'img', 'aria-label':'Fordeling av skolepoeng'}, box);
+  const X = v => m.l + (v - lo)/(hi - lo)*(W - m.l - m.r), Y = c => H - m.b - c/maxC*(H - m.t - m.b);
+  const ref = P.on.grense ? cutMean : P.fastGrense;
+  if (P.on.grense) el('rect', {x:X(cutMin), y:m.t, width:X(cutMax)-X(cutMin), height:H-m.t-m.b, fill:css('--band')}, svg);
+  for (let g = 0; g <= 4; g++){ const c = maxC*g/4; el('line', {x1:m.l, x2:W-m.r, y1:Y(c), y2:Y(c), stroke:css('--grid')}, svg);
+    const t = el('text', {x:m.l-6, y:Y(c)+4, 'text-anchor':'end', 'font-size':11, fill:css('--text-muted')}, svg); t.textContent = Math.round(c/sorted.length*1000)/10 + '%'; }
+  const step = (hi-lo) > 16 ? 4 : 2;
+  for (let v = Math.ceil(lo/step)*step; v <= hi; v += step){ const t = el('text', {x:X(v), y:H-m.b+18, 'text-anchor':'middle', 'font-size':11, fill:css('--text-secondary')}, svg); t.textContent = v; }
+  const pw = (X(lo+bw)-X(lo));
+  counts.forEach((c, i) => {
+    const x0 = lo + i*bw; if (!c) return;
+    const h = Math.max(1, H - m.b - Y(c));
+    const r = el('rect', {x:X(x0)+1, y:H-m.b-h, width:Math.max(1, pw-2), height:h, rx:Math.min(3, pw/3), fill: x0 + bw/2 >= ref ? css('--series-1') : css('--neutral')}, svg);
+    const hit = el('rect', {x:X(x0), y:m.t, width:pw, height:H-m.t-m.b, fill:'transparent'}, svg);
+    hit.addEventListener('pointerenter', () => showTip(box, `<b>${fmt(x0)}–${fmt(x0+bw)}</b> poeng<br>${fmt(c/sorted.length*100)} % av forsøkene`, X(x0+bw/2), H-m.b-h));
+    hit.addEventListener('pointerleave', () => hideTip(box));
+  });
+  el('line', {x1:m.l, x2:W-m.r, y1:H-m.b, y2:H-m.b, stroke:css('--text-muted')}, svg);
+  if (P.on.grense){
+    for (const c of CUTOFFS){ el('line', {x1:X(c.p), x2:X(c.p), y1:m.t, y2:H-m.b, stroke:css('--series-2'), 'stroke-width':1, 'stroke-dasharray':'3 3', opacity:.7}, svg); }
+    const t = el('text', {x:X(cutMax)+4, y:m.t+12, 'font-size':11, fill:css('--text-secondary')}, svg); t.textContent = 'Grense 2020–25';
+  } else { el('line', {x1:X(ref), x2:X(ref), y1:m.t, y2:H-m.b, stroke:css('--series-2'), 'stroke-width':2}, svg);
+    const t = el('text', {x:X(ref)+4, y:m.t+12, 'font-size':11, fill:css('--text-secondary')}, svg); t.textContent = 'Grense ' + fmt(ref); }
+}
+
+function scenCard(title, kind, r, P){
+  const cut = P.on.grense ? cutMean : P.fastGrense; const inn = r.poeng >= cut;
+  const d = document.createElement('div'); d.className = 'scen';
+  const ex = r.exams.map(e => `<tr><td>${e.n} <span class="pill">${e.f==='s'?'skriftlig':'muntlig'} · vg${e.y}</span></td><td class="n">${e.g}</td></tr>`).join('');
+  const sDiff = r.stand.reduce((a, s) => a + (s.g - s.fair), 0);
+  d.innerHTML = `<h3>${title}</h3><div class="note">${kind}</div>
+    <div class="big">${fmt(r.poeng)} <span style="font-size:14px;font-weight:500;color:var(--text-secondary)">poeng · snitt ${fmt(r.snitt,2)}</span></div>
+    <div class="${inn?'status-in':'status-out'}">${inn ? '✓ Over' : '✕ Under'} snittgrensa ${fmt(cut)}</div>
+    <table><tr><td><b>${r.nEx} eksamener</b></td><td class="n">kar.</td></tr>${ex}
+    <tr><td>Standpunkt: trinn over/under nøytral vurdering, sum over 18 fag</td><td class="n">${sDiff>0?'+':''}${sDiff}</td></tr></table>`;
+  return d;
+}
+function drawDuel(P, sorted, raw){
+  const box = $('duel'); box.innerHTML = '';
+  const q01 = quantile(sorted, .01), q99 = quantile(sorted, .99);
+  let iLo = 0, iHi = 0, dLo = 1e9, dHi = 1e9;
+  for (let i = 0; i < raw.length; i++){ const a = Math.abs(raw[i]-q01), b = Math.abs(raw[i]-q99); if (a < dLo){dLo=a;iLo=i;} if (b < dHi){dHi=b;iHi=i;} }
+  const rHi = runOne(P, SEED + iHi*7919, 'random', true), rLo = runOne(P, SEED + iLo*7919, 'random', true);
+  box.appendChild(scenCard('Flaks', 'Realistisk: beste av 100', rHi, P));
+  box.appendChild(scenCard('Uflaks', 'Realistisk: verste av 100', rLo, P));
+  const tB = runOne(P, 1, 'best', true), tW = runOne(P, 1, 'worst', true);
+  $('theo').innerHTML = `<b>Teoretisk ytterpunkt:</b> ${fmt(tW.poeng)} poeng når alt går galt og ${fmt(tB.poeng)} når alt går riktig, et spenn på <b>${fmt(tB.poeng-tW.poeng)} poeng</b>. Som argument holder ikke dette, fordi det nesten aldri skjer. Det realistiske spennet over er det som tåler motargumenter.`;
+}
+
+function variance(arr){
+  let m = 0; for (let i = 0; i < arr.length; i++) m += arr[i]; m /= arr.length;
+  let v = 0; for (let i = 0; i < arr.length; i++){ const d = arr[i] - m; v += d*d; }
+  return v / arr.length;
+}
+
+function drawTornado(P){
+  const box = $('torn'); box.querySelectorAll('svg').forEach(s=>s.remove());
+  const simGroup = (keys, n, seed) => {
+    const on = {}; for (const [kk] of FACT) on[kk] = keys.includes(kk);
+    const raw = simulate({...P, on}, n, seed);
+    const s = Array.from(raw).sort((a,b)=>a-b);
+    return {lo:quantile(s,.05), mid:quantile(s,.5), hi:quantile(s,.95), v:variance(raw)};
+  };
+  const allKeys = FACT.map(([k]) => k).filter(k => k !== 'grense');
+  const full = simGroup(allKeys, 8000, SEED+2);
+  const gStand = simGroup(['laerer','skole'], 8000, SEED+3);
+  const gExam = simGroup(['trekk','sensor','oppgave','dag'], 8000, SEED+4);
+
+  const singles = [];
+  for (const [k, n] of FACT){
+    if (k === 'grense') continue;
+    const alone = simGroup([k], 6000, SEED+1);
+    const without = simGroup(allKeys.filter(x => x !== k), 6000, SEED+5);
+    const dVar = Math.max(0, full.v - without.v);
+    singles.push({k, n, lo:alone.lo, mid:alone.mid, hi:alone.hi, dVar});
+  }
+  singles.sort((a,b) => b.dVar - a.dVar);
+
+  const rows = [
+    {n:'Standpunkt samlet (lærere + skole)', ...gStand, grp:true, dVar: Math.max(0, full.v - gExam.v)},
+    {n:'Eksamen samlet (4 faktorer)', ...gExam, grp:true, dVar: Math.max(0, full.v - gStand.v)},
+    ...singles,
+    {n:'Alt samtidig', ...full, all:true},
+    {n:'Poenggrensa 2020–25', lo:cutMin, mid:cutMean, hi:cutMax, cut:true},
+  ];
+
+  const W = Math.max(300, box.clientWidth), narrow = W < 560, lw = narrow ? 0 : 235, rh = narrow ? 46 : 32;
+  const m = {l:lw + 8, r:44, t:6, b:26}, H = m.t + m.b + rows.length*rh;
+  const lo = Math.floor(Math.min(...rows.map(r=>r.lo)) - .5), hi = Math.ceil(Math.max(...rows.map(r=>r.hi)) + .5);
+  const X = v => m.l + (v-lo)/(hi-lo)*(W-m.l-m.r);
+  const svg = el('svg', {viewBox:`0 0 ${W} ${H}`, role:'img', 'aria-label':'Spenn per faktor'}, box);
+  el('rect', {x:X(cutMin), y:m.t, width:X(cutMax)-X(cutMin), height:H-m.t-m.b, fill:css('--band')}, svg);
+  for (let v = Math.ceil(lo); v <= hi; v++){ if ((hi-lo) > 10 && v % 2) continue;
+    el('line', {x1:X(v), x2:X(v), y1:m.t, y2:H-m.b, stroke:css('--grid')}, svg);
+    const t = el('text', {x:X(v), y:H-8, 'text-anchor':'middle', 'font-size':11, fill:css('--text-secondary')}, svg); t.textContent = v; }
+  rows.forEach((r, i) => {
+    const yc = m.t + i*rh + (narrow ? rh - 14 : rh/2);
+    if (i === 2) el('line', {x1:m.l, x2:W-m.r, y1:m.t + i*rh, y2:m.t + i*rh, stroke:css('--border'), 'stroke-dasharray':'3 3'}, svg);
+    const lab = el('text', {x: narrow ? m.l : lw, y: narrow ? yc - 12 : yc + 4, 'text-anchor': narrow ? 'start' : 'end', 'font-size':12.5, fill:css('--text-primary'), 'font-weight': (r.all || r.grp) ? 650 : 400}, svg);
+    lab.textContent = r.n;
+    const col = r.cut ? css('--series-2') : css('--series-1');
+    el('line', {x1:X(r.lo), x2:X(r.hi), y1:yc, y2:yc, stroke:col, 'stroke-width': (r.all || r.grp) ? 6 : 3.5, 'stroke-linecap':'round', opacity: (r.all || r.grp || r.cut) ? 1 : 0.72}, svg);
+    el('circle', {cx:X(r.mid), cy:yc, r: (r.all || r.grp) ? 5 : 4, fill:css('--surface-1'), stroke:col, 'stroke-width':2}, svg);
+    const v = el('text', {x:X(r.hi)+8, y:yc+4, 'font-size':11.5, fill:css('--text-secondary')}, svg); v.textContent = fmt(r.hi-r.lo);
+    const hit = el('rect', {x:0, y:m.t+i*rh, width:W, height:rh, fill:'transparent'}, svg);
+    const varLine = (r.dVar !== undefined && full.v > 0) ? `<br>Variansfall når slått av: ${Math.round(r.dVar/full.v*100)} %` : '';
+    hit.addEventListener('pointerenter', () => showTip(box, `<b>${r.n}</b><br>${r.cut ? 'Grense' : '90 % mellom'} ${fmt(r.lo)} og ${fmt(r.hi)}${r.cut ? '' : '<br>Median ' + fmt(r.mid)}<br>Spenn ${fmt(r.hi-r.lo)} poeng${varLine}`, X(r.mid), m.t+i*rh+4));
+    hit.addEventListener('pointerleave', () => hideTip(box));
+  });
+  const top = singles[0], second = singles[1], tr = singles.find(r => r.k === 'trekk');
+  $('tornTxt').textContent = `Samlet gir standpunkt (lærere og skole) et spenn på ${fmt(gStand.hi-gStand.lo)} poeng, mens alt rundt eksamen til sammen gir ${fmt(gExam.hi-gExam.lo)} poeng (selve eksamenstrekket gir ${fmt(tr.hi-tr.lo)} poeng). Målt etter hvor mye den samlede usikkerheten faktisk faller når hver faktor fjernes fra full modell, veier «${top.n.toLowerCase()}» og «${second.n.toLowerCase()}» tyngst. Faktorene legges ikke rett sammen: til sammen gir de ${fmt(full.hi - full.lo)} poeng, fordi støy fra ulike kilder delvis jevner seg ut. Grensa flytter seg i tillegg ${fmt(cutMax-cutMin)} poeng fra år til år.` + (P.level >= 5.7 ? ' For en elev nær toppen trekker tilfeldighetene mest nedover, fordi ingen kan få mer enn 6. Det er dette taket som gjør toppstudier ekstra sårbare for uflaks.' : '');
+}
+
+let tmr; const sched = () => { clearTimeout(tmr); tmr = setTimeout(render, 60); };
+document.querySelectorAll('input,select').forEach(e => e.addEventListener('input', sched));
+let lastW = 0; window.addEventListener('resize', () => { const w = document.body.clientWidth; if (Math.abs(w-lastW) > 20){ lastW = w; sched(); } });
+render();
+</script>
+</body>
+</html>

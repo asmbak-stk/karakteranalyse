@@ -1,0 +1,49 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - modell/2_dashbord.html
+    - analyse/resultater.json
+    - modell/sim_resultater.json
+    - "!arkiv/**"
+    - "!docs/**"
+  render:
+    - index.qmd
+    - rapport.qmd
+    - simulator.qmd
+    - metode.qmd
+    - "!kronikk.qmd"
+    - "!arkiv/"
+    - "!docs/"
+
+lang: nb
+
+website:
+  title: "Blant de beste avgjør flaksen"
+  description: "Flaks, standpunktpraksis og opptaksgrenser i norsk videregående skole."
+  site-url: https://asmbak-stk.github.io/karakteranalyse
+  navbar:
+    left:
+      - text: "Kortversjon"
+        href: index.qmd
+      - text: "Arbeidsnotat"
+        href: rapport.qmd
+      - text: "Simulator"
+        href: simulator.qmd
+      - text: "Metode & data"
+        href: metode.qmd
+    right:
+      - icon: github
+        href: https://github.com/asmbak-stk/karakteranalyse
+        aria-label: GitHub-arkiv
+  page-footer:
+    left: "Versjon 1.0 · Tekst: CC BY 4.0 · Kode: MIT"
+    right: "Bygget med Quarto · Reproduserbar fra åpne Udir- og DBH-data"
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-title: "Innhold"
+    code-fold: true
+    smooth-scroll: true

@@ -1,0 +1,1373 @@
+orgnr,skole,aar,Skolebidrag - karakterpoeng,Nedre grense,Øvre grense,Antall elever,Faktiske karakterpoeng,Forventede karakterpoeng
+974587742,Asker videregående skole,201606,0.3,-1.2,1.8,599,46.1,45.8
+974587637,Bjertnes videregående skole,201606,0.0,-1.5,1.6,434,38.6,38.5
+974587602,Bjørkelangen videregående skole,201606,-1.6,-3.1,0.0,318,38.5,40.1
+974587831,Bleiker videregående skole,201606,-1.9,-3.8,-0.1,51,30.8,32.8
+974587882,Drømtorp videregående skole,201606,-0.4,-2.2,1.3,84,36.6,37.1
+974587890,Dønski videregående skole,201606,-0.1,-1.6,1.4,423,36.4,36.6
+974587661,Eidsvoll videregående skole,201606,-2.0,-3.5,-0.5,383,37.8,39.8
+974587726,Eikeli videregående skole,201606,-0.9,-2.4,0.6,382,38.3,39.2
+988843709,Frogn videregående skole,201606,-0.4,-1.9,1.1,521,40.7,41.1
+974587807,Hvam videregående skole,201606,0.3,-1.3,1.9,146,37.0,36.7
+974587645,Jessheim videregående skole,201606,0.4,-1.1,1.8,680,39.8,39.5
+974587750,Lillestrøm videregående skole,201606,0.6,-0.9,2.1,640,46.7,46.1
+974587610,Lørenskog videregående skole,201606,-1.9,-3.4,-0.4,686,38.3,40.1
+991815325,Mailand videregående skole,201606,0.5,-1.0,2.0,462,43.1,42.5
+974587734,Nadderud videregående skole,201606,1.3,-0.2,2.8,464,48.2,46.9
+988084948,Nannestad videregående skole,201606,0.8,-0.7,2.3,365,41.8,41.0
+974587653,Nes videregående skole,201606,0.1,-1.5,1.6,325,39.0,38.9
+974587599,Nesbru videregående skole,201606,0.5,-1.0,2.0,460,40.4,39.9
+974587572,Nesodden videregående skole,201606,1.2,-0.4,2.7,353,42.1,40.9
+990672962,Norges Toppidrettsgymnas Bærum AS,201606,0.5,-1.0,2.1,278,44.0,43.4
+974587580,Roald Amundsen videregående skole,201606,1.0,-0.5,2.5,424,39.4,38.4
+974587866,Rosenvilde videregående skole,201606,1.2,-0.4,2.7,465,41.8,40.6
+974587823,Rud videregående skole,201606,0.0,-1.6,1.5,284,42.4,42.5
+974587769,Rælingen videregående skole,201606,0.8,-0.7,2.3,472,36.2,35.4
+988835064,Sandvika videregående skole,201606,0.5,-1.0,2.0,565,44.2,43.7
+974587629,Skedsmo videregående skole,201606,0.6,-0.9,2.1,548,41.9,41.3
+974587696,Ski videregående skole,201606,1.1,-0.4,2.6,558,45.1,44.0
+974587718,Stabekk videregående skole,201606,0.7,-0.8,2.3,355,43.3,42.6
+974587858,Strømmen videregående skole,201606,0.1,-1.7,2.0,59,35.9,35.8
+874587842,Sørumsand videregående skole,201606,-1.5,-3.1,0.0,204,34.9,36.4
+874587702,Valler videregående skole,201606,1.0,-0.5,2.5,487,48.2,47.2
+974587815,Vestby videregående skole,201606,-0.1,-1.7,1.4,265,39.7,39.8
+974587564,Ås videregående skole,201606,1.2,-0.3,2.8,459,43.0,41.7
+974573873,Arendal videregående skole Avd Tyholmen,201606,-0.1,-1.6,1.4,682,40.1,40.2
+974573881,Dahlske videregående skole,201606,0.7,-0.8,2.2,467,42.0,41.3
+974117738,Drottningborg Vgs AS,201606,-0.7,-2.3,0.9,201,44.3,45.0
+974573857,Lillesand videregående skole,201606,-0.9,-2.4,0.7,239,38.6,39.5
+974573806,Risør videregående skole,201606,2.4,0.8,4.0,139,40.5,38.2
+974573814,Sam Eyde videregående skole,201606,-3.2,-4.8,-1.7,234,34.4,37.6
+874573892,Setesdal vidaregåande skule,201606,1.3,-0.3,2.8,215,40.1,38.9
+974573865,Tvedestrand videregående skole,201606,-0.3,-1.9,1.2,210,36.7,37.0
+985500568,Akademiet Drammen AS,201606,1.1,-0.5,2.6,199,47.8,46.7
+988938424,Akademiet Ypsilon videregående skole AS,201606,2.0,0.5,3.6,193,36.0,33.9
+986737162,Briskeby videregående skole AS,201606,-2.7,-4.9,-0.5,27,34.0,36.7
+974606216,Buskerud videregående skole,201606,-0.8,-2.4,0.7,257,38.6,39.5
+874605972,Drammen videregående skole,201606,-0.6,-2.1,0.9,1117,42.2,42.8
+974605988,Eiker videregående skole,201606,1.0,-0.5,2.5,373,42.4,41.4
+974606194,Gol vidaregåande skule,201606,-0.6,-2.1,0.9,315,40.3,40.9
+996789845,Heltberg private gymnas Drammen AS,201606,-3.8,-5.4,-2.1,113,39.5,43.2
+974605929,Hønefoss videregående skole,201606,2.6,0.9,4.3,91,39.3,36.7
+974605996,Kongsberg videregående skole,201606,-0.5,-2.0,1.0,580,40.7,41.3
+974606135,Lier videregående skole,201606,-1.0,-2.8,0.7,81,30.1,31.1
+974176122,Norges Toppidrettsgymnas Geilo AS,201606,1.2,-0.5,2.8,98,47.1,46.0
+974606232,Numedal videregående skole,201606,2.3,0.4,4.1,48,39.2,37.0
+974606208,Ringerike videregående skole,201606,1.0,-0.5,2.5,533,40.9,40.0
+974605953,Røyken videregående skole,201606,-0.9,-2.4,0.6,443,38.3,39.2
+974605961,St Hallvard videregående skole,201606,0.0,-1.5,1.5,633,42.6,42.6
+973255754,Tyrifjord videregående skole,201606,0.1,-1.5,1.7,154,38.8,38.7
+974605910,Ål vidaregåande skole Avd Ål,201606,0.3,-2.0,2.6,23,38.1,37.8
+974605937,Åssiden videregående skole,201606,-0.5,-2.3,1.4,53,34.3,34.8
+974622750,Alta videregående skole,201606,0.1,-1.4,1.6,486,39.4,39.3
+874622702,Hammerfest videregående skole,201606,-4.9,-6.5,-3.3,147,34.0,38.9
+974622726,Kirkenes videregående skole,201606,-0.5,-2.1,1.1,159,40.4,40.9
+974622742,Lakselv videregående skole,201606,2.2,0.5,4.0,73,39.8,37.6
+974622734,Nordkapp videregående skole,201606,1.6,-0.2,3.4,69,41.5,39.9
+974760061,Samisk videregående skole Karasjok,201606,0.7,-1.0,2.4,75,37.5,36.8
+974759896,Samisk videregående skole og reindriftsskole Kautokeino,201606,1.6,-0.3,3.6,41,37.1,35.5
+974622718,Vadsø videregående skole,201606,-1.5,-3.1,0.1,148,38.1,39.7
+974622777,Vardø videregående skole,201606,-2.6,-4.6,-0.5,33,39.4,41.9
+974571900,Elverum videregående skole,201606,0.3,-1.2,1.8,439,38.8,38.5
+974571919,Hamar katedralskole,201606,0.9,-0.6,2.3,743,40.5,39.7
+974572060,Jønsberg videregående skole,201606,-5.5,-7.5,-3.4,35,30.8,36.2
+974572036,Koppang videregående skole (Nedlagt),201606,-0.6,-2.6,1.3,41,39.5,40.1
+970963847,Nord-Østerdal videregående skole,201606,0.8,-0.8,2.3,331,41.0,40.2
+986147667,Norges Toppidrettsgymnas Kongsvinger AS,201606,0.3,-1.4,1.9,117,41.8,41.5
+974571897,Ringsaker videregående skole,201606,-2.5,-4.0,-0.9,384,36.1,38.6
+974571943,Sentrum videregående skole,201606,3.8,2.0,5.7,53,36.0,32.2
+974572117,Skarnes videregående skole,201606,2.7,1.1,4.3,217,40.5,37.8
+974571986,Solør videregående skole Avd Flisa,201606,-2.2,-3.8,-0.6,147,35.7,37.9
+974572079,Stange videregående skole,201606,-1.2,-2.7,0.3,395,40.0,41.2
+974571935,Storhamar videregående skole,201606,1.3,-0.4,2.9,121,36.8,35.6
+974572028,Trysil videregående skole,201606,-2.8,-4.5,-1.2,138,36.1,39.0
+913391470,Wang Hamar AS,201606,2.4,0.6,4.1,67,43.5,41.1
+974571978,Øvrebyen videregående skole,201606,0.3,-1.3,1.8,424,40.1,39.8
+986900055,Akademiet Bergen Fpg AS,201606,-0.8,-2.5,0.8,111,33.3,34.2
+999546560,Amalie Skram videregående skole,201606,-0.8,-2.3,0.7,805,44.7,45.6
+974557533,Askøy videregående skole,201606,-0.4,-2.0,1.1,269,37.8,38.2
+974557509,Austrheim vidaregåande skule,201606,-2.8,-4.6,-1.1,81,34.0,36.8
+874557102,Bergen katedralskole,201606,2.2,0.6,3.7,377,46.6,44.4
+988602671,Bergen Private gymnas AS,201606,-1.1,-2.6,0.4,443,37.6,38.7
+974557126,Bømlo vidaregåande skule,201606,0.0,-1.6,1.6,162,40.7,40.7
+882067432,Danielsen Intensivgymnas,201606,-0.9,-2.8,1.0,48,38.4,39.3
+873159642,Danielsen videregående skole,201606,1.1,-0.5,2.6,391,42.1,41.1
+874557722,Etne vidaregåande skule (Nedlagt),201606,6.4,4.3,8.4,34,43.1,36.7
+974557002,Fana gymnas (Nedlagt),201606,-0.9,-2.5,0.6,270,38.6,39.5
+974557630,Fitjar vidaregåande skule,201606,-3.3,-5.4,-1.3,33,32.0,35.4
+974117959,Framnes Kristne vidaregåande skule,201606,-0.9,-2.4,0.7,248,40.3,41.2
+874557552,Fusa vidaregåande skule,201606,2.3,0.4,4.1,49,39.2,36.9
+974557584,Fyllingsdalen videregående skole,201606,0.4,-1.2,1.9,346,37.5,37.1
+974557339,Knarvik vidaregåande skule,201606,0.0,-1.5,1.5,321,40.8,40.8
+974117967,Kongshaug Musikkgymnas,201606,0.9,-0.8,2.6,101,47.2,46.3
+974557045,Kvam vidaregåande skule,201606,-0.4,-2.1,1.2,133,40.2,40.6
+974557282,Kvinnherad vidaregåande skule,201606,-1.1,-2.6,0.5,193,36.5,37.5
+974557355,Laksevåg og Bergen Maritime videregående skole,201606,-1.3,-2.9,0.2,259,34.3,35.6
+974557096,Langhaugen videregående skole,201606,0.5,-1.0,2.0,578,44.5,44.0
+985076308,Metis videregående AS,201606,0.2,-1.4,1.7,378,40.4,40.3
+993527084,Nordahl Grieg videregående skole,201606,0.2,-1.3,1.7,558,42.4,42.2
+974557290,Odda vidaregåande skule,201606,-1.1,-2.7,0.5,168,38.2,39.3
+989630008,Olsvikåsen videregående skole,201606,-0.5,-2.0,1.1,271,38.6,39.1
+974556995,Os gymnas,201606,2.0,0.5,3.6,226,43.0,41.0
+974557576,Os vidaregåande skule,201606,0.4,-1.6,2.4,38,32.5,32.1
+974557150,Osterøy vidaregåande skule,201606,1.2,-0.6,3.0,68,41.1,39.9
+974557142,Sandsli videregående skole,201606,0.0,-1.5,1.5,414,41.6,41.6
+974557320,Slåtthaug videregående skole,201606,1.4,-0.5,3.3,48,32.0,30.6
+974557568,Sotra vidaregåande skule,201606,0.4,-1.1,1.9,380,38.9,38.6
+974117045,St Paul skole,201606,-0.4,-2.0,1.1,205,37.2,37.7
+974557703,Stend vidaregåande skule,201606,0.0,-1.5,1.6,207,43.5,43.5
+974557029,Stord vidaregåande skule,201606,1.1,-0.4,2.6,438,41.7,40.6
+974557061,Tertnes vidaregåande skule,201606,0.7,-0.8,2.3,341,41.9,41.1
+974557088,U Pihls skole (Nedlagt),201606,0.4,-1.1,2.0,283,39.3,38.9
+974557037,Voss gymnas (Nedlagt),201606,-0.8,-2.3,0.7,294,41.0,41.8
+974557614,Voss Husflidskule (Nedlagt),201606,1.6,-0.7,3.9,21,41.2,39.6
+974557312,Voss vidaregåande skule (Nedlagt),201606,1.0,-1.1,3.0,36,35.6,34.6
+974557487,Årstad videregående skole,201606,-0.4,-2.3,1.5,48,29.9,30.3
+974557479,Åsane vidaregåande skule,201606,1.2,-0.6,3.1,48,32.4,31.2
+888535322,Akademiet Vgs Møre AS,201606,-0.6,-2.3,1.1,97,35.5,36.1
+984800746,Akademiet Vgs Ålesund AS,201606,0.1,-1.5,1.7,178,37.4,37.3
+974576473,Atlanten videregående skole,201606,0.8,-0.7,2.3,495,42.1,41.3
+974576554,Borgund vidaregåande skole,201606,5.7,3.5,7.9,27,39.7,34.0
+974576503,Fagerlia - Ålesund videregående skole Avd Fagerlia,201606,0.4,-1.1,1.9,590,41.4,41.1
+974576538,Fagerlia - Ålesund videregående skole Avd Ålesund,201606,-0.5,-2.1,1.0,401,40.6,41.1
+974576708,Fræna vidaregåande skole,201606,2.1,0.4,3.7,134,41.8,39.7
+974576716,Haram vidaregåande skule,201606,-5.8,-7.4,-4.2,130,35.4,41.2
+974576481,Herøy vidaregåande skule Avd Fosnavåg,201606,-4.0,-6.2,-1.8,27,32.4,36.4
+974576589,Kristiansund videregående skole,201606,2.1,0.2,3.9,57,35.6,33.6
+974576422,Molde videregående skole,201606,1.2,-0.3,2.7,616,43.6,42.4
+974576562,Rauma videregående skole,201606,-0.7,-2.5,1.0,76,39.8,40.6
+974576546,Romsdal videregående skole,201606,1.6,0.0,3.2,202,38.4,36.8
+974577267,Spjelkavik videregående skole,201606,1.2,-0.3,2.8,417,42.8,41.6
+974576686,Stranda vidaregåande skule,201606,0.2,-1.4,1.9,129,38.0,37.7
+974576570,Sunndal vidaregåande skole,201606,-1.7,-3.3,-0.1,156,38.5,40.2
+974576651,Surnadal vidaregåande skule,201606,0.6,-1.0,2.3,137,40.6,40.0
+974576694,Sykkylven vidaregåande skule,201606,-0.7,-2.3,0.9,159,37.5,38.1
+974745607,Tingvoll vidaregåande skole,201606,1.7,-0.1,3.6,62,38.3,36.5
+974576430,Ulstein vidaregåande skule,201606,-0.5,-2.0,1.0,365,40.7,41.2
+974117711,Vestborg Vgs,201606,-3.2,-5.0,-1.5,79,36.1,39.3
+874576492,Volda vidaregåande skule,201606,1.9,0.4,3.4,421,43.3,41.4
+974621029,Andøy videregående skole,201606,-2.1,-3.9,-0.3,54,34.9,37.0
+974621134,Aust-Lofoten videregående skole,201606,-2.8,-4.4,-1.2,161,37.9,40.8
+974621215,Bodin videregående skole,201606,-1.0,-2.5,0.5,544,41.7,42.7
+974621223,Bodø videregående skole,201606,-0.9,-2.4,0.6,616,38.9,39.8
+974621401,Brønnøysund videregående skole,201606,1.4,-0.2,2.9,210,39.1,37.7
+974621290,Fauske videregående skole,201606,-1.3,-2.9,0.3,174,37.5,38.8
+974621037,Hadsel videregående skole,201606,-1.5,-3.1,0.1,134,36.4,37.9
+974621282,Knut Hamsun videregående skole Joarkkaskåvllå,201606,-0.7,-2.4,1.0,97,37.4,38.1
+973494694,Kristen videregående skole Nordland,201606,0.6,-1.2,2.4,63,37.5,36.9
+974621193,Meløy videregående skole,201606,-2.0,-3.7,-0.3,93,38.1,40.1
+974621355,Mosjøen videregående skole,201606,0.7,-0.8,2.3,299,38.9,38.2
+974041707,Narvik videregående skole,201606,-0.5,-2.1,1.0,458,38.0,38.5
+974621304,Polarsirkelen videregående skole,201606,-0.4,-1.9,1.1,582,39.4,39.8
+974621274,Saltdal videregående skole,201606,0.5,-1.2,2.2,83,37.1,36.6
+874621382,Sandnessjøen videregående skole,201606,1.4,-0.1,3.0,203,41.6,40.2
+974621053,Sortland videregående skole Avd Sortland,201606,0.6,-0.9,2.1,402,38.7,38.1
+974621169,Vest-Lofoten videregående skole,201606,-1.8,-3.4,-0.3,262,38.4,40.2
+974560771,Grong videregående skole,201606,0.0,-1.6,1.6,130,39.9,39.9
+974560798,Inderøy videregående skole,201606,0.1,-1.5,1.6,213,40.7,40.7
+974560755,Johan Bojer videregående skole Skolested Leksvik,201606,3.3,1.4,5.3,43,40.6,37.3
+974560704,Levanger videregående skole,201606,-1.5,-3.0,0.1,324,38.0,39.4
+974560763,Meråker videregående skole,201606,-2.0,-3.6,-0.4,172,40.1,42.1
+974560712,Olav Duun videregående skole,201606,-0.6,-2.1,1.0,403,38.8,39.3
+974560720,Ole Vig videregående skole,201606,-2.1,-3.6,-0.6,474,38.9,41.0
+974560690,Steinkjer videregående skole,201606,-0.7,-2.2,0.8,492,39.0,39.6
+974560747,Verdal videregående skole,201606,-1.1,-2.7,0.4,231,38.0,39.1
+974560739,Ytre Namdal videregående skole,201606,-1.3,-2.9,0.3,136,39.8,41.1
+974597373,Dokka videregående skole,201606,-3.2,-4.9,-1.6,110,34.6,37.9
+974597195,Gausdal videregående skole,201606,-3.4,-4.9,-1.9,265,36.0,39.4
+974597284,Gjøvik videregående skole,201606,-1.2,-2.7,0.3,602,40.3,41.5
+998513448,Hadeland videregående skole,201606,1.2,-0.3,2.7,450,40.8,39.6
+974597322,Lena-Valle videregående skole Avd Lena,201606,-0.4,-2.0,1.1,277,38.9,39.3
+874597252,Lillehammer videregående skole Avd Sør,201606,-1.2,-2.7,0.3,566,41.6,42.8
+974597438,Mesna videregående skole (Nedlagt),201606,-3.2,-5.2,-1.1,35,32.8,35.9
+974597217,Nord-Gudbrandsdal Videregåande skule Avd Lom,201606,-1.1,-2.7,0.6,98,40.3,41.3
+974597209,Nord-Gudbrandsdal Videregåande skule Avd Otta,201606,-1.3,-2.9,0.2,176,37.9,39.3
+873600152,Norges Toppidrettsgymnas Lillehammer AS,201606,2.2,0.7,3.8,264,44.4,42.1
+974597330,Raufoss videregående skole,201606,-0.7,-2.4,1.0,79,36.1,36.8
+974597381,Valdres vidaregåande skule,201606,0.2,-1.4,1.7,273,40.9,40.8
+974597233,Vinstra vidaregåande skule,201606,-0.3,-1.9,1.2,221,39.3,39.6
+887664102,Akademiet Oslo AS,201606,0.0,-1.5,1.5,337,35.8,35.9
+974591006,Bjerke videregående skole,201606,-1.3,-2.8,0.2,613,38.0,39.3
+990574898,Bjørnholt videregående skole,201606,-1.3,-2.8,0.2,327,33.5,34.8
+912703312,Blindern videregående skole,201606,-0.2,-1.7,1.3,597,39.7,39.9
+912001709,Edvard Munch videregående skole,201606,-1.5,-3.0,0.1,296,41.6,43.1
+974590999,Elvebakken videregående skole,201606,0.6,-0.9,2.1,636,49.9,49.3
+974591022,Etterstad videregående skole,201606,1.4,-0.5,3.2,54,31.4,30.0
+974590867,Foss videregående skole,201606,0.8,-0.7,2.3,618,46.7,45.9
+995821664,Fyrstikkalleen skole,201606,-1.4,-3.0,0.1,355,41.1,42.5
+974590891,Hartvig Nissens skole,201606,0.4,-1.1,1.9,552,41.1,40.7
+974590956,Hellerud videregående skole,201606,-0.1,-1.6,1.4,319,31.1,31.2
+974192020,Heltberg private gymnas,201606,0.6,-1.0,2.2,201,34.5,33.9
+988938386,Heltberg private gymnas Bislett AS,201606,2.3,0.7,3.8,195,33.7,31.4
+912001008,Hersleb videregående skole,201606,-1.9,-3.4,-0.4,225,29.9,31.8
+999173926,Kongshavn videregående skole,201606,0.6,-0.9,2.1,509,40.6,40.1
+974117797,Kristelig gymnasium Videregående skole,201606,1.3,-0.2,2.8,501,46.3,45.0
+899178092,Kuben videregående skole,201606,-0.6,-2.1,0.9,378,37.6,38.2
+974590913,Lambertseter videregående skole,201606,-0.4,-1.9,1.1,816,43.3,43.7
+996216454,Nydalen videregående skole,201606,-1.0,-2.5,0.5,556,45.2,46.2
+974590883,Oslo Handelsgymnasium,201606,1.8,0.3,3.3,823,45.8,44.0
+874590932,Oslo katedralskole,201606,0.6,-0.9,2.1,571,48.9,48.2
+972286389,Oslo private gymnasium AS,201606,-0.5,-2.1,1.1,175,44.9,45.5
+971816309,Otto Treider private gymnas AS,201606,-2.9,-4.5,-1.4,217,35.4,38.3
+974590948,Persbråten videregående skole,201606,0.0,-1.5,1.5,443,33.8,33.8
+974591065,Stovner videregående skole,201606,-0.7,-2.2,0.8,409,31.3,32.0
+974590964,Ullern videregående skole,201606,0.5,-1.0,2.0,512,46.8,46.3
+974590972,Ulsrud videregående skole,201606,-2.8,-4.3,-1.3,425,32.1,35.0
+971816317,Wang videregående Skole/ Wang Toppidrett,201606,3.0,1.5,4.5,544,46.0,43.0
+987546603,Akademiet Sandnes,201606,-0.4,-2.0,1.2,184,43.9,44.3
+974624532,Bergeland videregående skole,201606,0.5,-1.0,2.0,281,33.8,33.3
+913385632,Bryne vidaregåande skule,201606,0.7,-0.8,2.2,571,40.5,39.7
+974624478,Dalane videregående skole,201606,0.9,-0.7,2.4,253,41.4,40.5
+974624516,Gand videregående skole,201606,-2.4,-4.2,-0.5,55,34.8,37.2
+974624648,Godalen videregående skole,201606,-3.7,-5.9,-1.5,25,25.3,29.0
+974624486,Haugaland videregående skole,201606,-0.8,-2.6,0.9,80,31.3,32.1
+971816287,Haugesund Toppidrettsgymnas AS,201606,-0.1,-1.6,1.5,276,39.5,39.6
+974624370,Hetland videregående skole,201606,-0.1,-1.6,1.4,481,43.3,43.4
+990183449,Jåttå videregående skole,201606,0.2,-1.4,1.8,200,40.7,40.5
+974624389,Kopervik videregående skole,201606,-1.0,-2.5,0.6,351,38.7,39.6
+874117722,Lundeneset Vgs,201606,1.3,-0.4,2.9,122,45.0,43.7
+974624664,Randaberg videregående skole,201606,-0.2,-1.8,1.3,359,39.6,39.8
+974624397,Sandnes videregående skole,201606,0.1,-1.4,1.6,932,42.9,42.8
+874624632,Sauda vidaregåande skule,201606,-0.1,-1.7,1.4,215,41.0,41.2
+974624362,Skeisvang videregående skole,201606,-1.0,-2.5,0.5,682,43.4,44.5
+974624672,Sola videregående skole,201606,-1.2,-2.7,0.3,441,36.2,37.4
+974624427,St Svithun videregående skole,201606,-1.0,-2.5,0.5,735,41.2,42.2
+974624443,St. Olav videregående skole,201606,0.9,-0.6,2.4,691,47.7,46.7
+974624400,Stavanger katedralskole,201606,0.5,-1.0,2.0,509,48.0,47.5
+974624419,Strand videregående skole,201606,-1.1,-2.6,0.5,268,41.7,42.8
+973157221,Tryggheim vidaregåande skule,201606,1.6,0.1,3.2,233,46.1,44.4
+974624435,Vardafjell videregående skole,201606,1.6,0.1,3.1,386,40.8,39.2
+994507508,Vågen videregående skole,201606,-1.2,-2.7,0.3,474,41.3,42.5
+988586102,Wang Toppidrett Stavanger AS,201606,0.8,-0.8,2.3,183,42.9,42.1
+974624451,Øksnevad vidaregåande skole,201606,-2.3,-4.5,0.0,25,30.9,33.1
+974557134,Ølen vidaregåande skule,201606,0.3,-1.3,2.0,112,41.6,41.2
+974571137,Dale vidaregåande skule,201606,1.2,-0.5,2.9,103,41.2,40.0
+874571172,Eid vidaregåande skule,201606,0.9,-0.7,2.5,190,42.1,41.2
+974571161,Firda vidaregåande skule,201606,1.5,-0.1,3.0,305,43.7,42.2
+974571145,Flora vidaregåande skule,201606,0.8,-0.8,2.3,296,40.3,39.5
+974571102,Hafstad videregående skule,201606,0.3,-1.2,1.8,429,42.3,42.0
+974571080,Høyanger vidaregåande skule,201606,3.0,1.2,4.7,80,44.2,41.2
+974571188,Måløy vidaregåande skule,201606,1.5,-0.3,3.2,86,43.2,41.7
+974571056,Sogndal vidaregåande skule,201606,0.8,-0.7,2.3,365,42.5,41.7
+974571153,Stryn vidaregåande skule,201606,-4.2,-5.8,-2.6,161,36.4,40.6
+974151537,Sygna Vgs,201606,-1.7,-3.3,-0.1,145,36.8,38.6
+874571032,Årdal vidaregåande skule,201606,0.8,-0.9,2.5,98,42.6,41.8
+971816279,Bybroen videregående skole AS,201606,0.1,-1.5,1.8,103,31.5,31.4
+984477112,Byåsen videregående skole,201606,0.1,-1.4,1.6,493,41.2,41.1
+996772772,Charlottenlund videregående skole,201606,1.0,-0.5,2.6,503,40.8,39.8
+974557975,Fosen videregående skole,201606,-0.4,-2.0,1.2,147,39.7,40.1
+974557983,Gauldal videregående skole,201606,-1.1,-2.7,0.5,138,37.1,38.2
+974558009,Guri Kunna videregående skole,201606,-1.8,-3.7,0.1,46,35.1,37.0
+974558017,Guri Kunna videregående skole Avd Hitra,201606,-0.2,-2.0,1.5,72,35.5,35.7
+974557991,Heimdal videregående skole,201606,-0.5,-2.0,1.0,566,40.4,40.9
+974558025,Johan Bojer videregående skole Skolested Rissa,201606,1.8,0.0,3.5,68,44.1,42.3
+974149699,Kristen videregående skole Trøndelag,201606,0.7,-0.8,2.3,383,44.3,43.6
+874558052,Kyrksæterøra videregående skole,201606,-3.0,-4.7,-1.2,73,35.3,38.2
+974558378,Malvik videregående skole,201606,-0.3,-1.8,1.3,256,39.6,39.9
+874558362,Melhus videregående skole,201606,0.6,-0.9,2.2,258,39.4,38.7
+974558041,Oppdal videregående skole,201606,-0.7,-2.3,0.9,156,39.0,39.7
+974557967,Orkdal vidaregåande skole,201606,-1.1,-2.7,0.4,341,37.5,38.6
+974558130,Røros videregående skole,201606,2.2,0.5,3.9,106,43.6,41.4
+974558068,Selbu videregående skole,201606,1.7,-0.2,3.6,46,41.6,39.9
+974558076,Skjetlein videregående skole,201606,1.1,-0.6,2.9,89,32.0,30.8
+996772810,Strinda videregående skole,201606,-1.2,-2.7,0.3,636,39.9,41.1
+995415372,Thora Storm videregående skole,201606,-0.5,-2.0,1.0,477,43.1,43.5
+974558386,Tiller videregående skole,201606,-0.7,-2.3,0.9,221,34.3,35.0
+974557908,Trondheim katedralskole,201606,0.5,-1.1,2.0,433,44.8,44.4
+974558033,Åfjord videregående skole,201606,-1.5,-3.3,0.3,68,37.6,39.1
+974568098,Bamble videregående skole Avd Grasmyr,201606,2.2,0.6,3.8,187,38.9,36.7
+974567997,Bø vidaregåande skule,201606,-0.3,-1.8,1.2,330,40.7,40.9
+974568071,Hjalmar Johansen videregående skole,201606,-1.6,-3.2,-0.1,231,36.5,38.1
+974568004,Kragerø videregående skole,201606,0.0,-1.5,1.6,237,38.0,38.0
+974085062,Kvitsund gymnas,201606,-1.3,-2.9,0.3,176,39.9,41.2
+974568187,Nome videregående skole Avd Søve,201606,3.1,0.7,5.4,20,33.2,30.1
+974568012,Notodden videregående skole,201606,1.5,0.0,3.1,256,40.8,39.2
+974568020,Porsgrunn videregående skole,201606,1.0,-0.5,2.5,546,40.8,39.8
+874568082,Rjukan videregående skole,201606,-2.5,-4.3,-0.8,88,36.5,39.1
+974568039,Skien videregående skole,201606,1.5,0.0,2.9,856,41.1,39.7
+974568152,Skogmo videregående skole,201606,3.9,2.1,5.8,55,40.7,36.8
+888361332,Stiftelsen Telemark Toppidrett gymnas,201606,3.3,1.8,4.9,218,42.9,39.5
+974568055,Vest-Telemark vidaregåande skule,201606,1.0,-0.7,2.7,84,42.5,41.5
+974546817,Bardufoss videregående skole,201606,-1.3,-2.9,0.2,189,38.1,39.4
+974546892,Breivang videregående skole,201606,-3.2,-5.0,-1.3,53,37.0,40.2
+974546671,Heggen videregående skole,201606,-0.1,-1.6,1.4,477,41.1,41.1
+974546744,Kongsbakken videregående skole,201606,-1.4,-2.9,0.1,607,42.8,44.2
+974546906,Kvaløya videregående skole,201606,-1.8,-3.4,-0.3,295,35.4,37.2
+974117703,Nordborg Vgs,201606,-2.2,-4.3,0.0,27,35.3,37.5
+974546922,Nordkjosbotn videregående skole,201606,0.3,-1.4,2.0,94,37.5,37.2
+974546957,Nord-Troms videregående skole Avd Nordreisa,201606,-1.4,-3.0,0.2,176,37.5,38.8
+991575731,Norges Toppidrettsgymnas Tromsø AS,201606,2.3,0.5,4.0,80,45.4,43.1
+974546698,Senja videregående skole Avd Finnfjordbotn,201606,-3.0,-4.6,-1.4,219,37.2,40.2
+974546809,Sjøvegan videregående skole,201606,2.0,0.3,3.7,94,40.1,38.1
+974056925,Stangnes Rå videregående skole Avd Rå,201606,-8.2,-10.1,-6.4,52,30.1,38.4
+974546760,Stangnes Rå videregående skole Avd Stangnes,201606,-3.6,-5.4,-1.8,65,32.2,35.8
+974546868,Tromsdalen videregående skole,201606,-0.2,-1.7,1.3,593,41.8,42.1
+982759846,Akademiet Kristiansand AS,201606,3.2,0.9,5.6,20,40.7,37.5
+974595141,Flekkefjord videregående skole Studiested Flekkefjord,201606,0.4,-1.1,1.9,487,40.2,39.8
+994557416,Kristen Vgs Vennesla AS,201606,1.7,0.0,3.4,82,38.4,36.7
+974594994,Kristiansand katedralskole Gimle,201606,0.4,-1.0,1.9,1065,44.1,43.6
+974595117,Kvadraturen videregående skole,201606,-1.2,-2.7,0.3,246,32.7,33.9
+973149776,Kvs-Lyngdal AS,201606,1.1,-0.5,2.6,171,42.4,41.3
+974595125,Mandal videregående skole,201606,0.3,-1.2,1.8,466,39.9,39.6
+974595060,Sirdal videregående skole,201606,1.7,0.0,3.5,73,40.5,38.7
+874595152,Tangen videregående skole,201606,0.1,-1.4,1.7,309,34.7,34.6
+974595044,Vennesla videregående skole,201606,0.4,-1.2,2.0,190,39.3,38.9
+974595001,Vågsbygd videregående skole,201606,0.8,-0.7,2.4,594,43.6,42.7
+974575086,Færder videregående skole,201606,2.5,0.9,4.2,98,36.9,34.4
+990745277,Gjennestad videregående skole,201606,-1.5,-3.4,0.4,47,35.3,36.8
+974574993,Greveskogen videregående skole,201606,0.9,-0.6,2.4,752,41.8,40.9
+874575062,Holmestrand videregående skole,201606,-1.3,-2.9,0.3,182,35.3,36.6
+974574985,Horten videregående skole avd Bekkegata (Nedlagt),201606,-1.1,-2.6,0.4,541,39.8,40.9
+974575051,Melsom videregående skole,201606,-0.6,-2.4,1.3,54,38.8,39.4
+974575000,Nøtterøy videregående skole,201606,1.2,-0.3,2.7,390,42.1,41.0
+874575232,Re videregående skole,201606,0.8,-0.7,2.3,527,40.5,39.7
+974575116,Sande videregående skole,201606,-0.3,-1.8,1.3,260,41.3,41.6
+974575019,Sandefjord videregående skole,201606,1.2,-0.2,2.7,1144,41.6,40.4
+973488783,Skagerak International School,201606,1.5,-0.8,3.8,22,44.9,43.3
+974575027,Thor Heyerdahl videregående skole,201606,-0.8,-2.3,0.7,865,39.1,39.8
+995354071,Wang Tønsberg AS,201606,2.1,0.5,3.7,208,43.5,41.4
+974544504,Askim videregående skole,201606,-1.6,-3.1,-0.1,582,37.4,39.0
+874544442,Borg videregående skole,201606,1.7,-0.6,3.9,23,33.4,31.8
+974544466,Frederik Ii videregående skole,201606,0.2,-1.2,1.7,935,39.5,39.3
+974544482,Glemmen videregående skole,201606,-0.5,-2.1,1.0,245,39.1,39.6
+974544490,Greåker videregående skole,201606,-0.2,-1.7,1.3,652,40.1,40.3
+974544563,Halden videregående skole,201606,-0.2,-1.7,1.3,572,38.6,38.8
+913279727,Hans Nielsen Hauge videregående skole,201606,0.9,-0.8,2.6,77,40.9,40.0
+974544520,Kalnes videregående skole,201606,-1.6,-3.2,0.1,103,33.2,34.8
+974544539,Kirkeparken videregående skole,201606,-0.1,-1.6,1.4,779,42.1,42.2
+974544547,Malakoff videregående skole,201606,0.6,-0.9,2.1,430,38.6,38.0
+974544512,Mysen videregående skole,201606,-0.5,-2.0,1.0,414,39.4,39.8
+874544582,St. Olav videregående skole,201606,1.2,-0.3,2.7,647,41.4,40.2
+986779795,Wang Fredrikstad AS,201606,2.1,0.5,3.7,179,44.6,42.5
+974587742,Asker videregående skole,201706,1.4,-0.1,2.9,600,46.8,45.5
+974587637,Bjertnes videregående skole,201706,-1.3,-2.8,0.3,420,38.9,40.2
+974587602,Bjørkelangen videregående skole,201706,-0.6,-2.2,0.9,353,39.1,39.7
+974587831,Bleiker videregående skole,201706,-2.1,-4.1,-0.1,38,30.5,32.6
+974587882,Drømtorp videregående skole,201706,-2.2,-3.9,-0.5,101,34.9,37.1
+974587890,Dønski videregående skole,201706,1.4,-0.2,2.9,391,39.6,38.2
+974587661,Eidsvoll videregående skole,201706,-0.1,-1.6,1.5,357,39.0,39.1
+974587726,Eikeli videregående skole,201706,1.2,-0.3,2.8,372,41.0,39.7
+988843709,Frogn videregående skole,201706,0.1,-1.4,1.7,509,41.2,41.0
+974587807,Hvam videregående skole,201706,-2.1,-3.7,-0.5,185,35.6,37.7
+974587645,Jessheim videregående skole,201706,-0.7,-2.2,0.8,680,40.5,41.2
+974587750,Lillestrøm videregående skole,201706,-0.1,-1.6,1.4,713,46.1,46.2
+974587610,Lørenskog videregående skole,201706,0.3,-1.3,1.8,678,40.0,39.7
+991815325,Mailand videregående skole,201706,0.2,-1.3,1.8,525,43.0,42.8
+974587734,Nadderud videregående skole,201706,2.0,0.5,3.6,469,49.4,47.4
+988084948,Nannestad videregående skole,201706,-2.3,-3.8,-0.7,428,39.6,41.9
+974587653,Nes videregående skole,201706,0.4,-1.2,2.0,283,40.5,40.1
+974587599,Nesbru videregående skole,201706,-0.7,-2.3,0.8,487,38.2,38.9
+974587572,Nesodden videregående skole,201706,-0.2,-1.7,1.4,355,41.9,42.1
+990672962,Norges Toppidrettsgymnas Bærum AS,201706,1.3,-0.3,2.9,281,45.2,43.8
+974587580,Roald Amundsen videregående skole,201706,-0.2,-1.8,1.3,439,39.7,39.9
+974587866,Rosenvilde videregående skole,201706,1.7,0.2,3.3,502,43.8,42.1
+974587823,Rud videregående skole,201706,1.3,-0.3,2.9,275,43.3,42.0
+974587769,Rælingen videregående skole,201706,-0.4,-2.0,1.1,484,36.1,36.5
+988835064,Sandvika videregående skole,201706,0.7,-0.8,2.3,639,44.1,43.3
+974587629,Skedsmo videregående skole,201706,-0.5,-2.1,1.0,523,41.8,42.3
+974587696,Ski videregående skole,201706,-1.2,-2.8,0.3,599,43.7,44.9
+974587718,Stabekk videregående skole,201706,3.0,1.4,4.6,351,46.0,43.0
+974587858,Strømmen videregående skole,201706,0.0,-1.9,1.9,47,35.3,35.3
+874587842,Sørumsand videregående skole,201706,-1.5,-3.1,0.1,221,35.3,36.7
+874587702,Valler videregående skole,201706,1.0,-0.5,2.6,510,48.1,47.0
+974587815,Vestby videregående skole,201706,0.8,-0.8,2.3,298,40.7,40.0
+974587564,Ås videregående skole,201706,1.3,-0.2,2.9,473,44.7,43.4
+974573873,Arendal videregående skole Avd Tyholmen,201706,0.7,-0.8,2.2,655,41.7,41.1
+974573881,Dahlske videregående skole,201706,0.3,-1.3,1.8,477,41.7,41.4
+974117738,Drottningborg Vgs AS,201706,0.1,-1.5,1.7,194,44.2,44.1
+974573857,Lillesand videregående skole,201706,-2.5,-4.1,-0.9,242,38.1,40.6
+974573806,Risør videregående skole,201706,-0.2,-1.8,1.5,153,40.3,40.5
+974573814,Sam Eyde videregående skole,201706,0.6,-1.0,2.1,276,37.0,36.5
+874573892,Setesdal vidaregåande skule,201706,-0.7,-2.3,0.9,206,39.9,40.6
+974573865,Tvedestrand videregående skole,201706,2.5,0.9,4.1,205,39.8,37.3
+985500568,Akademiet Drammen AS,201706,2.2,0.6,3.8,241,49.1,47.0
+988938424,Akademiet Ypsilon videregående skole AS,201706,-2.3,-3.9,-0.7,194,34.3,36.5
+986737162,Briskeby videregående skole AS,201706,1.0,-1.2,3.2,25,38.0,37.0
+974606216,Buskerud videregående skole,201706,-1.8,-3.4,-0.3,262,37.2,39.0
+874605972,Drammen videregående skole,201706,-0.4,-1.9,1.1,1115,42.3,42.7
+974605988,Eiker videregående skole,201706,0.9,-0.6,2.5,341,43.9,43.0
+974606194,Gol vidaregåande skule,201706,0.2,-1.3,1.8,298,41.6,41.4
+996789845,Heltberg private gymnas Drammen AS,201706,1.6,0.0,3.3,114,43.9,42.2
+974605929,Hønefoss videregående skole,201706,-0.9,-2.6,0.7,132,38.2,39.1
+974605996,Kongsberg videregående skole,201706,0.3,-1.2,1.9,597,41.6,41.2
+974606135,Lier videregående skole,201706,-1.2,-2.9,0.6,86,33.9,35.0
+974176122,Norges Toppidrettsgymnas Geilo AS,201706,2.0,0.3,3.7,97,47.4,45.4
+974606232,Numedal videregående skole,201706,1.3,-0.5,3.2,50,41.2,39.9
+974606208,Ringerike videregående skole,201706,-0.3,-1.9,1.2,485,40.9,41.2
+974605953,Røyken videregående skole,201706,-0.3,-1.9,1.2,495,38.8,39.2
+974605961,St Hallvard videregående skole,201706,-0.3,-1.9,1.2,631,41.9,42.2
+973255754,Tyrifjord videregående skole,201706,0.1,-1.5,1.8,141,41.7,41.6
+974605910,Ål vidaregåande skole Avd Ål,201706,1.2,-1.1,3.5,22,37.4,36.2
+974605937,Åssiden videregående skole,201706,0.1,-1.6,1.8,90,39.4,39.2
+974622750,Alta videregående skole,201706,-0.8,-2.3,0.8,492,40.0,40.8
+874622702,Hammerfest videregående skole,201706,1.2,-0.4,2.9,137,39.1,37.9
+974622726,Kirkenes videregående skole,201706,-1.6,-3.2,0.1,165,39.7,41.2
+974622742,Lakselv videregående skole,201706,0.5,-1.3,2.4,60,41.5,40.9
+974622734,Nordkapp videregående skole,201706,-0.2,-1.9,1.6,79,42.1,42.3
+974760061,Samisk videregående skole Karasjok,201706,0.7,-1.1,2.4,74,39.6,38.9
+974759896,Samisk videregående skole og reindriftsskole Kautokeino,201706,-2.9,-4.8,-1.0,45,35.3,38.2
+974622718,Vadsø videregående skole,201706,1.7,0.1,3.4,150,42.0,40.2
+974622777,Vardø videregående skole,201706,-3.2,-5.2,-1.2,36,37.4,40.5
+974571900,Elverum videregående skole,201706,-0.6,-2.1,1.0,419,39.7,40.3
+974571919,Hamar katedralskole,201706,-0.7,-2.2,0.8,741,41.0,41.7
+974572060,Jønsberg videregående skole,201706,2.9,0.6,5.2,23,37.9,35.0
+974572036,Koppang videregående skole (Nedlagt),201706,-2.1,-4.2,0.0,30,37.2,39.3
+970963847,Nord-Østerdal videregående skole,201706,-0.6,-2.2,0.9,299,42.4,43.0
+986147667,Norges Toppidrettsgymnas Kongsvinger AS,201706,-0.8,-2.4,0.9,123,41.8,42.6
+974571897,Ringsaker videregående skole,201706,-0.3,-1.9,1.2,348,38.7,39.1
+974571943,Sentrum videregående skole,201706,1.4,-0.4,3.1,73,40.7,39.3
+974572117,Skarnes videregående skole,201706,-0.2,-1.8,1.4,190,40.2,40.4
+974571986,Solør videregående skole Avd Flisa,201706,-1.1,-2.8,0.5,148,37.5,38.6
+974572079,Stange videregående skole,201706,-1.3,-2.8,0.3,382,39.8,41.1
+974571935,Storhamar videregående skole,201706,-2.1,-3.8,-0.4,113,37.6,39.7
+974572028,Trysil videregående skole,201706,-0.1,-1.8,1.5,135,38.0,38.2
+913391470,Wang Hamar AS,201706,-3.4,-5.0,-1.7,133,39.0,42.4
+974571978,Øvrebyen videregående skole,201706,0.1,-1.5,1.6,419,40.5,40.4
+986900055,Akademiet Bergen Fpg AS,201706,1.1,-0.5,2.8,116,36.2,35.1
+999546560,Amalie Skram videregående skole,201706,1.5,-0.1,3.0,796,47.7,46.2
+974557444,Arna vidaregåande skule,201706,-1.4,-3.2,0.5,61,37.7,39.1
+974557533,Askøy videregående skole,201706,-2.5,-4.0,-0.9,271,36.5,39.0
+974557509,Austrheim vidaregåande skule,201706,0.1,-1.6,1.8,97,37.9,37.9
+874557102,Bergen katedralskole,201706,-0.5,-2.0,1.0,424,44.4,44.9
+988602671,Bergen Private gymnas AS,201706,0.4,-1.1,2.0,480,39.5,39.1
+974557126,Bømlo vidaregåande skule,201706,-0.1,-1.7,1.5,196,40.4,40.5
+882067432,Danielsen Intensivgymnas,201706,-1.9,-3.8,0.1,42,39.1,41.0
+873159642,Danielsen videregående skole,201706,-0.9,-2.5,0.7,387,41.1,42.0
+874557722,Etne vidaregåande skule (Nedlagt),201706,-1.7,-3.7,0.2,43,38.9,40.7
+974557630,Fitjar vidaregåande skule,201706,0.6,-1.4,2.5,44,35.4,34.8
+974117959,Framnes Kristne vidaregåande skule,201706,-0.4,-2.0,1.2,233,41.2,41.6
+874557552,Fusa vidaregåande skule,201706,-2.2,-4.0,-0.3,60,38.6,40.7
+974557584,Fyllingsdalen videregående skole,201706,-0.5,-2.1,1.1,354,36.8,37.3
+974557339,Knarvik vidaregåande skule,201706,-0.5,-2.1,1.0,337,41.3,41.8
+974117967,Kongshaug Musikkgymnas,201706,-1.4,-3.1,0.3,106,45.1,46.5
+974557045,Kvam vidaregåande skule,201706,-1.4,-3.0,0.3,120,39.8,41.2
+974557282,Kvinnherad vidaregåande skule,201706,0.4,-1.2,2.0,195,40.4,40.0
+974557355,Laksevåg og Bergen Maritime videregående skole,201706,-2.1,-3.6,-0.5,299,33.9,36.0
+974557096,Langhaugen videregående skole,201706,0.3,-1.2,1.9,582,45.4,45.1
+985076308,Metis videregående AS,201706,-0.1,-1.6,1.5,459,41.6,41.6
+993527084,Nordahl Grieg videregående skole,201706,-0.2,-1.8,1.3,703,42.0,42.3
+974557290,Odda vidaregåande skule,201706,-0.2,-1.8,1.4,154,40.1,40.3
+989630008,Olsvikåsen videregående skole,201706,-0.2,-1.8,1.4,313,41.3,41.5
+974556995,Os gymnas,201706,-1.5,-3.1,0.1,236,41.6,43.0
+974557576,Os vidaregåande skule,201706,-1.7,-3.6,0.3,45,32.5,34.2
+974557150,Osterøy vidaregåande skule,201706,-0.9,-2.7,0.9,72,40.4,41.4
+974557142,Sandsli videregående skole,201706,-0.1,-1.6,1.5,428,41.7,41.8
+974557320,Slåtthaug videregående skole,201706,-1.5,-3.4,0.3,58,32.2,33.7
+974557568,Sotra vidaregåande skule,201706,-0.6,-2.2,0.9,367,38.5,39.2
+974117045,St Paul skole,201706,1.3,-0.3,2.9,241,39.8,38.5
+974557703,Stend vidaregåande skule,201706,1.1,-0.5,2.7,236,44.3,43.2
+974557029,Stord vidaregåande skule,201706,-0.8,-2.3,0.8,494,40.8,41.6
+974557061,Tertnes vidaregåande skule,201706,0.3,-1.2,1.9,329,43.3,42.9
+974557088,U Pihls skole (Nedlagt),201706,-0.4,-2.0,1.1,277,39.0,39.4
+974557037,Voss gymnas (Nedlagt),201706,1.3,-0.3,2.8,297,43.0,41.7
+974557312,Voss vidaregåande skule (Nedlagt),201706,-1.0,-2.9,0.9,49,33.6,34.6
+974557487,Årstad videregående skole,201706,-2.8,-4.5,-1.1,93,31.5,34.3
+974557479,Åsane vidaregåande skule,201706,0.1,-1.7,1.9,62,31.6,31.5
+911770172,Akademiet Heltberg Toppidrettsgymnas Ålesund AS,201706,0.7,-1.3,2.6,40,37.5,36.9
+888535322,Akademiet Vgs Møre AS,201706,-1.0,-2.7,0.8,86,35.5,36.5
+984800746,Akademiet Vgs Ålesund AS,201706,0.8,-0.8,2.4,235,38.6,37.8
+974576473,Atlanten videregående skole,201706,1.1,-0.5,2.6,486,43.5,42.4
+974576554,Borgund vidaregåande skole,201706,5.5,3.1,7.8,21,41.8,36.4
+974576503,Fagerlia - Ålesund videregående skole Avd Fagerlia,201706,-0.1,-1.6,1.5,636,41.8,41.8
+974576538,Fagerlia - Ålesund videregående skole Avd Ålesund,201706,1.5,0.0,3.1,424,42.0,40.5
+974576708,Fræna vidaregåande skole,201706,-1.5,-3.2,0.2,123,39.2,40.7
+974576716,Haram vidaregåande skule,201706,0.4,-1.3,2.0,141,38.5,38.1
+974576481,Herøy vidaregåande skule Avd Fosnavåg,201706,-3.1,-5.4,-0.8,22,34.8,37.9
+974576589,Kristiansund videregående skole,201706,1.2,-0.6,2.9,86,36.9,35.7
+974576422,Molde videregående skole,201706,0.9,-0.6,2.5,670,43.6,42.7
+974576562,Rauma videregående skole,201706,-0.6,-2.4,1.2,65,39.6,40.3
+974576546,Romsdal videregående skole,201706,-1.4,-3.0,0.2,212,38.4,39.8
+974577267,Spjelkavik videregående skole,201706,-0.4,-2.0,1.1,426,43.5,44.0
+974576686,Stranda vidaregåande skule,201706,0.6,-1.0,2.3,135,40.9,40.2
+974576570,Sunndal vidaregåande skole,201706,2.2,0.5,3.8,141,42.6,40.5
+974576651,Surnadal vidaregåande skule,201706,1.1,-0.6,2.7,127,42.0,41.0
+974576694,Sykkylven vidaregåande skule,201706,-0.1,-1.7,1.6,152,39.0,39.1
+974745607,Tingvoll vidaregåande skole,201706,0.0,-1.8,1.8,78,38.7,38.7
+974576430,Ulstein vidaregåande skule,201706,-1.9,-3.4,-0.3,398,39.2,41.1
+974117711,Vestborg Vgs,201706,1.8,0.1,3.5,87,41.0,39.2
+874576492,Volda vidaregåande skule,201706,0.6,-0.9,2.2,411,43.1,42.5
+974621029,Andøy videregående skole,201706,1.1,-0.8,3.0,52,39.2,38.1
+974621134,Aust-Lofoten videregående skole,201706,-1.2,-2.9,0.4,179,38.1,39.4
+974621215,Bodin videregående skole,201706,-1.5,-3.0,0.1,554,40.4,41.9
+974621223,Bodø videregående skole,201706,0.2,-1.3,1.8,603,41.0,40.7
+974621401,Brønnøysund videregående skole,201706,-0.5,-2.1,1.1,193,40.0,40.5
+974621290,Fauske videregående skole,201706,-2.2,-3.8,-0.6,175,37.1,39.3
+974621037,Hadsel videregående skole,201706,0.0,-1.7,1.6,148,39.1,39.2
+974621282,Knut Hamsun videregående skole Joarkkaskåvllå,201706,1.5,-0.2,3.2,93,40.9,39.4
+973494694,Kristen videregående skole Nordland,201706,-2.1,-3.8,-0.3,76,35.8,37.8
+974621193,Meløy videregående skole,201706,1.1,-0.6,2.9,81,41.6,40.5
+974621355,Mosjøen videregående skole,201706,-0.4,-2.0,1.1,308,39.9,40.4
+974041707,Narvik videregående skole,201706,0.6,-0.9,2.2,435,39.8,39.2
+974621304,Polarsirkelen videregående skole,201706,-0.6,-2.1,1.0,528,40.5,41.1
+974621274,Saltdal videregående skole,201706,0.4,-1.4,2.2,75,39.7,39.3
+874621382,Sandnessjøen videregående skole,201706,0.7,-0.9,2.3,198,43.2,42.5
+974621053,Sortland videregående skole Avd Sortland,201706,0.9,-0.7,2.4,429,40.9,40.1
+974621169,Vest-Lofoten videregående skole,201706,0.9,-0.7,2.5,243,40.3,39.5
+974560771,Grong videregående skole,201706,-1.8,-3.4,-0.1,113,40.1,41.8
+974560798,Inderøy videregående skole,201706,-0.5,-2.1,1.1,193,41.4,41.8
+974560755,Johan Bojer videregående skole Skolested Leksvik,201706,-3.9,-5.8,-2.1,53,38.3,42.3
+974560704,Levanger videregående skole,201706,-0.9,-2.5,0.7,315,38.3,39.2
+974560763,Meråker videregående skole,201706,1.3,-0.3,2.9,183,42.0,40.7
+974560712,Olav Duun videregående skole,201706,-0.2,-1.7,1.3,423,39.9,40.1
+974560720,Ole Vig videregående skole,201706,0.6,-0.9,2.2,521,41.7,41.1
+974560690,Steinkjer videregående skole,201706,-0.8,-2.3,0.7,491,39.6,40.4
+974560747,Verdal videregående skole,201706,-1.3,-2.9,0.3,225,38.5,39.8
+974560739,Ytre Namdal videregående skole,201706,-0.4,-2.1,1.3,128,41.2,41.6
+974597373,Dokka videregående skole,201706,-0.6,-2.2,1.1,115,37.6,38.2
+974597195,Gausdal videregående skole,201706,-1.3,-2.9,0.3,284,37.0,38.3
+974597284,Gjøvik videregående skole,201706,-1.5,-3.0,0.1,591,39.6,41.1
+998513448,Hadeland videregående skole,201706,-1.8,-3.3,-0.2,460,39.0,40.8
+974597322,Lena-Valle videregående skole Avd Lena,201706,0.0,-1.6,1.5,281,40.7,40.7
+974597241,Lillehammer videregående skole Avd Nord,201706,0.5,-1.4,2.5,43,38.6,38.0
+874597252,Lillehammer videregående skole Avd Sør,201706,0.5,-1.0,2.1,578,43.0,42.5
+916178360,Nord-Gudbrandsdal Videregåande skule Avd Dombås,201706,-2.1,-4.4,0.2,22,42.9,45.0
+974597217,Nord-Gudbrandsdal Videregåande skule Avd Lom,201706,-1.1,-2.8,0.7,85,39.7,40.8
+974597209,Nord-Gudbrandsdal Videregåande skule Avd Otta,201706,-0.4,-2.1,1.2,150,39.6,40.0
+873600152,Norges Toppidrettsgymnas Lillehammer AS,201706,1.8,0.2,3.3,265,45.8,44.1
+974597330,Raufoss videregående skole,201706,-0.4,-2.2,1.4,64,36.6,37.0
+974597381,Valdres vidaregåande skule,201706,-1.4,-2.9,0.2,252,40.3,41.7
+974597233,Vinstra vidaregåande skule,201706,-1.4,-3.0,0.2,222,38.5,39.9
+887664102,Akademiet Oslo AS,201706,-0.3,-1.8,1.3,377,36.2,36.5
+974591006,Bjerke videregående skole,201706,0.0,-1.5,1.6,643,38.6,38.6
+990574898,Bjørnholt videregående skole,201706,0.1,-1.4,1.7,318,34.1,34.0
+912703312,Blindern videregående skole,201706,-0.1,-1.7,1.4,559,41.2,41.3
+973480634,Den Tysk-Norske skolen i Oslo,201706,-1.5,-3.8,0.9,21,46.5,47.9
+912001709,Edvard Munch videregående skole,201706,1.8,0.3,3.4,633,44.9,43.0
+974590999,Elvebakken videregående skole,201706,0.9,-0.7,2.4,767,48.5,47.6
+974591022,Etterstad videregående skole,201706,-0.2,-2.2,1.7,43,31.7,31.9
+974590867,Foss videregående skole,201706,0.3,-1.2,1.8,637,46.1,45.8
+995821664,Fyrstikkalleen skole,201706,0.0,-1.6,1.5,412,42.1,42.1
+974590891,Hartvig Nissens skole,201706,-0.9,-2.4,0.7,557,39.9,40.8
+974590956,Hellerud videregående skole,201706,1.4,-0.2,2.9,352,33.2,31.8
+974192020,Heltberg private gymnas,201706,0.8,-0.8,2.4,189,37.0,36.2
+988938386,Heltberg private gymnas Bislett AS,201706,1.6,0.1,3.2,194,34.4,32.8
+912001008,Hersleb videregående skole,201706,-0.3,-1.9,1.2,307,33.3,33.6
+999173926,Kongshavn videregående skole,201706,0.5,-1.0,2.1,453,40.8,40.3
+974117797,Kristelig gymnasium Videregående skole,201706,0.6,-0.9,2.2,482,46.0,45.4
+899178092,Kuben videregående skole,201706,-1.5,-3.1,0.0,437,37.7,39.2
+974590913,Lambertseter videregående skole,201706,1.8,0.3,3.4,838,45.9,44.0
+996216454,Nydalen videregående skole,201706,2.2,0.7,3.8,564,48.7,46.5
+974590883,Oslo Handelsgymnasium,201706,0.9,-0.7,2.4,806,44.6,43.8
+874590932,Oslo katedralskole,201706,1.2,-0.3,2.7,547,50.0,48.8
+972286389,Oslo private gymnasium AS,201706,1.3,-0.3,2.9,162,45.2,43.9
+971816309,Otto Treider private gymnas AS,201706,0.1,-1.5,1.7,217,37.7,37.5
+974590948,Persbråten videregående skole,201706,0.5,-1.0,2.1,399,36.7,36.1
+974591065,Stovner videregående skole,201706,-0.7,-2.2,0.8,404,33.0,33.7
+974590964,Ullern videregående skole,201706,1.3,-0.2,2.9,576,48.4,47.0
+974590972,Ulsrud videregående skole,201706,-0.7,-2.2,0.8,439,33.0,33.7
+971816317,Wang videregående Skole/ Wang Toppidrett,201706,1.3,-0.2,2.9,545,46.2,44.9
+987546603,Akademiet Sandnes,201706,-1.0,-2.6,0.6,187,39.7,40.7
+974624532,Bergeland videregående skole,201706,0.5,-1.1,2.0,306,35.3,34.9
+913385632,Bryne vidaregåande skule,201706,-0.8,-2.4,0.7,639,40.6,41.4
+974624478,Dalane videregående skole,201706,-2.0,-3.6,-0.5,270,39.1,41.1
+974624516,Gand videregående skole,201706,1.2,-0.7,3.1,54,38.9,37.7
+974624486,Haugaland videregående skole,201706,0.5,-1.3,2.3,78,37.4,36.9
+971816287,Haugesund Toppidrettsgymnas AS,201706,1.8,0.2,3.4,282,42.5,40.7
+974624370,Hetland videregående skole,201706,0.7,-0.8,2.3,520,43.2,42.5
+990183449,Jåttå videregående skole,201706,-0.4,-2.0,1.2,202,39.5,39.9
+974624389,Kopervik videregående skole,201706,-0.8,-2.4,0.7,333,39.3,40.1
+874117722,Lundeneset Vgs,201706,2.7,1.0,4.3,120,46.3,43.6
+974624664,Randaberg videregående skole,201706,-2.3,-3.8,-0.7,408,37.0,39.2
+974624397,Sandnes videregående skole,201706,0.1,-1.4,1.6,968,43.6,43.5
+874624632,Sauda vidaregåande skule,201706,-0.6,-2.2,1.0,200,40.9,41.5
+974624362,Skeisvang videregående skole,201706,1.7,0.2,3.2,695,45.0,43.3
+974624672,Sola videregående skole,201706,-0.2,-1.8,1.3,436,36.5,36.7
+974624427,St Svithun videregående skole,201706,-1.0,-2.6,0.5,777,40.5,41.5
+974624443,St. Olav videregående skole,201706,0.9,-0.6,2.4,705,48.3,47.3
+974624400,Stavanger katedralskole,201706,0.2,-1.3,1.8,518,48.1,47.8
+974624419,Strand videregående skole,201706,2.0,0.4,3.6,278,43.9,41.9
+973157221,Tryggheim vidaregåande skule,201706,0.0,-1.5,1.6,240,45.9,45.9
+991468641,Uldals videregående skole AS (Nedlagt),201706,4.1,1.7,6.4,20,35.4,31.3
+974624435,Vardafjell videregående skole,201706,-1.5,-3.1,0.0,407,40.1,41.6
+994507508,Vågen videregående skole,201706,1.4,-0.1,3.0,517,43.5,42.1
+988586102,Wang Toppidrett Stavanger AS,201706,2.2,0.6,3.8,186,45.5,43.3
+974624451,Øksnevad vidaregåande skole,201706,0.5,-1.5,2.4,43,33.2,32.8
+974557134,Ølen vidaregåande skule,201706,2.1,0.5,3.8,130,44.1,41.9
+974624494,Åkrehamn vidaregåande skole,201706,1.3,-0.9,3.4,28,40.3,39.0
+974571137,Dale vidaregåande skule,201706,-0.3,-1.9,1.4,106,42.2,42.4
+874571172,Eid vidaregåande skule,201706,0.4,-1.2,2.0,193,41.9,41.5
+974571161,Firda vidaregåande skule,201706,-0.5,-2.1,1.1,288,43.8,44.3
+974571145,Flora vidaregåande skule,201706,0.1,-1.4,1.7,304,40.0,39.9
+974571102,Hafstad videregående skule,201706,0.0,-1.6,1.5,424,42.9,42.9
+974571080,Høyanger vidaregåande skule,201706,-5.2,-7.0,-3.4,78,38.1,43.3
+974571188,Måløy vidaregåande skule,201706,3.3,1.5,5.0,85,45.7,42.5
+974571056,Sogndal vidaregåande skule,201706,-0.5,-2.0,1.1,370,42.0,42.5
+974571153,Stryn vidaregåande skule,201706,1.4,-0.2,3.0,165,40.3,38.9
+974151537,Sygna Vgs,201706,-1.5,-3.1,0.2,132,38.4,39.9
+874571032,Årdal vidaregåande skule,201706,0.9,-0.9,2.6,94,42.8,41.9
+971816279,Bybroen videregående skole AS,201706,-0.3,-1.9,1.4,107,32.8,33.1
+984477112,Byåsen videregående skole,201706,-2.1,-3.7,-0.6,544,39.2,41.4
+996772772,Charlottenlund videregående skole,201706,-0.8,-2.3,0.7,587,39.8,40.6
+974557975,Fosen videregående skole,201706,-0.9,-2.5,0.8,155,39.2,40.1
+974557983,Gauldal videregående skole,201706,0.6,-1.1,2.2,128,39.2,38.6
+974558017,Guri Kunna videregående skole Avd Hitra,201706,-3.1,-4.8,-1.5,126,34.7,37.8
+974557991,Heimdal videregående skole,201706,1.6,0.1,3.1,574,42.8,41.2
+974558025,Johan Bojer videregående skole Skolested Rissa,201706,0.6,-1.2,2.5,61,45.1,44.5
+974149699,Kristen videregående skole Trøndelag,201706,0.7,-0.8,2.3,397,44.4,43.7
+874558052,Kyrksæterøra videregående skole,201706,1.7,-0.1,3.5,74,39.4,37.7
+974558378,Malvik videregående skole,201706,-0.9,-2.5,0.7,250,40.0,40.8
+874558362,Melhus videregående skole,201706,-0.7,-2.3,0.8,289,38.9,39.6
+974558041,Oppdal videregående skole,201706,-0.5,-2.1,1.1,174,40.4,40.9
+974557967,Orkdal vidaregåande skole,201706,0.9,-0.7,2.4,330,40.7,39.9
+974558130,Røros videregående skole,201706,1.6,-0.1,3.3,120,43.5,41.9
+974558068,Selbu videregående skole,201706,-2.0,-4.0,-0.1,39,38.3,40.3
+974558076,Skjetlein videregående skole,201706,0.1,-1.7,2.0,59,30.8,30.7
+996772810,Strinda videregående skole,201706,0.0,-1.6,1.5,614,40.3,40.3
+995415372,Thora Storm videregående skole,201706,2.2,0.6,3.7,494,46.3,44.1
+974558386,Tiller videregående skole,201706,-0.1,-1.7,1.5,255,35.3,35.4
+974557908,Trondheim katedralskole,201706,1.4,-0.2,2.9,469,45.5,44.1
+974149966,Øya videregående skole,201706,-5.1,-7.4,-2.8,22,34.1,39.2
+974558033,Åfjord videregående skole,201706,2.5,0.7,4.3,73,42.2,39.7
+974568098,Bamble videregående skole Avd Grasmyr,201706,-1.6,-3.2,0.0,187,37.7,39.3
+974567997,Bø vidaregåande skule,201706,-0.8,-2.4,0.8,338,40.5,41.4
+974568071,Hjalmar Johansen videregående skole,201706,0.1,-1.5,1.7,328,37.6,37.5
+974568004,Kragerø videregående skole,201706,-0.9,-2.4,0.7,237,38.6,39.4
+974085062,Kvitsund gymnas,201706,2.6,0.9,4.2,171,43.8,41.2
+974568187,Nome videregående skole Avd Søve,201706,1.0,-1.2,3.2,26,37.2,36.2
+974568012,Notodden videregående skole,201706,2.0,0.4,3.6,241,42.9,40.8
+974568020,Porsgrunn videregående skole,201706,-0.5,-2.0,1.0,579,40.9,41.4
+874568082,Rjukan videregående skole,201706,0.9,-0.9,2.6,91,39.5,38.7
+974568039,Skien videregående skole,201706,-1.0,-2.5,0.6,811,40.5,41.5
+974568152,Skogmo videregående skole,201706,4.0,2.1,5.8,56,42.7,38.8
+888361332,Stiftelsen Telemark Toppidrett gymnas,201706,-0.9,-2.5,0.7,231,41.2,42.1
+974568055,Vest-Telemark vidaregåande skule,201706,1.4,-0.4,3.1,90,41.9,40.5
+974546817,Bardufoss videregående skole,201706,-0.7,-2.3,0.9,209,38.5,39.2
+974546892,Breivang videregående skole,201706,-4.7,-6.4,-3.0,97,33.0,37.7
+974546671,Heggen videregående skole,201706,-0.2,-1.8,1.3,486,41.6,41.8
+974546744,Kongsbakken videregående skole,201706,-0.6,-2.1,0.9,626,43.6,44.2
+974546906,Kvaløya videregående skole,201706,-1.0,-2.6,0.5,282,35.8,36.9
+974795655,Longyearbyen skole Grunnskole og videregående S,201706,-8.3,-10.5,-6.1,26,32.8,41.1
+974117703,Nordborg Vgs,201706,4.6,2.7,6.5,51,43.4,38.8
+974546922,Nordkjosbotn videregående skole,201706,1.4,-0.3,3.1,106,41.4,40.0
+974546957,Nord-Troms videregående skole Avd Nordreisa,201706,-0.4,-2.0,1.2,179,39.2,39.6
+991575731,Norges Toppidrettsgymnas Tromsø AS,201706,1.0,-0.8,2.7,83,46.1,45.1
+974546698,Senja videregående skole Avd Finnfjordbotn,201706,-2.2,-3.8,-0.6,252,37.8,40.0
+974546809,Sjøvegan videregående skole,201706,-1.2,-2.9,0.6,78,38.9,40.1
+974056925,Stangnes Rå videregående skole Avd Rå,201706,-7.2,-9.0,-5.4,62,27.7,34.9
+974546760,Stangnes Rå videregående skole Avd Stangnes,201706,1.1,-0.7,2.8,81,35.2,34.1
+974546868,Tromsdalen videregående skole,201706,0.4,-1.2,1.9,555,42.1,41.7
+982759846,Akademiet Kristiansand AS,201706,1.8,-0.1,3.7,47,37.5,35.7
+874595012,Eilert Sundt videregående skole Studiested Farsund,201706,-0.6,-2.2,1.0,294,38.8,39.4
+974595141,Flekkefjord videregående skole Studiested Flekkefjord,201706,-3.1,-4.7,-1.6,268,37.9,41.0
+994557416,Kristen Vgs Vennesla AS,201706,-2.0,-3.7,-0.3,98,37.2,39.2
+974594994,Kristiansand katedralskole Gimle,201706,0.3,-1.2,1.8,1063,43.9,43.6
+974595117,Kvadraturen videregående skole,201706,1.5,-0.1,3.1,224,35.2,33.7
+973149776,Kvs-Lyngdal AS,201706,-1.9,-3.5,-0.2,167,41.5,43.4
+974595125,Mandal videregående skole,201706,-0.1,-1.6,1.5,420,40.8,40.8
+974595060,Sirdal videregående skole,201706,-1.9,-3.7,-0.1,67,38.8,40.7
+874595152,Tangen videregående skole,201706,1.0,-0.5,2.6,402,39.2,38.1
+974595044,Vennesla videregående skole,201706,-0.9,-2.5,0.7,211,39.4,40.3
+974595001,Vågsbygd videregående skole,201706,0.4,-1.1,1.9,595,44.1,43.7
+974575086,Færder videregående skole,201706,-1.2,-2.9,0.5,103,36.5,37.6
+990745277,Gjennestad videregående skole,201706,3.8,1.7,5.9,31,37.9,34.1
+974574993,Greveskogen videregående skole,201706,0.7,-0.8,2.3,754,42.6,41.9
+874575062,Holmestrand videregående skole,201706,0.4,-1.3,2.0,170,38.5,38.1
+974574985,Horten videregående skole avd Bekkegata (Nedlagt),201706,-0.2,-1.7,1.4,549,40.2,40.4
+974575051,Melsom videregående skole,201706,-5.0,-6.8,-3.3,79,32.6,37.7
+974575000,Nøtterøy videregående skole,201706,0.9,-0.7,2.4,381,42.7,41.9
+874575232,Re videregående skole,201706,-1.7,-3.3,-0.2,520,39.4,41.2
+974575116,Sande videregående skole,201706,0.2,-1.4,1.8,277,40.8,40.6
+974575019,Sandefjord videregående skole,201706,0.3,-1.2,1.9,1145,42.2,41.8
+973488783,Skagerak International School,201706,1.0,-1.0,3.1,31,46.1,45.1
+974575027,Thor Heyerdahl videregående skole,201706,0.4,-1.2,1.9,850,41.1,40.7
+995354071,Wang Tønsberg AS,201706,1.1,-0.5,2.7,191,44.2,43.1
+988519480,Akademiet Fredrikstad AS Privat videregående skole,201706,2.3,0.1,4.5,26,39.2,36.9
+974544504,Askim videregående skole,201706,-0.4,-1.9,1.1,573,39.2,39.6
+874544442,Borg videregående skole,201706,0.3,-2.0,2.7,20,34.4,34.1
+974544466,Frederik Ii videregående skole,201706,-0.1,-1.6,1.4,903,41.1,41.2
+974544482,Glemmen videregående skole,201706,0.5,-1.1,2.1,269,40.2,39.7
+974544490,Greåker videregående skole,201706,0.6,-0.9,2.1,686,41.2,40.6
+974544563,Halden videregående skole,201706,-1.9,-3.5,-0.4,566,38.1,40.1
+913279727,Hans Nielsen Hauge videregående skole,201706,-5.2,-6.9,-3.6,135,35.2,40.4
+974544520,Kalnes videregående skole,201706,-4.0,-5.7,-2.3,94,31.5,35.5
+974544539,Kirkeparken videregående skole,201706,-0.8,-2.3,0.7,770,41.9,42.6
+974544547,Malakoff videregående skole,201706,-1.5,-3.0,0.0,444,38.1,39.6
+974544512,Mysen videregående skole,201706,1.3,-0.2,2.9,427,41.9,40.5
+874544582,St. Olav videregående skole,201706,-0.7,-2.2,0.9,598,42.0,42.6
+974117290,Tomb videregående skole,201706,-0.7,-2.8,1.3,34,35.8,36.6
+986779795,Wang Fredrikstad AS,201706,1.0,-0.6,2.6,178,44.3,43.3
+974587742,Asker videregående skole,201806,1.9,0.4,3.4,624,48.3,46.4
+974587637,Bjertnes videregående skole,201806,-0.1,-1.6,1.4,414,39.7,39.8
+974587602,Bjørkelangen videregående skole,201806,1.5,0.0,3.0,342,42.1,40.5
+974587831,Bleiker videregående skole,201806,-1.0,-3.0,0.9,38,33.4,34.4
+974587882,Drømtorp videregående skole,201806,2.8,1.3,4.4,147,39.1,36.3
+974587890,Dønski videregående skole,201806,-1.7,-3.2,-0.2,408,38.0,39.7
+974587661,Eidsvoll videregående skole,201806,-1.2,-2.7,0.3,341,37.7,38.9
+974587726,Eikeli videregående skole,201806,-0.3,-1.8,1.2,359,39.8,40.1
+988843709,Frogn videregående skole,201806,0.5,-0.9,2.0,489,41.5,41.0
+974587807,Hvam videregående skole,201806,0.8,-0.8,2.3,176,37.1,36.3
+974587645,Jessheim videregående skole,201806,-0.3,-1.7,1.2,739,41.1,41.4
+974587750,Lillestrøm videregående skole,201806,2.0,0.5,3.4,720,47.9,45.9
+974587610,Lørenskog videregående skole,201806,-0.2,-1.7,1.3,653,40.6,40.8
+991815325,Mailand videregående skole,201806,0.1,-1.3,1.6,560,42.7,42.5
+974587734,Nadderud videregående skole,201806,1.4,0.0,2.9,503,49.8,48.3
+988084948,Nannestad videregående skole,201806,-0.2,-1.7,1.3,464,40.1,40.3
+974587653,Nes videregående skole,201806,0.0,-1.5,1.5,290,40.2,40.1
+974587599,Nesbru videregående skole,201806,0.4,-1.1,1.9,486,38.7,38.3
+974587572,Nesodden videregående skole,201806,1.5,0.0,3.0,349,42.4,40.9
+990672962,Norges Toppidrettsgymnas Bærum AS,201806,1.3,-0.2,2.8,283,46.2,44.9
+974587580,Roald Amundsen videregående skole,201806,-1.4,-2.9,0.1,394,38.6,40.1
+974587866,Rosenvilde videregående skole,201806,0.1,-1.4,1.6,553,42.7,42.6
+974587823,Rud videregående skole,201806,1.0,-0.5,2.5,284,43.2,42.2
+974587769,Rælingen videregående skole,201806,0.4,-1.1,1.8,435,36.9,36.6
+988835064,Sandvika videregående skole,201806,0.6,-0.8,2.1,701,44.2,43.6
+974587629,Skedsmo videregående skole,201806,-1.7,-3.2,-0.2,535,39.8,41.5
+974587696,Ski videregående skole,201806,0.3,-1.2,1.8,614,44.3,44.0
+974587718,Stabekk videregående skole,201806,0.3,-1.2,1.8,337,44.3,44.0
+974587858,Strømmen videregående skole,201806,-1.3,-3.1,0.5,58,38.8,40.1
+874587842,Sørumsand videregående skole,201806,0.8,-0.8,2.3,232,37.4,36.6
+874587702,Valler videregående skole,201806,1.4,-0.1,2.9,539,48.9,47.5
+974587815,Vestby videregående skole,201806,0.2,-1.4,1.7,247,41.2,41.1
+974587564,Ås videregående skole,201806,0.8,-0.7,2.3,471,43.6,42.8
+974573873,Arendal videregående skole Avd Tyholmen,201806,-0.5,-1.9,1.0,659,41.2,41.6
+974573881,Dahlske videregående skole,201806,0.1,-1.4,1.6,481,42.1,42.1
+974117738,Drottningborg Vgs AS,201806,-0.4,-1.9,1.2,192,45.0,45.4
+974573857,Lillesand videregående skole,201806,-1.7,-3.2,-0.1,255,36.9,38.6
+974573806,Risør videregående skole,201806,-1.5,-3.0,0.1,156,39.7,41.1
+974573814,Sam Eyde videregående skole,201806,-1.8,-3.3,-0.3,315,36.1,37.9
+874573892,Setesdal vidaregåande skule,201806,0.1,-1.5,1.6,170,40.7,40.7
+974573865,Tvedestrand videregående skole,201806,-0.6,-2.2,0.9,199,39.5,40.1
+985500568,Akademiet Drammen AS,201806,-1.5,-3.0,0.0,264,46.8,48.4
+988938424,Akademiet Ypsilon videregående skole AS,201806,-0.2,-1.8,1.3,197,37.4,37.6
+986737162,Briskeby videregående skole AS,201806,2.9,0.7,5.0,25,40.5,37.7
+974606216,Buskerud videregående skole,201806,1.3,-0.2,2.8,268,39.9,38.5
+874605972,Drammen videregående skole,201806,-0.4,-1.8,1.1,1138,42.1,42.5
+974605988,Eiker videregående skole,201806,-1.3,-2.8,0.2,364,43.0,44.3
+974606194,Gol vidaregåande skule,201806,-0.3,-1.8,1.2,306,41.2,41.5
+996789845,Heltberg private gymnas Drammen AS,201806,3.5,1.9,5.1,119,47.5,44.0
+974605929,Hønefoss videregående skole,201806,-2.6,-4.2,-1.0,146,38.7,41.3
+974605996,Kongsberg videregående skole,201806,-0.6,-2.1,0.9,604,41.6,42.2
+974606135,Lier videregående skole,201806,-1.8,-3.6,-0.1,71,32.9,34.8
+974176122,Norges Toppidrettsgymnas Geilo AS,201806,-0.5,-2.1,1.2,98,45.5,46.0
+974606232,Numedal videregående skole,201806,0.5,-1.3,2.4,44,40.3,39.8
+974606208,Ringerike videregående skole,201806,0.6,-0.9,2.1,493,41.6,41.0
+974605953,Røyken videregående skole,201806,-0.2,-1.7,1.3,503,38.5,38.8
+974605961,St Hallvard videregående skole,201806,0.2,-1.2,1.7,623,41.6,41.3
+973255754,Tyrifjord videregående skole,201806,-1.0,-2.6,0.5,150,40.4,41.4
+974605910,Ål vidaregåande skole Avd Ål,201806,2.7,0.5,4.9,24,33.8,31.1
+974605937,Åssiden videregående skole,201806,-2.1,-3.6,-0.5,142,37.4,39.5
+974622750,Alta videregående skole,201806,-1.2,-2.6,0.3,504,39.5,40.6
+874622702,Hammerfest videregående skole,201806,-1.0,-2.6,0.6,153,37.5,38.4
+974622726,Kirkenes videregående skole,201806,-3.0,-4.6,-1.4,159,37.2,40.2
+974622742,Lakselv videregående skole,201806,0.2,-1.5,2.0,70,40.4,40.1
+974622734,Nordkapp videregående skole,201806,0.2,-1.5,1.9,78,42.2,42.0
+974760061,Samisk videregående skole Karasjok,201806,-2.8,-4.5,-1.1,66,37.6,40.4
+974759896,Samisk videregående skole og reindriftsskole Kautokeino,201806,1.3,-0.8,3.4,27,38.7,37.4
+974622718,Vadsø videregående skole,201806,-1.5,-3.1,0.1,153,40.3,41.8
+974622777,Vardø videregående skole,201806,-2.0,-3.9,-0.1,44,36.4,38.5
+974571900,Elverum videregående skole,201806,-2.1,-3.5,-0.6,449,38.3,40.3
+974571919,Hamar katedralskole,201806,1.1,-0.4,2.5,716,42.7,41.6
+974572060,Jønsberg videregående skole,201806,3.9,1.6,6.1,22,36.5,32.6
+970963847,Nord-Østerdal videregående skole,201806,-0.7,-2.2,0.8,295,41.9,42.6
+986147667,Norges Toppidrettsgymnas Kongsvinger AS,201806,2.5,0.9,4.1,136,45.4,42.8
+974571897,Ringsaker videregående skole,201806,-0.1,-1.6,1.4,329,39.2,39.3
+974571943,Sentrum videregående skole,201806,3.1,1.4,4.7,100,43.7,40.7
+974572117,Skarnes videregående skole,201806,0.4,-1.2,1.9,212,38.6,38.2
+974571986,Solør videregående skole Avd Flisa,201806,-0.3,-1.9,1.3,146,38.0,38.4
+974572079,Stange videregående skole,201806,-0.2,-1.7,1.3,369,40.5,40.7
+974571935,Storhamar videregående skole,201806,-2.8,-4.4,-1.2,138,35.2,38.0
+974572028,Trysil videregående skole,201806,-0.6,-2.2,1.0,123,38.7,39.3
+913391470,Wang Hamar AS,201806,0.5,-1.0,2.1,200,41.1,40.6
+974571978,Øvrebyen videregående skole,201806,-0.1,-1.6,1.3,408,40.8,41.0
+986900055,Akademiet Bergen Fpg AS,201806,4.5,2.9,6.2,87,41.7,37.2
+999546560,Amalie Skram videregående skole,201806,0.5,-0.9,2.0,787,47.8,47.3
+974557444,Arna vidaregåande skule,201806,-0.7,-2.3,0.8,157,38.7,39.4
+974557533,Askøy videregående skole,201806,-1.3,-2.8,0.3,279,38.5,39.7
+974557509,Austrheim vidaregåande skule,201806,0.0,-1.7,1.7,75,39.5,39.5
+874557102,Bergen katedralskole,201806,0.3,-1.2,1.8,442,44.1,43.8
+988602671,Bergen Private gymnas AS,201806,-1.2,-2.7,0.3,483,38.4,39.6
+974557126,Bømlo vidaregåande skule,201806,-2.5,-4.0,-0.9,168,38.7,41.2
+882067432,Danielsen Intensivgymnas,201806,4.8,3.0,6.6,54,43.7,39.0
+873159642,Danielsen videregående skole,201806,0.9,-0.6,2.4,357,42.6,41.8
+974557630,Fitjar vidaregåande skule,201806,3.5,1.5,5.4,41,41.2,37.7
+974117959,Framnes Kristne vidaregåande skule,201806,1.0,-0.6,2.5,244,43.1,42.1
+874557552,Fusa vidaregåande skule,201806,-2.9,-4.7,-1.1,63,39.3,42.2
+974557584,Fyllingsdalen videregående skole,201806,0.7,-0.8,2.2,357,38.1,37.4
+974557339,Knarvik vidaregåande skule,201806,-1.3,-2.8,0.2,298,40.8,42.1
+974117967,Kongshaug Musikkgymnas,201806,0.9,-0.8,2.5,116,45.9,45.0
+974557045,Kvam vidaregåande skule,201806,0.3,-1.3,1.9,127,40.3,40.0
+974557282,Kvinnherad vidaregåande skule,201806,-2.9,-4.4,-1.3,195,37.8,40.7
+974557355,Laksevåg og Bergen Maritime videregående skole,201806,-1.2,-2.8,0.3,270,33.9,35.2
+974557096,Langhaugen videregående skole,201806,0.2,-1.3,1.7,592,45.2,45.0
+985076308,Metis videregående AS,201806,-0.3,-1.8,1.2,478,41.2,41.5
+993527084,Nordahl Grieg videregående skole,201806,0.3,-1.1,1.8,668,43.2,42.9
+974557290,Odda vidaregåande skule,201806,-1.3,-2.9,0.3,131,39.7,41.0
+989630008,Olsvikåsen videregående skole,201806,0.0,-1.5,1.5,337,41.7,41.8
+974556995,Os gymnas,201806,-0.1,-1.6,1.4,237,42.2,42.3
+974557576,Os vidaregåande skule,201806,-2.6,-4.5,-0.7,44,33.3,36.0
+974557150,Osterøy vidaregåande skule,201806,1.0,-0.7,2.7,82,42.5,41.5
+974557142,Sandsli videregående skole,201806,-1.0,-2.5,0.5,395,39.9,40.9
+974557320,Slåtthaug videregående skole,201806,-0.5,-2.3,1.4,44,33.0,33.4
+974557568,Sotra vidaregåande skule,201806,-0.6,-2.1,0.9,354,39.0,39.6
+916794304,St. Paul gymnas,201806,-1.1,-2.7,0.4,229,38.9,40.0
+974557703,Stend vidaregåande skule,201806,0.9,-0.6,2.4,228,45.1,44.2
+974557029,Stord vidaregåande skule,201806,-0.7,-2.2,0.8,512,40.3,41.0
+974557061,Tertnes vidaregåande skule,201806,-1.0,-2.5,0.5,319,42.0,43.0
+974557088,U Pihls skole (Nedlagt),201806,-1.6,-3.1,0.0,247,37.9,39.5
+816031982,Voss gymnas,201806,0.8,-0.7,2.3,391,42.3,41.5
+974557487,Årstad videregående skole,201806,-4.9,-6.5,-3.3,138,30.1,35.0
+974557479,Åsane vidaregåande skule,201806,2.0,0.3,3.8,59,33.8,31.7
+911770172,Akademiet Heltberg Toppidrettsgymnas Ålesund AS,201806,-1.5,-3.4,0.5,36,37.0,38.5
+888535322,Akademiet Vgs Møre AS,201806,-5.2,-7.0,-3.5,73,29.0,34.2
+984800746,Akademiet Vgs Ålesund AS,201806,-1.2,-2.8,0.3,249,37.8,39.0
+974576473,Atlanten videregående skole,201806,-3.1,-4.5,-1.6,505,40.2,43.2
+974576554,Borgund vidaregåande skole,201806,-2.2,-4.4,0.0,25,36.7,38.9
+974576503,Fagerlia - Ålesund videregående skole Avd Fagerlia,201806,1.1,-0.3,2.6,662,43.7,42.6
+974576538,Fagerlia - Ålesund videregående skole Avd Ålesund,201806,1.8,0.3,3.3,420,43.2,41.4
+974576708,Fræna vidaregåande skole,201806,-2.8,-4.4,-1.2,120,36.9,39.8
+974576716,Haram vidaregåande skule,201806,0.8,-0.8,2.4,154,40.9,40.1
+974576589,Kristiansund videregående skole,201806,1.4,-0.2,3.1,102,39.7,38.2
+974576422,Molde videregående skole,201806,0.7,-0.8,2.2,682,43.4,42.7
+974576562,Rauma videregående skole,201806,-2.3,-4.0,-0.5,72,38.8,41.1
+974576546,Romsdal videregående skole,201806,1.5,0.0,3.1,206,41.2,39.7
+974577267,Spjelkavik videregående skole,201806,0.8,-0.7,2.3,425,44.0,43.1
+974576686,Stranda vidaregåande skule,201806,-0.8,-2.4,0.8,166,40.8,41.5
+974576570,Sunndal vidaregåande skole,201806,-2.1,-3.7,-0.5,144,39.9,42.0
+974576651,Surnadal vidaregåande skule,201806,0.6,-1.0,2.2,142,42.1,41.5
+974576694,Sykkylven vidaregåande skule,201806,-1.4,-3.0,0.2,155,39.3,40.7
+974745607,Tingvoll vidaregåande skole,201806,-1.8,-3.6,0.0,65,38.1,39.9
+974576430,Ulstein vidaregåande skule,201806,1.8,0.3,3.2,398,42.0,40.2
+974117711,Vestborg Vgs,201806,-3.7,-5.4,-2.0,83,36.6,40.2
+874576492,Volda vidaregåande skule,201806,0.0,-1.5,1.5,439,42.9,43.0
+974621029,Andøy videregående skole,201806,5.5,3.7,7.4,51,43.8,38.3
+974621134,Aust-Lofoten videregående skole,201806,-0.5,-2.1,1.1,167,39.2,39.7
+974621215,Bodin videregående skole,201806,1.5,0.0,2.9,550,41.9,40.4
+974621223,Bodø videregående skole,201806,-0.4,-1.9,1.1,581,41.1,41.5
+974621401,Brønnøysund videregående skole,201806,-1.1,-2.6,0.5,219,39.5,40.6
+974621290,Fauske videregående skole,201806,1.0,-0.6,2.6,126,38.9,38.0
+974621037,Hadsel videregående skole,201806,2.9,1.3,4.5,145,43.4,40.5
+974621282,Knut Hamsun videregående skole Joarkkaskåvllå,201806,-0.2,-1.9,1.5,80,39.7,39.9
+973494694,Kristen videregående skole Nordland,201806,-1.9,-3.7,-0.2,58,35.8,37.8
+974621193,Meløy videregående skole,201806,2.4,0.7,4.1,76,43.6,41.2
+974621355,Mosjøen videregående skole,201806,-0.6,-2.1,0.9,318,40.1,40.7
+974041707,Narvik videregående skole,201806,-0.4,-1.9,1.1,444,39.4,39.8
+974621304,Polarsirkelen videregående skole,201806,1.7,0.2,3.2,546,42.8,41.1
+974621274,Saltdal videregående skole,201806,-0.7,-2.4,0.9,84,40.0,40.7
+874621382,Sandnessjøen videregående skole,201806,1.6,0.0,3.1,197,44.8,43.2
+974621053,Sortland videregående skole Avd Sortland,201806,-1.0,-2.5,0.5,435,40.6,41.6
+974621169,Vest-Lofoten videregående skole,201806,0.2,-1.3,1.8,241,40.8,40.6
+974597373,Dokka videregående skole,201806,-3.4,-5.1,-1.8,98,35.0,38.5
+974597195,Gausdal videregående skole,201806,1.0,-0.5,2.6,263,40.2,39.2
+974597284,Gjøvik videregående skole,201806,0.4,-1.1,1.9,603,41.6,41.2
+998513448,Hadeland videregående skole,201806,-0.9,-2.4,0.6,452,39.4,40.3
+974597322,Lena-Valle videregående skole Avd Lena,201806,-1.1,-2.6,0.4,307,38.9,40.0
+974597241,Lillehammer videregående skole Avd Nord,201806,4.1,2.1,6.0,40,36.3,32.2
+874597252,Lillehammer videregående skole Avd Sør,201806,-0.1,-1.6,1.3,539,42.9,43.0
+916178360,Nord-Gudbrandsdal Videregåande skule Avd Dombås,201806,-1.8,-3.6,-0.1,66,40.4,42.2
+974597217,Nord-Gudbrandsdal Videregåande skule Avd Lom,201806,1.9,0.2,3.6,81,43.4,41.5
+974597209,Nord-Gudbrandsdal Videregåande skule Avd Otta,201806,2.2,0.7,3.8,151,43.3,41.1
+873600152,Norges Toppidrettsgymnas Lillehammer AS,201806,0.9,-0.6,2.4,267,45.8,44.9
+974597330,Raufoss videregående skole,201806,-1.8,-3.7,0.1,40,34.0,35.8
+974597381,Valdres vidaregåande skule,201806,-0.1,-1.6,1.5,221,41.6,41.6
+974597233,Vinstra vidaregåande skule,201806,-0.6,-2.1,0.9,220,40.3,40.9
+887664102,Akademiet Oslo AS,201806,0.1,-1.4,1.6,371,36.9,36.8
+974591006,Bjerke videregående skole,201806,-1.4,-2.9,0.1,643,37.2,38.6
+990574898,Bjørnholt videregående skole,201806,1.0,-0.5,2.5,290,35.4,34.4
+912703312,Blindern videregående skole,201806,0.0,-1.4,1.5,534,41.5,41.4
+973480634,Den Tysk-Norske skolen i Oslo,201806,-4.4,-6.6,-2.3,26,43.7,48.1
+912001709,Edvard Munch videregående skole,201806,0.1,-1.3,1.6,804,45.0,44.9
+974590999,Elvebakken videregående skole,201806,2.6,1.2,4.1,900,49.6,47.0
+974591022,Etterstad videregående skole,201806,0.2,-1.6,2.0,56,31.6,31.3
+974590867,Foss videregående skole,201806,1.7,0.2,3.2,619,47.3,45.6
+995821664,Fyrstikkalleen skole,201806,0.2,-1.3,1.6,480,42.3,42.1
+974590891,Hartvig Nissens skole,201806,-0.2,-1.7,1.3,543,39.4,39.6
+974590956,Hellerud videregående skole,201806,0.2,-1.2,1.7,356,33.8,33.5
+974192020,Heltberg private gymnas,201806,-0.2,-1.7,1.4,187,36.8,37.0
+988938386,Heltberg private gymnas Bislett AS,201806,-2.8,-4.4,-1.3,167,32.0,34.9
+912001008,Hersleb videregående skole,201806,1.2,-0.3,2.7,273,35.3,34.1
+999173926,Kongshavn videregående skole,201806,0.3,-1.1,1.8,446,38.9,38.6
+974117797,Kristelig gymnasium Videregående skole,201806,0.4,-1.0,1.9,454,44.7,44.3
+899178092,Kuben videregående skole,201806,0.5,-1.0,2.0,439,39.6,39.2
+974590913,Lambertseter videregående skole,201806,1.1,-0.4,2.6,831,46.2,45.1
+996216454,Nydalen videregående skole,201806,0.9,-0.6,2.4,561,49.3,48.4
+974590883,Oslo Handelsgymnasium,201806,1.4,-0.1,2.8,767,44.3,43.0
+874590932,Oslo katedralskole,201806,2.1,0.6,3.6,551,50.8,48.7
+972286389,Oslo private gymnasium AS,201806,0.9,-0.7,2.4,172,45.6,44.7
+971816309,Otto Treider private gymnas AS,201806,-0.8,-2.3,0.8,207,38.9,39.7
+974590948,Persbråten videregående skole,201806,-1.7,-3.2,-0.2,391,35.7,37.5
+974591065,Stovner videregående skole,201806,-1.6,-3.1,-0.1,346,32.2,33.9
+974590964,Ullern videregående skole,201806,1.1,-0.4,2.5,653,48.6,47.5
+974590972,Ulsrud videregående skole,201806,1.9,0.4,3.4,313,35.4,33.5
+917527067,Valle Hovin videregående skole,201806,2.9,1.3,4.5,151,41.9,39.0
+971816317,Wang videregående Skole/ Wang Toppidrett,201806,1.3,-0.2,2.8,562,45.7,44.4
+987546603,Akademiet Sandnes,201806,2.6,1.0,4.1,186,40.6,38.1
+974624532,Bergeland videregående skole,201806,0.1,-1.5,1.6,306,36.5,36.5
+913385632,Bryne vidaregåande skule,201806,-1.4,-2.9,0.1,696,40.3,41.7
+974624478,Dalane videregående skole,201806,-1.4,-2.9,0.1,281,38.7,40.1
+974624516,Gand videregående skole,201806,-1.7,-3.5,0.1,53,38.1,39.8
+974624486,Haugaland videregående skole,201806,-4.3,-6.0,-2.6,79,33.8,38.1
+971816287,Haugesund Toppidrettsgymnas AS,201806,-0.7,-2.2,0.8,259,41.1,41.8
+974624370,Hetland videregående skole,201806,-0.1,-1.6,1.4,535,42.5,42.7
+990183449,Jåttå videregående skole,201806,3.3,1.7,4.8,202,43.9,40.7
+974624389,Kopervik videregående skole,201806,-0.7,-2.2,0.8,389,38.9,39.6
+913404793,Kristen videregående skole Haugalandet AS,201806,2.0,-0.2,4.2,24,38.5,36.5
+874117722,Lundeneset Vgs,201806,1.6,0.0,3.2,121,47.2,45.6
+974624664,Randaberg videregående skole,201806,0.8,-0.7,2.2,390,39.0,38.3
+974624397,Sandnes videregående skole,201806,1.2,-0.2,2.7,992,45.3,44.1
+874624632,Sauda vidaregåande skule,201806,0.4,-1.2,1.9,183,41.8,41.4
+974624362,Skeisvang videregående skole,201806,-0.7,-2.2,0.8,677,44.3,45.0
+974624672,Sola videregående skole,201806,-0.1,-1.6,1.4,377,37.2,37.2
+974624427,St Svithun videregående skole,201806,-0.4,-1.9,1.0,826,41.9,42.3
+974624443,St. Olav videregående skole,201806,0.3,-1.2,1.7,703,48.2,47.9
+974624400,Stavanger katedralskole,201806,0.0,-1.5,1.5,517,47.3,47.3
+974624419,Strand videregående skole,201806,0.7,-0.8,2.3,275,43.8,43.0
+973157221,Tryggheim vidaregåande skule,201806,2.1,0.6,3.7,261,47.2,45.1
+974624435,Vardafjell videregående skole,201806,0.6,-0.9,2.1,438,42.2,41.6
+994507508,Vågen videregående skole,201806,0.8,-0.7,2.3,564,43.7,42.9
+988586102,Wang Toppidrett Stavanger AS,201806,1.7,0.1,3.2,175,46.0,44.3
+974624451,Øksnevad vidaregåande skole,201806,-0.2,-2.0,1.7,49,34.3,34.4
+974557134,Ølen vidaregåande skule,201806,-0.7,-2.3,0.9,159,41.5,42.2
+974571137,Dale vidaregåande skule,201806,-1.5,-3.1,0.2,106,39.0,40.4
+874571172,Eid vidaregåande skule,201806,0.5,-1.1,2.1,163,42.9,42.4
+974571161,Firda vidaregåande skule,201806,-0.7,-2.2,0.8,318,43.0,43.8
+974571145,Flora vidaregåande skule,201806,-0.4,-1.9,1.1,280,39.1,39.5
+974571102,Hafstad videregående skule,201806,0.6,-0.9,2.1,441,43.1,42.4
+974571080,Høyanger vidaregåande skule,201806,0.3,-1.4,2.0,78,39.8,39.5
+974571188,Måløy vidaregåande skule,201806,-1.9,-3.6,-0.2,83,43.4,45.4
+974571056,Sogndal vidaregåande skule,201806,0.2,-1.3,1.7,355,42.4,42.2
+974571153,Stryn vidaregåande skule,201806,-0.4,-2.0,1.2,158,41.5,41.9
+974151537,Sygna Vgs,201806,-2.6,-4.2,-1.0,122,37.1,39.7
+874571032,Årdal vidaregåande skule,201806,-2.0,-3.6,-0.3,99,40.4,42.4
+974568098,Bamble videregående skole Avd Grasmyr,201806,-1.5,-3.0,0.1,186,37.7,39.2
+974567997,Bø vidaregåande skule,201806,0.4,-1.1,1.9,352,41.4,41.0
+974568071,Hjalmar Johansen videregående skole,201806,-0.6,-2.1,0.9,377,37.1,37.6
+974568004,Kragerø videregående skole,201806,-0.5,-2.0,1.0,239,39.2,39.7
+974085062,Kvitsund gymnas,201806,-2.0,-3.6,-0.5,171,41.6,43.6
+974568012,Notodden videregående skole,201806,1.2,-0.3,2.7,275,42.7,41.5
+974568020,Porsgrunn videregående skole,201806,1.2,-0.3,2.7,633,42.3,41.1
+874568082,Rjukan videregående skole,201806,-2.2,-3.9,-0.6,93,39.0,41.2
+974568039,Skien videregående skole,201806,-0.5,-2.0,0.9,809,41.0,41.5
+974568152,Skogmo videregående skole,201806,6.0,4.1,7.8,51,43.0,37.0
+888361332,Stiftelsen Telemark Toppidrett gymnas,201806,1.7,0.2,3.3,232,43.6,41.8
+974568055,Vest-Telemark vidaregåande skule,201806,1.9,0.2,3.6,89,41.6,39.7
+974546817,Bardufoss videregående skole,201806,-1.3,-2.8,0.3,221,39.1,40.3
+974546892,Breivang videregående skole,201806,2.0,0.4,3.6,117,37.5,35.5
+974546671,Heggen videregående skole,201806,-1.6,-3.1,-0.1,473,40.3,42.0
+974546744,Kongsbakken videregående skole,201806,0.4,-1.1,1.9,620,44.5,44.1
+974546906,Kvaløya videregående skole,201806,0.4,-1.1,1.9,265,37.6,37.2
+974795655,Longyearbyen skole Grunnskole og videregående S,201806,2.6,0.3,5.0,20,38.0,35.3
+974117703,Nordborg Vgs,201806,-1.7,-3.5,0.2,46,39.1,40.7
+974546922,Nordkjosbotn videregående skole,201806,-2.0,-3.7,-0.3,93,38.5,40.5
+974546957,Nord-Troms videregående skole Avd Nordreisa,201806,-1.7,-3.3,-0.2,169,37.9,39.6
+991575731,Norges Toppidrettsgymnas Tromsø AS,201806,3.4,1.7,5.0,89,49.0,45.6
+974546698,Senja videregående skole Avd Finnfjordbotn,201806,-0.2,-1.8,1.3,247,39.8,40.0
+974546809,Sjøvegan videregående skole,201806,2.2,0.5,3.9,85,39.9,37.7
+974056925,Stangnes Rå videregående skole Avd Rå,201806,9.8,8.1,11.6,80,43.0,33.2
+974546760,Stangnes Rå videregående skole Avd Stangnes,201806,1.6,-0.1,3.4,67,37.4,35.8
+974546868,Tromsdalen videregående skole,201806,-0.2,-1.6,1.3,551,43.1,43.3
+971816279,Bybroen videregående skole AS,201806,-0.3,-2.0,1.4,84,33.3,33.6
+984477112,Byåsen videregående skole,201806,-0.5,-1.9,1.0,571,39.8,40.3
+996772772,Charlottenlund videregående skole,201806,1.0,-0.5,2.5,629,40.8,39.8
+974557975,Fosen videregående skole,201806,-1.8,-3.4,-0.2,158,38.8,40.6
+974557983,Gauldal videregående skole,201806,-1.6,-3.3,0.0,110,38.9,40.6
+974560771,Grong videregående skole,201806,2.2,0.6,3.9,128,43.5,41.2
+974558017,Guri Kunna videregående skole Avd Hitra,201806,0.4,-1.2,2.0,117,38.7,38.3
+974557991,Heimdal videregående skole,201806,-0.1,-1.6,1.4,571,42.9,43.0
+974560798,Inderøy videregående skole,201806,0.1,-1.5,1.6,193,42.1,42.0
+974560755,Johan Bojer videregående skole Skolested Leksvik,201806,-1.0,-2.8,0.9,50,39.6,40.6
+974558025,Johan Bojer videregående skole Skolested Rissa,201806,-3.0,-4.8,-1.3,64,42.1,45.1
+974149699,Kristen videregående skole Trøndelag,201806,1.1,-0.4,2.6,408,45.3,44.1
+874558052,Kyrksæterøra videregående skole,201806,0.6,-1.2,2.4,61,41.7,41.1
+974560704,Levanger videregående skole,201806,0.6,-0.9,2.1,389,39.9,39.3
+973638416,Lukas videregående skole AS,201806,-2.2,-4.5,0.1,21,30.4,32.5
+974558378,Malvik videregående skole,201806,-0.7,-2.3,0.8,264,40.1,40.9
+874558362,Melhus videregående skole,201806,0.0,-1.6,1.5,252,40.0,40.0
+974560763,Meråker videregående skole,201806,-5.6,-7.2,-4.1,197,37.0,42.6
+974560712,Olav Duun videregående skole,201806,-1.7,-3.2,-0.2,453,38.7,40.4
+974560720,Ole Vig videregående skole,201806,-0.9,-2.4,0.6,520,40.7,41.6
+974558041,Oppdal videregående skole,201806,-2.8,-4.4,-1.3,169,38.5,41.3
+974557967,Orkdal vidaregåande skole,201806,-2.2,-3.7,-0.7,282,39.4,41.5
+974558130,Røros videregående skole,201806,-1.5,-3.2,0.2,98,41.4,42.9
+974558068,Selbu videregående skole,201806,1.0,-0.8,2.8,54,40.9,39.9
+974558076,Skjetlein videregående skole,201806,-3.2,-5.2,-1.3,41,27.9,31.1
+974560690,Steinkjer videregående skole,201806,-0.9,-2.4,0.6,552,40.3,41.2
+996772810,Strinda videregående skole,201806,0.3,-1.2,1.7,618,41.4,41.2
+995415372,Thora Storm videregående skole,201806,0.4,-1.1,1.8,521,46.1,45.7
+974558386,Tiller videregående skole,201806,-1.7,-3.3,-0.2,241,34.1,35.8
+974557908,Trondheim katedralskole,201806,-0.2,-1.7,1.2,491,44.3,44.6
+974560747,Verdal videregående skole,201806,-0.3,-1.9,1.2,207,39.1,39.4
+974560739,Ytre Namdal videregående skole,201806,-3.0,-4.6,-1.4,121,40.1,43.1
+974149966,Øya videregående skole,201806,-0.7,-2.9,1.5,23,36.6,37.3
+974558033,Åfjord videregående skole,201806,-1.0,-2.8,0.7,63,41.7,42.8
+982759846,Akademiet Kristiansand AS,201806,2.5,0.5,4.5,35,38.7,36.2
+874595012,Eilert Sundt videregående skole Studiested Farsund,201806,0.0,-1.5,1.5,285,39.4,39.5
+974595141,Flekkefjord videregående skole Studiested Flekkefjord,201806,-0.5,-2.0,1.0,292,39.3,39.8
+994557416,Kristen Vgs Vennesla AS,201806,0.0,-1.7,1.7,76,38.3,38.3
+974594994,Kristiansand katedralskole Gimle,201806,-0.2,-1.7,1.3,1075,43.7,43.9
+911770105,Kristiansand Toppidrettsgymnas AS,201806,-3.7,-5.3,-2.0,82,34.7,38.3
+974595117,Kvadraturen videregående skole,201806,-1.6,-3.1,-0.1,232,33.8,35.4
+973149776,Kvs-Lyngdal AS,201806,-0.6,-2.2,1.0,170,42.6,43.2
+974595125,Mandal videregående skole,201806,-0.4,-1.9,1.1,410,40.4,40.8
+974595060,Sirdal videregående skole,201806,-2.3,-4.1,-0.5,57,38.3,40.6
+874595152,Tangen videregående skole,201806,-2.8,-4.3,-1.3,493,36.4,39.2
+974595044,Vennesla videregående skole,201806,-0.7,-2.2,0.9,211,38.9,39.5
+974595001,Vågsbygd videregående skole,201806,0.6,-0.9,2.1,621,45.2,44.6
+974575086,Færder videregående skole,201806,-0.2,-1.8,1.4,113,37.8,38.0
+990745277,Gjennestad videregående skole,201806,1.1,-0.7,3.0,54,37.9,36.8
+974574993,Greveskogen videregående skole,201806,-0.2,-1.7,1.2,707,42.2,42.4
+874575062,Holmestrand videregående skole,201806,-3.7,-5.3,-2.1,155,35.2,38.9
+974574985,Horten videregående skole avd Bekkegata (Nedlagt),201806,-1.3,-2.8,0.2,579,40.1,41.4
+974575051,Melsom videregående skole,201806,2.4,0.7,4.1,81,37.0,34.5
+974575000,Nøtterøy videregående skole,201806,1.7,0.2,3.2,394,43.7,42.0
+874575232,Re videregående skole,201806,0.9,-0.6,2.4,493,41.3,40.4
+974575116,Sande videregående skole,201806,-0.2,-1.7,1.3,292,40.9,41.1
+974575019,Sandefjord videregående skole,201806,0.1,-1.3,1.6,1118,42.0,41.9
+974575027,Thor Heyerdahl videregående skole,201806,-0.4,-1.8,1.1,868,41.7,42.1
+995354071,Wang Tønsberg AS,201806,3.7,2.1,5.2,196,46.2,42.5
+988519480,Akademiet Fredrikstad AS Privat videregående skole,201806,0.5,-1.3,2.3,52,36.7,36.2
+974544504,Askim videregående skole,201806,0.3,-1.1,1.8,576,40.5,40.2
+874544442,Borg videregående skole,201806,-0.5,-2.7,1.6,26,35.6,36.1
+974544466,Frederik Ii videregående skole,201806,-1.2,-2.6,0.3,881,40.4,41.6
+974544482,Glemmen videregående skole,201806,0.1,-1.4,1.6,316,40.5,40.5
+974544490,Greåker videregående skole,201806,-1.2,-2.7,0.3,623,41.6,42.7
+974544563,Halden videregående skole,201806,-1.0,-2.5,0.5,553,38.9,39.9
+913279727,Hans Nielsen Hauge videregående skole,201806,3.6,2.0,5.1,164,42.6,39.0
+974544520,Kalnes videregående skole,201806,2.8,1.2,4.4,112,36.5,33.7
+974544539,Kirkeparken videregående skole,201806,-0.1,-1.6,1.4,744,42.3,42.4
+974544547,Malakoff videregående skole,201806,-0.9,-2.4,0.6,422,39.0,39.9
+974544512,Mysen videregående skole,201806,-1.0,-2.4,0.5,430,40.8,41.7
+874544582,St. Olav videregående skole,201806,-0.4,-1.9,1.0,632,42.5,42.9
+974117290,Tomb videregående skole,201806,-2.2,-4.1,-0.4,47,37.5,39.7
+986779795,Wang Fredrikstad AS,201806,1.1,-0.5,2.7,173,44.9,43.8
+974587742,Asker videregående skole,201906,-0.2,-1.7,1.3,627,46.8,47.0
+974587637,Bjertnes videregående skole,201906,-0.9,-2.4,0.6,413,39.4,40.2
+974587602,Bjørkelangen videregående skole,201906,-2.2,-3.7,-0.7,318,39.3,41.5
+974587831,Bleiker videregående skole,201906,1.7,-0.3,3.8,34,36.8,35.1
+974587882,Drømtorp videregående skole,201906,1.1,-0.5,2.6,189,38.2,37.2
+974587890,Dønski videregående skole,201906,1.7,0.2,3.1,404,41.2,39.6
+974587661,Eidsvoll videregående skole,201906,-0.7,-2.2,0.8,317,37.9,38.6
+974587726,Eikeli videregående skole,201906,-0.6,-2.1,0.9,347,39.7,40.4
+988843709,Frogn videregående skole,201906,0.9,-0.6,2.4,480,41.9,41.0
+913459598,Hoppensprett Akademiet Vgs Jessheim AS,201906,3.1,1.0,5.2,27,41.3,38.2
+974587807,Hvam videregående skole,201906,1.9,0.3,3.5,179,39.3,37.4
+974587645,Jessheim videregående skole,201906,0.6,-0.8,2.1,790,42.4,41.8
+974587750,Lillestrøm videregående skole,201906,1.4,-0.1,2.9,737,48.2,46.8
+974587610,Lørenskog videregående skole,201906,0.7,-0.8,2.2,630,42.6,42.0
+991815325,Mailand videregående skole,201906,1.3,-0.2,2.7,610,44.3,43.0
+974587734,Nadderud videregående skole,201906,0.1,-1.4,1.6,528,48.4,48.3
+988084948,Nannestad videregående skole,201906,0.2,-1.3,1.7,495,40.9,40.7
+974587653,Nes videregående skole,201906,0.5,-1.1,2.0,279,41.5,41.1
+974587599,Nesbru videregående skole,201906,0.9,-0.6,2.4,486,38.2,37.3
+974587572,Nesodden videregående skole,201906,-0.6,-2.1,0.9,363,41.0,41.6
+921204353,Norges Realfagsgymnas Bærum AS,201906,1.6,-0.6,3.9,22,46.2,44.5
+990672962,Norges Toppidrettsgymnas Bærum AS,201906,1.7,0.2,3.2,306,47.1,45.4
+974587580,Roald Amundsen videregående skole,201906,1.3,-0.2,2.8,383,40.9,39.6
+974587866,Rosenvilde videregående skole,201906,-0.1,-1.6,1.4,556,42.3,42.5
+974587823,Rud videregående skole,201906,2.9,1.4,4.4,274,44.4,41.5
+974587769,Rælingen videregående skole,201906,-1.0,-2.5,0.5,404,36.3,37.3
+988835064,Sandvika videregående skole,201906,0.3,-1.2,1.8,747,43.8,43.5
+974587629,Skedsmo videregående skole,201906,0.2,-1.2,1.7,531,40.5,40.2
+974587696,Ski videregående skole,201906,0.8,-0.6,2.3,640,45.0,44.2
+974587718,Stabekk videregående skole,201906,0.9,-0.6,2.4,335,44.7,43.8
+974587858,Strømmen videregående skole,201906,1.5,-0.3,3.4,50,40.3,38.7
+874587842,Sørumsand videregående skole,201906,-1.4,-2.9,0.1,260,36.3,37.7
+874587702,Valler videregående skole,201906,1.9,0.5,3.4,533,49.4,47.5
+974587815,Vestby videregående skole,201906,-0.6,-2.1,0.9,266,40.2,40.8
+974587564,Ås videregående skole,201906,1.8,0.3,3.2,482,45.4,43.6
+974573873,Arendal videregående skole Avd Tyholmen,201906,-0.3,-1.8,1.2,596,41.4,41.7
+974573881,Dahlske videregående skole,201906,0.9,-0.6,2.4,444,43.4,42.5
+974117738,Drottningborg Vgs AS,201906,-0.2,-1.8,1.3,191,44.9,45.1
+974573857,Lillesand videregående skole,201906,-1.1,-2.6,0.4,230,37.2,38.3
+974573806,Risør videregående skole,201906,-0.6,-2.2,1.0,137,40.3,40.9
+974573814,Sam Eyde videregående skole,201906,-1.8,-3.3,-0.3,371,37.1,38.9
+874573892,Setesdal vidaregåande skule,201906,0.2,-1.4,1.8,139,42.4,42.2
+974573865,Tvedestrand videregående skole,201906,-0.1,-1.7,1.4,178,39.3,39.5
+985500568,Akademiet Drammen AS,201906,0.8,-0.7,2.3,291,47.2,46.5
+988938424,Akademiet Ypsilon videregående skole AS,201906,-2.0,-3.5,-0.4,195,37.1,39.1
+986737162,Briskeby videregående skole AS,201906,-1.1,-3.3,1.1,22,38.7,39.8
+974606216,Buskerud videregående skole,201906,-3.8,-5.4,-2.3,254,36.4,40.3
+874605972,Drammen videregående skole,201906,0.7,-0.8,2.1,1114,43.1,42.4
+974605988,Eiker videregående skole,201906,-0.3,-1.8,1.2,362,43.1,43.4
+974606194,Gol vidaregåande skule,201906,-0.7,-2.2,0.8,291,40.7,41.4
+996789845,Heltberg private gymnas Drammen AS,201906,-1.0,-2.6,0.6,113,45.8,46.8
+974605929,Hønefoss videregående skole,201906,0.6,-1.0,2.2,172,38.9,38.3
+974605996,Kongsberg videregående skole,201906,0.5,-1.0,2.0,593,42.1,41.5
+974606135,Lier videregående skole,201906,-2.5,-4.3,-0.8,70,33.2,35.8
+974176122,Norges Toppidrettsgymnas Geilo AS,201906,-0.4,-2.1,1.3,98,44.6,45.0
+974606232,Numedal videregående skole,201906,-3.7,-5.6,-1.9,45,36.6,40.3
+974606208,Ringerike videregående skole,201906,-1.2,-2.7,0.3,498,39.8,41.0
+974605953,Røyken videregående skole,201906,-0.2,-1.7,1.2,489,38.3,38.5
+974605961,St Hallvard videregående skole,201906,0.8,-0.7,2.3,629,42.3,41.6
+973255754,Tyrifjord videregående skole,201906,-0.1,-1.7,1.5,130,41.2,41.3
+974605937,Åssiden videregående skole,201906,-0.2,-1.8,1.3,197,38.9,39.2
+974622750,Alta videregående skole,201906,1.0,-0.5,2.4,493,42.0,41.0
+874622702,Hammerfest videregående skole,201906,-2.2,-3.7,-0.6,155,38.6,40.8
+974622726,Kirkenes videregående skole,201906,1.5,-0.1,3.0,156,42.2,40.7
+974622742,Lakselv videregående skole,201906,-2.1,-3.8,-0.4,72,38.9,41.0
+974622734,Nordkapp videregående skole,201906,-4.7,-6.4,-2.9,64,37.9,42.6
+974760061,Samisk videregående skole Karasjok,201906,-0.6,-2.4,1.1,55,38.1,38.8
+974759896,Samisk videregående skole og reindriftsskole Kautokeino,201906,1.3,-0.8,3.5,26,40.8,39.4
+974622718,Vadsø videregående skole,201906,0.0,-1.6,1.6,133,40.1,40.2
+974622777,Vardø videregående skole,201906,4.2,2.4,6.1,49,41.8,37.6
+974571900,Elverum videregående skole,201906,0.5,-1.0,2.0,465,39.8,39.3
+974571919,Hamar katedralskole,201906,0.4,-1.1,1.8,774,42.6,42.3
+974572060,Jønsberg videregående skole,201906,-0.4,-2.6,1.8,24,33.6,34.0
+970963847,Nord-Østerdal videregående skole,201906,0.5,-1.1,2.0,297,42.8,42.3
+986147667,Norges Toppidrettsgymnas Kongsvinger AS,201906,1.2,-0.4,2.8,136,45.7,44.4
+974571897,Ringsaker videregående skole,201906,-0.5,-2.0,1.1,302,40.6,41.1
+974571943,Sentrum videregående skole,201906,-6.4,-8.0,-4.8,135,34.3,40.7
+974572117,Skarnes videregående skole,201906,-3.1,-4.7,-1.5,162,36.6,39.7
+974571986,Solør videregående skole Avd Flisa,201906,0.0,-1.5,1.6,149,38.4,38.4
+974572079,Stange videregående skole,201906,-0.9,-2.4,0.6,342,40.7,41.6
+974571935,Storhamar videregående skole,201906,-1.2,-2.8,0.4,136,38.1,39.3
+974572028,Trysil videregående skole,201906,1.9,0.3,3.6,98,41.0,39.1
+913391470,Wang Hamar AS,201906,-0.3,-1.9,1.3,193,42.0,42.3
+974571978,Øvrebyen videregående skole,201906,1.3,-0.2,2.8,353,41.8,40.5
+986900055,Akademiet Bergen Fpg AS,201906,0.9,-1.0,2.8,44,35.5,34.6
+999546560,Amalie Skram videregående skole,201906,0.2,-1.2,1.7,792,47.3,47.1
+974557444,Arna vidaregåande skule,201906,-1.1,-2.6,0.5,158,37.5,38.6
+974557533,Askøy videregående skole,201906,-0.8,-2.3,0.7,279,38.7,39.5
+974557509,Austrheim vidaregåande skule,201906,0.4,-1.3,2.1,82,40.4,40.0
+874557102,Bergen katedralskole,201906,-0.3,-1.8,1.2,551,41.6,41.9
+988602671,Bergen Private gymnas AS,201906,0.4,-1.1,1.9,505,39.7,39.3
+974557126,Bømlo vidaregåande skule,201906,0.0,-1.5,1.6,179,39.0,38.9
+882067432,Danielsen Intensivgymnas,201906,0.1,-1.9,2.0,37,40.8,40.8
+873159642,Danielsen videregående skole,201906,-0.3,-1.8,1.2,351,42.2,42.5
+974557630,Fitjar vidaregåande skule,201906,0.5,-1.5,2.6,33,39.2,38.7
+974117959,Framnes Kristne vidaregåande skule,201906,-0.3,-1.8,1.3,236,42.8,43.1
+874557552,Fusa vidaregåande skule,201906,1.5,-0.2,3.2,76,41.8,40.3
+974557584,Fyllingsdalen videregående skole,201906,-0.7,-2.2,0.8,345,37.7,38.4
+974557339,Knarvik vidaregåande skule,201906,-0.8,-2.3,0.7,281,40.8,41.6
+974117967,Kongshaug Musikkgymnas,201906,-1.4,-3.0,0.2,115,44.4,45.8
+974557045,Kvam vidaregåande skule,201906,0.0,-1.6,1.6,116,41.5,41.5
+974557282,Kvinnherad vidaregåande skule,201906,-1.3,-2.9,0.2,197,38.5,39.8
+974557355,Laksevåg og Bergen Maritime videregående skole,201906,4.2,2.1,6.3,28,39.7,35.5
+974557096,Langhaugen videregående skole,201906,-0.1,-1.5,1.4,598,45.0,45.1
+985076308,Metis videregående AS,201906,-0.7,-2.1,0.8,505,41.2,41.9
+993527084,Nordahl Grieg videregående skole,201906,-0.7,-2.2,0.8,732,42.2,42.9
+974557290,Odda vidaregåande skule,201906,1.6,0.0,3.2,125,42.4,40.8
+989630008,Olsvikåsen videregående skole,201906,-0.7,-2.2,0.9,366,41.7,42.4
+974556995,Os gymnas,201906,-0.6,-2.1,1.0,204,41.7,42.3
+974557576,Os vidaregåande skule,201906,-1.0,-2.9,0.9,42,37.4,38.3
+974557150,Osterøy vidaregåande skule,201906,0.9,-0.8,2.7,72,42.8,41.9
+974557142,Sandsli videregående skole,201906,0.2,-1.3,1.7,377,40.1,39.9
+974557320,Slåtthaug videregående skole,201906,-3.8,-5.7,-1.8,36,30.2,33.9
+974557568,Sotra vidaregåande skule,201906,-0.8,-2.3,0.7,355,38.5,39.4
+916794304,St. Paul gymnas,201906,-0.4,-1.9,1.2,231,40.4,40.7
+974557703,Stend vidaregåande skule,201906,0.3,-1.2,1.9,214,45.4,45.1
+974557029,Stord vidaregåande skule,201906,0.1,-1.4,1.6,483,41.6,41.5
+974557061,Tertnes vidaregåande skule,201906,0.3,-1.2,1.8,584,41.2,40.9
+816031982,Voss gymnas,201906,-0.7,-2.2,0.8,392,41.2,41.9
+974557487,Årstad videregående skole,201906,-3.2,-4.8,-1.7,189,31.4,34.6
+974557479,Åsane vidaregåande skule,201906,-2.6,-4.4,-0.9,70,30.9,33.5
+911770172,Akademiet Heltberg Toppidrettsgymnas Ålesund AS,201906,0.9,-1.0,2.8,44,37.8,36.9
+888535322,Akademiet Vgs Møre AS,201906,0.2,-1.8,2.1,39,32.9,32.7
+984800746,Akademiet Vgs Ålesund AS,201906,1.2,-0.3,2.7,273,39.4,38.2
+974576473,Atlanten videregående skole,201906,-0.1,-1.6,1.4,502,40.9,41.0
+974576554,Borgund vidaregåande skole,201906,0.8,-1.4,3.0,24,38.5,37.7
+974576503,Fagerlia - Ålesund videregående skole Avd Fagerlia,201906,-0.6,-2.1,0.9,663,42.6,43.2
+974576538,Fagerlia - Ålesund videregående skole Avd Ålesund,201906,-1.4,-2.9,0.1,423,40.8,42.3
+974576708,Fræna vidaregåande skole,201906,0.2,-1.4,1.9,101,38.8,38.6
+974576716,Haram vidaregåande skule,201906,-1.6,-3.2,0.0,130,39.9,41.5
+974576589,Kristiansund videregående skole,201906,-4.0,-5.6,-2.4,122,34.1,38.1
+974576422,Molde videregående skole,201906,0.1,-1.4,1.6,707,43.0,42.9
+974576562,Rauma videregående skole,201906,2.2,0.5,3.9,80,41.5,39.3
+974576546,Romsdal videregående skole,201906,-2.1,-3.7,-0.6,219,38.4,40.5
+974577267,Spjelkavik videregående skole,201906,0.1,-1.3,1.6,433,43.4,43.2
+974576686,Stranda vidaregåande skule,201906,0.4,-1.2,2.0,154,41.2,40.8
+974576570,Sunndal vidaregåande skole,201906,0.2,-1.4,1.8,119,40.9,40.8
+974576651,Surnadal vidaregåande skule,201906,0.3,-1.3,2.0,127,42.6,42.2
+974576694,Sykkylven vidaregåande skule,201906,0.6,-1.0,2.2,124,39.9,39.3
+974745607,Tingvoll vidaregåande skole,201906,-0.8,-2.5,0.9,84,38.9,39.6
+974576430,Ulstein vidaregåande skule,201906,-0.4,-1.9,1.1,415,40.8,41.2
+974117711,Vestborg Vgs,201906,0.1,-1.6,1.9,73,39.4,39.3
+874576492,Volda vidaregåande skule,201906,-0.9,-2.4,0.6,462,41.7,42.6
+974621029,Andøy videregående skole,201906,-2.9,-4.8,-1.1,47,40.9,43.9
+974621134,Aust-Lofoten videregående skole,201906,-1.1,-2.7,0.5,176,39.4,40.5
+974621215,Bodin videregående skole,201906,-3.0,-4.5,-1.5,592,39.6,42.6
+974621223,Bodø videregående skole,201906,1.1,-0.4,2.6,572,43.2,42.1
+974621401,Brønnøysund videregående skole,201906,0.8,-0.7,2.4,181,41.0,40.2
+974621290,Fauske videregående skole,201906,-2.1,-3.7,-0.5,135,37.9,40.1
+974621037,Hadsel videregående skole,201906,-1.4,-3.0,0.2,128,42.2,43.6
+974621282,Knut Hamsun videregående skole Joarkkaskåvllå,201906,2.9,1.2,4.6,74,43.6,40.7
+973494694,Kristen videregående skole Nordland,201906,-4.3,-6.1,-2.4,49,33.8,38.1
+974621193,Meløy videregående skole,201906,-0.6,-2.3,1.1,68,41.8,42.4
+974621355,Mosjøen videregående skole,201906,1.7,0.2,3.2,318,42.4,40.7
+974041707,Narvik videregående skole,201906,-0.5,-2.0,1.0,424,40.3,40.8
+916694490,Ntg Bodø AS,201906,-4.0,-6.0,-1.9,31,40.5,44.5
+974621304,Polarsirkelen videregående skole,201906,-0.8,-2.3,0.7,547,41.6,42.4
+974621274,Saltdal videregående skole,201906,0.8,-0.9,2.5,71,41.5,40.7
+874621382,Sandnessjøen videregående skole,201906,0.3,-1.2,1.9,214,43.3,42.9
+974621053,Sortland videregående skole Avd Sortland,201906,-1.4,-2.9,0.1,404,41.0,42.4
+974621169,Vest-Lofoten videregående skole,201906,-0.2,-1.7,1.4,222,40.6,40.7
+974597373,Dokka videregående skole,201906,-0.8,-2.5,0.8,86,38.4,39.3
+974597195,Gausdal videregående skole,201906,-1.6,-3.2,-0.1,260,39.0,40.7
+974597284,Gjøvik videregående skole,201906,0.1,-1.3,1.6,604,42.6,42.5
+998513448,Hadeland videregående skole,201906,1.6,0.1,3.1,473,42.0,40.4
+974597322,Lena-Valle videregående skole Avd Lena,201906,-0.3,-1.8,1.2,268,39.3,39.6
+974597241,Lillehammer videregående skole Avd Nord,201906,2.9,1.0,4.8,46,40.9,38.0
+874597252,Lillehammer videregående skole Avd Sør,201906,-0.5,-2.0,1.0,521,42.4,42.9
+916178360,Nord-Gudbrandsdal Videregåande skule Avd Dombås,201906,2.2,0.3,4.2,39,42.1,39.8
+974597217,Nord-Gudbrandsdal Videregåande skule Avd Lom,201906,1.4,-0.4,3.1,70,44.2,42.8
+974597209,Nord-Gudbrandsdal Videregåande skule Avd Otta,201906,-1.9,-3.4,-0.3,157,40.4,42.3
+873600152,Norges Toppidrettsgymnas Lillehammer AS,201906,1.4,-0.2,2.9,261,46.2,44.8
+974597330,Raufoss videregående skole,201906,-2.1,-4.1,-0.2,40,34.8,37.0
+974597381,Valdres vidaregåande skule,201906,-1.5,-3.1,0.0,225,40.5,42.0
+974597233,Vinstra vidaregåande skule,201906,-1.1,-2.6,0.5,223,39.8,40.9
+887664102,Akademiet Oslo AS,201906,-0.1,-1.6,1.4,360,37.2,37.4
+974591006,Bjerke videregående skole,201906,0.4,-1.0,1.9,646,38.3,37.9
+990574898,Bjørnholt videregående skole,201906,-4.0,-5.5,-2.6,306,31.7,35.7
+912703312,Blindern videregående skole,201906,1.4,-0.1,2.9,548,43.2,41.7
+973480634,Den Tysk-Norske skolen i Oslo,201906,-2.0,-4.2,0.2,23,42.0,44.1
+912001709,Edvard Munch videregående skole,201906,2.0,0.5,3.4,847,47.4,45.4
+974590999,Elvebakken videregående skole,201906,0.7,-0.7,2.2,996,49.0,48.2
+974591022,Etterstad videregående skole,201906,1.9,0.0,3.9,42,32.7,30.8
+974590867,Foss videregående skole,201906,0.3,-1.1,1.8,639,47.0,46.7
+995821664,Fyrstikkalleen skole,201906,-0.5,-2.0,1.0,551,41.9,42.4
+974590891,Hartvig Nissens skole,201906,1.3,-0.2,2.7,566,40.9,39.6
+974590956,Hellerud videregående skole,201906,-1.0,-2.5,0.5,397,33.8,34.8
+974192020,Heltberg private gymnas,201906,-1.0,-2.6,0.5,219,36.6,37.7
+988938386,Heltberg private gymnas Bislett AS,201906,-0.4,-2.0,1.1,150,33.8,34.2
+912001008,Hersleb videregående skole,201906,-0.1,-1.6,1.4,252,35.6,35.7
+999173926,Kongshavn videregående skole,201906,0.7,-0.8,2.2,470,38.8,38.1
+974117797,Kristelig gymnasium Videregående skole,201906,0.8,-0.7,2.3,433,45.1,44.3
+899178092,Kuben videregående skole,201906,-0.9,-2.4,0.6,464,39.5,40.4
+974590913,Lambertseter videregående skole,201906,0.8,-0.7,2.2,820,46.5,45.8
+996216454,Nydalen videregående skole,201906,0.6,-0.9,2.1,557,49.7,49.0
+974590883,Oslo Handelsgymnasium,201906,0.9,-0.6,2.3,786,43.4,42.6
+874590932,Oslo katedralskole,201906,0.2,-1.3,1.7,564,49.4,49.2
+972286389,Oslo private gymnasium AS,201906,-0.7,-2.3,0.8,177,45.1,45.8
+971816309,Otto Treider private gymnas AS,201906,-1.3,-2.9,0.2,213,38.4,39.7
+974590948,Persbråten videregående skole,201906,0.4,-1.1,1.8,381,37.7,37.3
+974591065,Stovner videregående skole,201906,1.2,-0.3,2.6,330,34.7,33.6
+974590964,Ullern videregående skole,201906,2.1,0.6,3.6,676,49.4,47.3
+974590972,Ulsrud videregående skole,201906,0.1,-1.4,1.7,238,35.9,35.7
+917527067,Valle Hovin videregående skole,201906,-2.5,-4.0,-1.0,311,39.8,42.3
+971816317,Wang videregående Skole/ Wang Toppidrett,201906,2.1,0.6,3.5,589,46.4,44.3
+987546603,Akademiet Sandnes,201906,-1.6,-3.1,0.0,188,38.7,40.3
+974624532,Bergeland videregående skole,201906,-0.9,-2.4,0.7,269,35.9,36.8
+913385632,Bryne vidaregåande skule,201906,-0.3,-1.7,1.2,708,41.4,41.7
+974624478,Dalane videregående skole,201906,0.7,-0.8,2.2,278,40.9,40.2
+974624516,Gand videregående skole,201906,-1.2,-3.0,0.6,53,38.6,39.8
+974624486,Haugaland videregående skole,201906,1.7,0.1,3.4,91,39.8,38.1
+971816287,Haugesund Toppidrettsgymnas AS,201906,2.0,0.4,3.5,263,43.5,41.5
+974624370,Hetland videregående skole,201906,0.3,-1.1,1.8,564,42.5,42.2
+990183449,Jåttå videregående skole,201906,0.3,-1.3,1.8,204,43.4,43.1
+974624389,Kopervik videregående skole,201906,-0.1,-1.6,1.4,401,39.2,39.3
+913404793,Kristen videregående skole Haugalandet AS,201906,-2.4,-4.5,-0.2,26,36.4,38.7
+874117722,Lundeneset Vgs,201906,2.0,0.4,3.6,119,46.6,44.6
+974624664,Randaberg videregående skole,201906,-0.3,-1.8,1.2,396,38.9,39.2
+974624397,Sandnes videregående skole,201906,-0.3,-1.8,1.1,973,44.5,44.8
+874624632,Sauda vidaregåande skule,201906,1.9,0.3,3.5,171,43.9,42.0
+974624362,Skeisvang videregående skole,201906,0.7,-0.8,2.1,643,44.8,44.2
+974624672,Sola videregående skole,201906,0.1,-1.4,1.6,363,37.4,37.4
+974624427,St Svithun videregående skole,201906,0.5,-0.9,2.0,851,43.8,43.3
+974624443,St. Olav videregående skole,201906,0.9,-0.6,2.4,708,48.5,47.7
+974624400,Stavanger katedralskole,201906,1.3,-0.2,2.8,521,48.1,46.8
+974624419,Strand videregående skole,201906,-0.1,-1.7,1.4,273,43.0,43.2
+973157221,Tryggheim vidaregåande skule,201906,1.5,-0.1,3.0,269,46.5,45.0
+974624435,Vardafjell videregående skole,201906,-1.2,-2.7,0.3,438,41.0,42.2
+994507508,Vågen videregående skole,201906,-0.7,-2.1,0.8,591,42.7,43.4
+988586102,Wang Toppidrett Stavanger AS,201906,0.3,-1.3,1.8,173,44.4,44.1
+974624451,Øksnevad vidaregåande skole,201906,-2.8,-5.0,-0.6,24,31.5,34.3
+974557134,Ølen vidaregåande skule,201906,0.6,-1.0,2.1,163,42.9,42.3
+974571137,Dale vidaregåande skule,201906,0.7,-1.0,2.3,96,41.8,41.2
+874571172,Eid vidaregåande skule,201906,1.7,0.1,3.3,147,44.0,42.3
+974571161,Firda vidaregåande skule,201906,0.5,-1.0,2.0,306,43.5,43.0
+974571145,Flora vidaregåande skule,201906,0.4,-1.1,1.9,270,40.2,39.8
+974571102,Hafstad videregående skule,201906,-0.3,-1.8,1.2,477,42.6,42.9
+974571080,Høyanger vidaregåande skule,201906,-1.2,-2.9,0.6,69,41.0,42.1
+974571188,Måløy vidaregåande skule,201906,0.7,-1.0,2.4,82,43.5,42.8
+974571056,Sogndal vidaregåande skule,201906,-1.1,-2.6,0.4,360,41.8,42.9
+974571153,Stryn vidaregåande skule,201906,-1.6,-3.1,0.0,152,40.1,41.6
+974151537,Sygna Vgs,201906,-1.5,-3.1,0.1,131,36.9,38.4
+874571032,Årdal vidaregåande skule,201906,3.9,2.3,5.6,87,43.3,39.4
+974568098,Bamble videregående skole Avd Grasmyr,201906,0.0,-1.6,1.6,184,40.6,40.6
+974567997,Bø vidaregåande skule,201906,0.1,-1.4,1.6,358,41.8,41.8
+974568071,Hjalmar Johansen videregående skole,201906,-1.4,-2.9,0.1,386,36.4,37.8
+974568004,Kragerø videregående skole,201906,1.8,0.3,3.4,231,42.1,40.3
+974085062,Kvitsund gymnas,201906,-0.3,-1.9,1.3,135,41.6,41.9
+974568187,Nome videregående skole Avd Søve,201906,1.7,-0.5,3.8,25,36.2,34.5
+974568012,Notodden videregående skole,201906,1.1,-0.4,2.6,248,43.4,42.4
+974568020,Porsgrunn videregående skole,201906,-1.6,-3.0,-0.1,640,39.8,41.4
+874568082,Rjukan videregående skole,201906,0.2,-1.5,1.9,88,40.7,40.4
+974568039,Skien videregående skole,201906,-0.6,-2.1,0.8,783,41.1,41.7
+974568152,Skogmo videregående skole,201906,4.2,2.4,6.1,50,41.1,36.9
+888361332,Stiftelsen Telemark Toppidrett gymnas,201906,0.7,-0.8,2.2,242,43.7,43.0
+974568055,Vest-Telemark vidaregåande skule,201906,-3.2,-4.9,-1.5,87,37.7,40.9
+974546817,Bardufoss videregående skole,201906,-0.4,-1.9,1.2,229,40.1,40.4
+974546892,Breivang videregående skole,201906,3.2,1.6,4.8,133,42.1,38.9
+974546671,Heggen videregående skole,201906,-0.8,-2.2,0.7,481,41.0,41.7
+974546744,Kongsbakken videregående skole,201906,1.2,-0.3,2.7,619,45.5,44.3
+974546906,Kvaløya videregående skole,201906,-2.1,-3.6,-0.6,245,37.0,39.1
+974795655,Longyearbyen skole Grunnskole og videregående S,201906,-0.6,-2.7,1.6,26,42.0,42.6
+974117703,Nordborg Vgs,201906,-2.7,-4.6,-0.9,48,35.2,37.9
+974546922,Nordkjosbotn videregående skole,201906,-0.7,-2.4,1.0,84,40.7,41.4
+974546957,Nord-Troms videregående skole Avd Nordreisa,201906,-1.7,-3.3,-0.1,154,37.4,39.1
+991575731,Norges Toppidrettsgymnas Tromsø AS,201906,1.8,0.2,3.5,104,48.6,46.8
+974546698,Senja videregående skole Avd Finnfjordbotn,201906,0.8,-0.7,2.4,258,42.4,41.5
+974546809,Sjøvegan videregående skole,201906,-4.3,-6.0,-2.6,81,36.2,40.6
+974056925,Stangnes Rå videregående skole Avd Rå,201906,-6.0,-7.7,-4.2,76,36.9,42.8
+974546760,Stangnes Rå videregående skole Avd Stangnes,201906,-1.0,-2.8,0.8,59,35.9,36.9
+974546868,Tromsdalen videregående skole,201906,0.1,-1.4,1.6,547,42.9,42.8
+971816279,Bybroen videregående skole AS,201906,-0.6,-2.3,1.2,73,33.6,34.2
+984477112,Byåsen videregående skole,201906,-0.8,-2.3,0.7,616,39.6,40.4
+996772772,Charlottenlund videregående skole,201906,-1.7,-3.1,-0.2,667,38.6,40.3
+974557975,Fosen videregående skole,201906,-2.0,-3.6,-0.4,152,37.5,39.5
+974557983,Gauldal videregående skole,201906,-0.3,-2.0,1.3,112,40.0,40.3
+974560771,Grong videregående skole,201906,-1.6,-3.2,0.1,125,42.2,43.7
+974558017,Guri Kunna videregående skole Avd Hitra,201906,-4.3,-6.0,-2.7,101,35.8,40.1
+974557991,Heimdal videregående skole,201906,1.0,-0.5,2.4,582,44.7,43.7
+974560798,Inderøy videregående skole,201906,1.1,-0.4,2.7,173,43.8,42.7
+974560755,Johan Bojer videregående skole Skolested Leksvik,201906,-0.6,-2.4,1.3,49,40.4,41.0
+974558025,Johan Bojer videregående skole Skolested Rissa,201906,0.2,-1.6,2.0,57,41.4,41.2
+974149699,Kristen videregående skole Trøndelag,201906,-0.4,-1.9,1.0,430,44.3,44.8
+874558052,Kyrksæterøra videregående skole,201906,-2.6,-4.5,-0.7,46,38.9,41.6
+974560704,Levanger videregående skole,201906,0.5,-1.0,2.0,398,41.1,40.6
+974558378,Malvik videregående skole,201906,0.5,-1.0,2.0,262,41.5,40.9
+874558362,Melhus videregående skole,201906,-0.8,-2.4,0.7,237,40.3,41.2
+974560763,Meråker videregående skole,201906,0.9,-0.6,2.5,172,39.7,38.8
+974560712,Olav Duun videregående skole,201906,-0.3,-1.7,1.2,460,39.8,40.0
+974560720,Ole Vig videregående skole,201906,-1.4,-2.9,0.1,518,39.8,41.2
+974558041,Oppdal videregående skole,201906,-1.3,-2.8,0.3,187,38.6,39.9
+974557967,Orkdal vidaregåande skole,201906,0.0,-1.5,1.5,272,39.8,39.8
+974558130,Røros videregående skole,201906,2.5,0.8,4.2,86,42.5,40.0
+974558068,Selbu videregående skole,201906,3.1,1.3,4.8,64,45.0,41.9
+974558076,Skjetlein videregående skole,201906,0.3,-1.6,2.1,52,33.1,32.9
+974560690,Steinkjer videregående skole,201906,-1.0,-2.5,0.5,507,39.8,40.8
+996772810,Strinda videregående skole,201906,-0.5,-2.0,1.0,621,40.9,41.4
+995415372,Thora Storm videregående skole,201906,0.7,-0.8,2.2,511,47.2,46.6
+974558386,Tiller videregående skole,201906,0.4,-1.1,1.9,273,36.1,35.7
+974557908,Trondheim katedralskole,201906,0.4,-1.0,1.9,478,45.1,44.7
+974560747,Verdal videregående skole,201906,1.6,0.0,3.1,210,41.9,40.3
+974560739,Ytre Namdal videregående skole,201906,-1.7,-3.4,-0.1,114,39.2,41.0
+974558033,Åfjord videregående skole,201906,-2.0,-3.8,-0.2,55,38.3,40.3
+982759846,Akademiet Kristiansand AS,201906,-1.6,-3.4,0.2,61,35.1,36.7
+874595012,Eilert Sundt videregående skole Studiested Farsund,201906,-0.1,-1.6,1.4,285,40.7,40.8
+974595141,Flekkefjord videregående skole Studiested Flekkefjord,201906,-0.3,-1.8,1.2,309,39.4,39.7
+994557416,Kristen Vgs Vennesla AS,201906,0.5,-1.2,2.2,80,39.9,39.4
+974594994,Kristiansand katedralskole Gimle,201906,0.2,-1.2,1.7,1071,43.3,43.1
+974595117,Kvadraturen videregående skole,201906,0.1,-1.5,1.6,184,36.4,36.3
+973149776,Kvs-Lyngdal AS,201906,1.2,-0.4,2.8,171,44.8,43.6
+974595125,Mandal videregående skole,201906,-0.3,-1.8,1.2,401,40.9,41.2
+974595060,Sirdal videregående skole,201906,2.7,0.8,4.5,50,41.4,38.7
+874595152,Tangen videregående skole,201906,-0.3,-1.8,1.2,569,38.0,38.3
+974595044,Vennesla videregående skole,201906,-1.6,-3.2,-0.1,233,38.4,40.0
+974595001,Vågsbygd videregående skole,201906,0.7,-0.8,2.1,608,45.4,44.7
+974575086,Færder videregående skole,201906,-0.2,-1.8,1.4,131,38.9,39.1
+990745277,Gjennestad videregående skole,201906,2.7,0.9,4.5,59,40.5,37.8
+974574993,Greveskogen videregående skole,201906,0.4,-1.1,1.9,675,42.8,42.4
+874575062,Holmestrand videregående skole,201906,0.0,-1.5,1.6,153,38.2,38.2
+923261354,Horten videregående skole,201906,0.2,-1.2,1.7,572,40.8,40.5
+974575051,Melsom videregående skole,201906,-5.1,-6.7,-3.5,111,32.7,37.8
+974575000,Nøtterøy videregående skole,201906,1.4,-0.1,2.9,344,44.2,42.8
+874575232,Re videregående skole,201906,0.6,-0.9,2.1,492,42.5,41.9
+974575116,Sande videregående skole,201906,0.8,-0.7,2.3,287,41.9,41.1
+974575019,Sandefjord videregående skole,201906,-0.2,-1.7,1.2,1057,42.1,42.3
+974575027,Thor Heyerdahl videregående skole,201906,0.1,-1.4,1.6,858,42.0,41.9
+995354071,Wang Tønsberg AS,201906,0.2,-1.3,1.8,196,44.7,44.5
+988519480,Akademiet Fredrikstad AS Privat videregående skole,201906,-0.2,-2.0,1.5,71,36.7,36.9
+974544504,Askim videregående skole,201906,-1.3,-2.8,0.2,574,39.8,41.1
+874544442,Borg videregående skole,201906,-2.2,-4.4,-0.1,25,31.2,33.4
+974544466,Frederik Ii videregående skole,201906,-1.3,-2.7,0.2,654,39.5,40.7
+974544482,Glemmen videregående skole,201906,-0.9,-2.4,0.6,345,39.5,40.4
+974544490,Greåker videregående skole,201906,-0.1,-1.6,1.4,619,42.3,42.4
+974544563,Halden videregående skole,201906,-1.1,-2.6,0.4,550,39.6,40.8
+913279727,Hans Nielsen Hauge videregående skole,201906,-2.4,-4.0,-0.8,165,40.8,43.2
+974544520,Kalnes videregående skole,201906,-3.3,-5.0,-1.7,91,34.2,37.5
+974544539,Kirkeparken videregående skole,201906,0.4,-1.1,1.9,735,42.7,42.3
+974544547,Malakoff videregående skole,201906,-0.2,-1.7,1.2,430,38.9,39.1
+974544512,Mysen videregående skole,201906,0.0,-1.4,1.5,425,41.8,41.7
+874544582,St. Olav videregående skole,201906,1.2,-0.3,2.7,642,44.4,43.1
+974117290,Tomb videregående skole,201906,-0.3,-2.2,1.6,43,40.2,40.5
+986779795,Wang Fredrikstad AS,201906,0.9,-0.7,2.4,179,45.1,44.2

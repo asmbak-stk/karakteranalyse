@@ -1,0 +1,15 @@
+_site/
+.quarto/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+
+# Arbeidsnotater, tidligere versjoner og kronikk som holdes tilbake
+docs/
+arkiv/
+analyse/4_analyseskript.py
+kronikk.qmd
+
+/.quarto/
+**/*.quarto_ipynb

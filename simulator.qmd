@@ -1,0 +1,16 @@
+---
+title: "Interaktiv simulator: Flaks i vitnemålet"
+page-layout: full
+toc: false
+---
+
+Test selv hvordan underliggende nivå, fagprofil og vurderingsstøy påvirker sjansen for å komme inn på medisin ved NTNU (20 000 simuleringer per oppsett). [Åpne simulatoren i egen fane](modell/2_dashbord.html){target="_blank"}.
+
+```{=html}
+<iframe
+  src="modell/2_dashbord.html"
+  title="Flaks i vitnemålet – interaktiv simulator"
+  style="width: 100%; min-height: 2400px; border: 1px solid #e2e0d9; border-radius: 12px; background: #f4f3ef;"
+  loading="lazy">
+</iframe>
+```
