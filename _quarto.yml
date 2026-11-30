@@ -43,6 +43,7 @@ website:
 format:
   html:
     theme: cosmo
+    css: styles.css
     toc: true
     toc-title: "Innhold"
     code-fold: true

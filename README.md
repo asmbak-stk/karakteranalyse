@@ -1,5 +1,7 @@
 # Blant de beste avgjør flaksen
 
+> **NB:** Dette er et uavhengig, åpent analyseprosjekt. Datagrunnlag, modellvalg og konklusjoner ligger åpent for innsyn, etterprøving og kritikk – innspill og feilmeldinger tas gjerne imot via Issues.
+
 Undersøkelse av karakterstøy, standpunktpraksis og opptak til prestisjestudier (eksempel: medisin ved NTNU), bygget med [Quarto](https://quarto.org) og publisert på [asmbak-stk.github.io/karakteranalyse](https://asmbak-stk.github.io/karakteranalyse/):
 
 1. **Kortversjon (TL;DR):** `index.qmd`
