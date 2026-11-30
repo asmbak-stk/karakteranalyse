@@ -80,8 +80,8 @@ h3 {
   margin-top: 1.7rem;
 }
 
-/* Lesbar spaltebredde */
-main.content {
+/* Lesbar spaltebredde på tekstsider (beholder full bredde på simulatoren) */
+main.content:not(.column-page) {
   max-width: 72ch;
 }
 
