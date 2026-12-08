@@ -43,6 +43,44 @@
       "skolefelles_korr": 0.065,
       "fagspesifikk_sd_persistent": 0.22
     },
+    "realfagsskoler_studieforberedende_2023_2026": {
+      "rader": 8841,
+      "skoler": 280,
+      "fag": 25,
+      "aar": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "sd_r_totalt": 0.493,
+      "skole_x_fag_cov": 0.0754,
+      "skole_x_fag_sd_persistent": 0.275,
+      "skole_x_fag_korr_snitt": 0.342,
+      "skolefelles_cov": 0.0176,
+      "skolefelles_sd_persistent": 0.133,
+      "skolefelles_korr": 0.074,
+      "fagspesifikk_sd_persistent": 0.241
+    },
+    "store_grupper_ex_n30_2023_2026": {
+      "rader": 3790,
+      "skoler": 300,
+      "fag": 38,
+      "aar": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "sd_r_totalt": 0.358,
+      "skole_x_fag_cov": 0.0381,
+      "skole_x_fag_sd_persistent": 0.195,
+      "skole_x_fag_korr_snitt": 0.334,
+      "skolefelles_cov": 0.0163,
+      "skolefelles_sd_persistent": 0.128,
+      "skolefelles_korr": 0.124,
+      "fagspesifikk_sd_persistent": 0.148
+    },
     "skole_persistens_per_avstand_aar": {
       "1": {
         "korr": 0.59,
@@ -126,13 +164,15 @@
     },
     "skole_x_fag_persistent_sd_pp": 3.2,
     "skole_x_fag_korr": 0.27,
-    "norsk_NOR1267_korr_snitt": 0.08
+    "norsk_NOR1267_korr_snitt": 0.08,
+    "realfag_korr_snitt": 0.44,
+    "realfag_persistent_sd_pp": 5.9
   },
   "muntlig": {
     "samlet_mu_minus_sp_2023_2026": -0.001,
     "mu_minus_sp_skole_x_fag_persistent_sd": 0.16,
     "mu_minus_sp_skole_x_fag_korr": 0.2,
-    "skole_aar_n": 2094,
+    "skole_aar_n": 2091,
     "korr_sp_mu": 0.59,
     "korr_ex_mu": 0.52,
     "regresjon_samme_aar": {
@@ -142,7 +182,16 @@
     "regresjon_kryss_aar": {
       "beta_sp": 0.47,
       "beta_ex": 0.19
-    }
+    },
+    "regresjon_uten_fagoverlapp_ols": {
+      "beta_sp": 0.39,
+      "beta_ex": 0.3
+    },
+    "regresjon_uten_fagoverlapp_2sls": {
+      "beta_sp": 0.37,
+      "beta_ex": 0.4
+    },
+    "kryss_aar_gap_disattenuert_slope": 0.55
   },
   "skolebidrag": {
     "skole_aar_koblet": 1173,
@@ -155,7 +204,10 @@
     "r_raw_persistent_sd": 0.145,
     "r_adj_korr": 0.55,
     "r_adj_persistent_sd": 0.127,
-    "andel_varig_varians_forklart_av_inntak": 0.23
+    "andel_varig_varians_forklart_av_inntak": 0.23,
+    "froskedam_q1_svakest_inntak_r": 0.093,
+    "froskedam_q4_sterkest_inntak_r": -0.1,
+    "ovre_halvdel_inntak_persistent_sd": 0.137
   },
   "kjonn": {
     "filter_rad_min_200_per_kjonn_per_aar": {
@@ -191,6 +243,10 @@
         "fag": "Engelsk vg1 studieforberedende utdanningsprogram",
         "ex_minus_sp": -0.23
       },
+      "FSP6222": {
+        "fag": "Spansk II",
+        "ex_minus_sp": -0.55
+      },
       "MAT1021": {
         "fag": "Matematikk 1T",
         "ex_minus_sp": -0.57
@@ -207,9 +263,9 @@
         "fag": "Kjemi 2",
         "ex_minus_sp": -0.72
       },
-      "REA3049": {
-        "fag": "Informasjonsteknologi 2",
-        "ex_minus_sp": -1.11
+      "REA3039": {
+        "fag": "Fysikk 2",
+        "ex_minus_sp": -0.65
       }
     }
   },

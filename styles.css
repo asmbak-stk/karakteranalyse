@@ -1,104 +1,115 @@
-/* Redaksjonell tidsskrift-typografi: Source Serif 4 + Inter + IBM Plex Mono */
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap');
-
+/* Nøktern, akademisk arbeidsnotat-stil */
 :root {
-  --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
-  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-  --paper: #FCFBF8;
-  --ink: #1C1B18;
-  --ink-soft: #4A4842;
-  --accent: #1E3A5F;
-  --rule: #E4E0D8;
+  --bg: #FFFFFF;
+  --ink: #1A1A1A;
+  --ink-soft: #525252;
+  --accent: #1D4ED8;
+  --rule: #E5E5E5;
+  --tint: #F8F8F8;
 }
 
 body {
-  background-color: var(--paper);
+  background-color: var(--bg);
   color: var(--ink);
-  font-family: var(--font-serif);
-  font-size: 1.08rem;
-  line-height: 1.72;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.05rem;
+  line-height: 1.7;
   -webkit-font-smoothing: antialiased;
 }
 
-/* Navigasjon og UI i ren Inter */
+/* Lys, diskré toppmeny */
 .navbar {
-  background-color: #141820 !important;
-  border-bottom: 1px solid #262C38;
-  font-family: var(--font-sans);
-  padding-top: 0.65rem;
-  padding-bottom: 0.65rem;
+  background-color: #FFFFFF !important;
+  border-bottom: 1px solid var(--rule);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
 }
 
-.navbar-brand, .navbar-title {
-  font-family: var(--font-serif);
+.navbar-brand,
+.navbar-title,
+.navbar .nav-link,
+.navbar .bi {
+  color: var(--ink) !important;
+}
+
+.navbar-brand,
+.navbar-title {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   font-weight: 600;
-  letter-spacing: -0.015em;
-  font-size: 1.08rem;
+  font-size: 1rem;
+  letter-spacing: -0.01em;
 }
 
 .navbar .nav-link {
-  font-family: var(--font-sans);
   font-size: 0.9rem;
-  font-weight: 500;
-  letter-spacing: 0.01em;
+  font-weight: 400;
+  color: var(--ink-soft) !important;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: var(--ink) !important;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
 }
 
 /* Overskrifter */
 h1, .title, h2, h3, h4 {
-  font-family: var(--font-serif);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   color: var(--ink);
-  letter-spacing: -0.02em;
+  letter-spacing: -0.015em;
 }
 
 h1.title {
-  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-size: clamp(1.85rem, 3.5vw, 2.4rem);
   font-weight: 700;
-  line-height: 1.12;
-  margin-bottom: 0.45rem;
+  line-height: 1.18;
+  margin-bottom: 0.4rem;
 }
 
 .subtitle.lead {
-  font-family: var(--font-serif);
-  font-style: italic;
+  font-family: Georgia, "Times New Roman", serif;
   color: var(--ink-soft);
-  font-size: 1.2rem;
+  font-size: 1.12rem;
   line-height: 1.5;
 }
 
 h2 {
-  font-size: 1.55rem;
+  font-size: 1.35rem;
   font-weight: 600;
-  margin-top: 2.4rem;
-  padding-bottom: 0.35rem;
+  margin-top: 2.2rem;
+  padding-bottom: 0.3rem;
   border-bottom: 1px solid var(--rule);
 }
 
 h3 {
-  font-size: 1.22rem;
+  font-size: 1.12rem;
   font-weight: 600;
-  margin-top: 1.7rem;
+  margin-top: 1.6rem;
 }
 
 /* Lesbar spaltebredde på tekstsider (beholder full bredde på simulatoren) */
 main.content:not(.column-page) {
-  max-width: 72ch;
+  max-width: 70ch;
 }
 
 /* Lenker */
 main a {
   color: var(--accent);
-  text-decoration-color: rgba(30, 58, 95, 0.35);
-  text-underline-offset: 3px;
+  text-decoration-color: rgba(29, 78, 216, 0.35);
+  text-underline-offset: 2px;
 }
 main a:hover {
-  color: #0F233F;
+  color: #1E40AF;
   text-decoration-color: currentColor;
 }
 
-/* Tabeller, TOC, metadata, callouts i skarp Inter */
+/* Tabeller, TOC, metadata, callouts i ren sans-serif */
 #TOC, .sidebar, .quarto-title-meta, .nav-footer, table, .callout {
-  font-family: var(--font-sans);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 
 #TOC {
@@ -106,48 +117,46 @@ main a:hover {
 }
 
 table {
-  font-size: 0.93rem;
+  font-size: 0.92rem;
   font-variant-numeric: tabular-nums;
   border-color: var(--rule);
 }
 
 table thead th {
   font-weight: 600;
-  border-bottom: 2px solid #CFC9BD;
-  background-color: #F4F1EA;
+  border-bottom: 2px solid #D4D4D4;
+  background-color: var(--tint);
 }
 
 blockquote {
-  border-left: 3px solid var(--accent);
+  border-left: 3px solid #D4D4D4;
   color: var(--ink-soft);
-  background: #F5F2EB;
-  padding: 0.9rem 1.2rem;
-  border-radius: 0 6px 6px 0;
-  font-size: 1.02rem;
+  background: transparent;
+  padding: 0.2rem 0 0.2rem 1.1rem;
+  font-size: 1rem;
 }
 
 .callout {
-  background-color: #F5F2EB;
+  background-color: var(--tint);
   border-color: var(--rule);
-  font-size: 0.94rem;
+  font-size: 0.92rem;
 }
 
-/* Kode og monospaced tall */
 code, pre {
-  font-family: var(--font-mono);
-  font-size: 0.88em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.87em;
 }
 
 code:not(pre code) {
-  background-color: #EFECE4;
-  color: #262420;
-  padding: 0.12em 0.35em;
-  border-radius: 4px;
+  background-color: #F3F4F6;
+  color: var(--ink);
+  padding: 0.1em 0.3em;
+  border-radius: 3px;
 }
 
 .nav-footer {
-  background-color: #F4F1EA;
+  background-color: #FFFFFF;
   border-top: 1px solid var(--rule);
   color: var(--ink-soft);
-  font-size: 0.86rem;
+  font-size: 0.85rem;
 }

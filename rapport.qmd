@@ -32,7 +32,7 @@ I simuleringen ([kjørbar her](simulator.qmd), kildekode i `modell/3_modell_sim.
 
 Alle poengtall i simuleringen gjelder **kvoten for førstegangsvitnemål** under dagens regler (snitt × 10 + 4 realfagspoeng for studiespesialisering med R1, R2, Fysikk 1 og 2, Kjemi 1 og 2; 18 standpunktkarakterer inkludert kroppsøving + 5–6 eksamener). Fra opptaket i 2028 halveres realfagspoengene, slik at grensene trolig faller med rundt to poeng – mens karaktersnittet som kreves, og dermed effekten av flaks, endres lite. Opptaksgrensen trekkes likt blant NTNU medisin Trondheim 2020–2025: 62,0 · 62,0 · 62,5 · 61,9 · 61,6 · 61,0.
 
-## 3. Helt i toppen blir det nesten myntkast
+## 3. Helt i toppen blir det nesten kron og mynt
 
 Ta en helt jevn elev med underliggende nivå 5,9 (kompetanse på karakterskalaen før avrunding og støy). Uten noen tilfeldigheter, og med et fast, typisk eksamenstrekk, får eleven 6 i samtlige 18 standpunktfag, et samlet snitt på **5,91** og **63,1 skolepoeng** – over inntaksgrensen til NTNU medisin hvert eneste år i perioden. Med realistisk vurderingsstøy kommer den samme eleven likevel inn i bare rundt halvparten (**52 %**) av simuleringene.
 
@@ -62,31 +62,42 @@ Skriftlig eksamen har veldokumentert sensorstøy: i norsk hovedmål gir de to se
 Likevel dominerer standpunktvurderingen. Rundt tre av fire karakterer på vitnemålet settes av elevens egne lærere. Egen analyse av Udirs åpne skolenivådata for 380 videregående skoler over fire skoleår (2022–23 til 2025–26, 14 021 skole–fag–år-observasjoner) viser varige forskjeller i avviket mellom standpunkt og skriftlig eksamen relativt til landssnittet:
 
 - **Fagmiljø betyr mer enn skole som helhet:** Den varige `skole × fag`-komponenten har standardavvik **0,27** (korrelasjon 0,33 mellom år), hvorav **0,23** er fagspesifikt og **0,13** er felles på tvers av ulike fag i ulike år på samme skole. Skolefelles komponent samsvarer godt med SSBs tall fra ungdomsskolen (Galloway mfl., 2011). Over et 9-årsperspektiv (2015–2026) faller korrelasjonen i skolens samlede avvik fra **0,59** (1 års avstand) til **0,30–0,34** (8–11 års avstand).
-- **Skoleeffekten alene gir store utslag i toppen:** For eksempeleleven (nivå 5,9) gir en streng skole (−1,28 SD) rundt **19 %** sjanse for medisin, mot **81 %** på en tilsvarende snill skole (+1,28 SD).
+- **Skoleeffekten alene gir store utslag i toppen:** For eksempeleleven (nivå 5,9) gir en streng skole (−1,28 SD) rundt **19 %** sjanse for medisin, mot **81 %** på en tilsvarende snill skole (+1,28 SD). Justeres skolespredningen ned for elevgrunnlaget (SD = 0,114), er utslaget fortsatt **22 % mot 79 %**, og selv ved et konservativt anslag (SD = 0,08) **31 % mot 73 %**.
 - **Standpunkt veier tyngre enn hele eksamen:** Fordi norske data stopper på skolenivå, er lærerparameteren (SD = 0,30 per fag) kalibrert mot både den norske `skole × fag`-variasjonen (nedre grense, siden skolenivå jevner ut flere lærere) og et fransk eksperiment med 1 644 lærere (Dagorn, Parkes & Prati, 2026). Med dette anslaget gir standpunkt samlet (lærere + skole) et P5–P95-spenn på **2,6 skolepoeng**, mot **1,7–1,8 skolepoeng** for alt rundt eksamen samlet og **0,5 poeng** for eksamenstrekket alene.
-- **Seksere:** For medisinsøkere er andelen seksere avgjørende. Her skjuler Udir tall for små grupper (prikking), og for norsk hovedmål (`NOR1267`) viser tilgjengelige data ingen varig skoleforskjell (korrelasjon 0,08).
-- **Muntlig eksamen:** På landsbasis (2023–26) ligger muntlig eksamen omtrent identisk med standpunkt (−0,001), altså rundt en halv karakter høyere enn skriftlig eksamen. Regresjon på skole–år-nivå (n = 2 094) viser at skolens muntlige nivå følger skolens standpunktnivå langt tettere enn skriftlig nivå ($\text{mu} = 0{,}55\cdot\text{sp} + 0{,}22\cdot\text{ex}$ samme år; $0{,}47\cdot\text{sp} + 0{,}19\cdot\text{ex}$ på tvers av år). At egen faglærer er eksaminator er én nærliggende forklaring; ulik vektlegging av muntlig undervisning er en annen.
+- **Seksere:** For medisinsøkere er andelen seksere avgjørende. Her skjuler Udir tall for små grupper (prikking). For norsk hovedmål (`NOR1267`) viser tilgjengelige data ingen varig skoleforskjell (korrelasjon 0,08), mens uprikkede realfag (`REA`/`MAT`) viser tydelig varig `skole × fag`-persistens (korrelasjon **0,44**, varig SD **5,9 prosentpoeng**).
+- **Muntlig eksamen:** På landsbasis (2023–26) ligger muntlig eksamen omtrent identisk med standpunkt (−0,001), altså rundt en halv karakter høyere enn skriftlig eksamen. En enkel OLS-regresjon på skole–år-nivå (n = 2 091) gir høyere vekt på standpunkt enn på skriftlig ($\text{mu} = 0{,}55\cdot\text{sp} + 0{,}22\cdot\text{ex}$ samme år; $0{,}47\cdot\text{sp} + 0{,}19\cdot\text{ex}$ på tvers av år), men deler av forskjellen skyldes fagoverlapp og større målefeil i skriftlig eksamen. Når vi bruker standpunkt kun fra skriftlige fag og korrigerer for målefeil med instrumentvariabel (2SLS på forrige år), lander muntlig omtrent midt imellom ($\text{mu} = 0{,}37\cdot\text{sp} + 0{,}40\cdot\text{ex}$), og en ren kryss-år-test viser at rundt halvparten (disattenuert stigningstall **0,55**) av skolens varige standpunktavvik går igjen i muntlig eksamen året etter. At egen faglærer er eksaminator er én nærliggende forklaring; ulik vektlegging av muntlig undervisning er en annen.
 - **Kjønn:** I **38 av 41** fag med minst 200 eksamenselever per kjønn per år (2023–26) er forskjellen mellom standpunkt og skriftlig eksamen større for jenter enn for gutter, i snitt med **0,12 karakterpoeng** (≈ 1 skolepoeng for en gjennomsnittselev, ≈ 0,5 nær toppen). I Kjemi 2 ligger gutter 0,1–0,2 karakterpoeng over jenter på eksamen, mens standpunktsnittet er omtrent likt. Tallene viser at standpunkt og eksamen rangerer kjønnene ulikt, ikke hvilken målestokk som er riktigst.
 
-## 5. Metode, begrensninger og hva tallene ikke sier
+## 5. Metode, robusthet og hva tallene ikke sier
 
-Full teknisk spesifikasjon og kjørbare skript ligger på [Metode & data](metode.qmd). Seks viktige begrensninger må leses sammen med resultatene:
+Full teknisk spesifikasjon og kjørbare skript ligger på [Metode & data](metode.qmd).
 
-1. **Lærerparameteren er lånt:** Norske data har ikke lærernivå; SD = 0,30 bygger på Dagorn mfl. (2026) støttet av norsk `skole × fag`-variasjon. Følsomhetstest: halveres både lærer- og skoleeffektene, slår nivå 5,8 fortsatt nivå 6,0 i **12 %** av simuleringene.
+**Robusthets- og likevektssjekker:** Hovedfunnene er stresstestet mot de viktigste metodiske innvendingene (alle tall reproduseres i `analyse/reproduser_analyser.py` og `modell/reproduser_simulering.js`):
+
+- **Utvalg (realfagsskoler og store grupper):** Begrenses Udir-utvalget til de **280 skolene** som faktisk tilbyr R2, Kjemi 2 eller Fysikk 2 og kun studieforberedende fag (8 841 rader), er varig skolefelles SD **0,133** (identisk med hele utvalget) og `skole × fag` **0,275**. På store eksamensgrupper ($\ge 30$ elever) faller `skole × fag` til **0,195** mens skolefelles SD holder seg på **0,128** – som forventet når flere lærere i samme fag delvis jevner hverandre ut.
+- **«Froskedam»-effekt i elevgrunnlaget:** Koblingen mot Udirs skolebidragsdata (2016–2019) viser en tydelig referansegruppeeffekt: skoler i sterkeste inntakskvartil setter i snitt **0,19 karakterpoeng strengere** standpunkt relativt til eksamen enn skoler i svakeste kvartil ($r = -0{,}100$ mot $+0{,}093$). Likevel er den varige skolespredningen innenfor øvre halvdel av inntaksskoler fortsatt **0,137**.
+- **Generell likevekt (hele søkerkullet):** Enkelt-elevsimuleringen holder poenggrensen fast. Simuleres i stedet **500 hele søkerkull à 634 søkere** som konkurrerer om **158 plasser** under støy, byttes **20,8 %** av den «sanne topp 158» ut på grunn av tilfeldigheter (**18,9 %** med inntaksjusterte parametere: lærer SD 0,23, skole SD 0,114). For grenseelever nær sann plass 158 gir streng skole ($<-1$ SD) rundt **6 %** opptakssjanse mot **85–86 %** på snill skole ($>+1$ SD).
+
+Seks viktige begrensninger må likevel leses sammen med resultatene:
+
+1. **Lærerparameteren er lånt:** Norske data har ikke lærernivå; SD = 0,30 bygger på Dagorn mfl. (2026) støttet av norsk `skole × fag`-variasjon. Følsomhetstest: halveres både lærer- og skoleeffektene, slår nivå 5,8 fortsatt nivå 6,0 i **12 %** av simuleringene (settes standpunktstøy helt til null, øker andelen igjen pga. taket på 6, siden begge elevene da får 18 seksere i standpunkt og kun skiller seg på eksamensstøy).
 2. **Årsak til avvik er ikke identifisert:** Stort avvik mellom standpunkt og eksamen kan skyldes raus karaktersetting, svak eksamensforberedelse eller ulike konstrukter. Kobling mot Udirs skolebidrag (2016–2019, 323 skoler) viser at elevgrunnlaget forklarer omtrent **23 %** (knapt en fjerdedel) av den varige skolevariasjonen, og at skoler med stort standpunktoverskudd i snitt har *lavere* skolebidrag ($r = -0{,}49$).
 3. **Utvalgsskjevhet i eksamensdata:** Eksamen gjelder uttrukne elever (ofte 15–30 per skole og fag), mens standpunkt gjelder alle.
-4. **Uavhengige lærere i modellen:** Modellen trekker uavhengig lærer i hvert fag. I virkeligheten har samme lærer ofte eleven i flere fag (f.eks. alle tre norskkarakterene), noe som ville økt lærervariansen.
+4. **Uavhengige lærere i modellen:** Modellen trekker uavhengig lærer i hvert fag. I virkeligheten har samme lærer ofte eleven i flere fag (f.eks. alle tre norskkarakterene, R1/R2, Fysikk 1/2 og Kjemi 1/2), noe som i egen test øker totalt P5–P95-spenn fra 3,0 til 3,4 skolepoeng.
 5. **Ukjent søkerfordeling rundt grensen:** Fordelingen av avviste søkere rett under grensen er ikke offentlig.
 6. **Etikk og enkeltskoler:** På små skoler med én faglærer tilsvarer skolenivået enkeltpersoner. Ingen enkeltskoler navngis i denne analysen.
 
-**Åpenhet om KI-bruk:** Analyseoppsett, Python-/JavaScript-kode, tekstbearbeiding og to runder med kritisk metode- og kildekontroll er gjennomført i samarbeid med språkmodeller (Claude Opus 5.5 og Gemini 4 Neon). Alle tall i dette notatet og på metodesiden er deterministisk reprodusert direkte fra åpne CSV-filer fra Udir og DBH og verifisert mot primærkildene under.
+**Åpenhet om KI-bruk:** Analyseoppsett, Python-/JavaScript-kode og tekstbearbeiding er gjennomført i samarbeid med språkmodeller. Underveis har **Gemini 4 Neon (High/Medium)** og **Claude Code Opus 5.5 (Medium)** blitt kjørt gjentatte ganger *mot hverandre* i flere runder med kritisk metode-, kode- og kildekontroll for å avdekke regnefeil, metodehull og overtolkninger. Slik gjensidig modellkontroll erstatter ikke menneskelig fagfellevurdering, men alle tall i dette notatet og på metodesiden er deterministisk reprodusert direkte fra åpne CSV-filer fra Udir og DBH og verifisert mot primærkildene under.
 
 ## 6. Implikasjoner
 
-Problemet er ikke at vurdering har støy, men at opptakssystemet behandler karakterpoeng som om de måler med millimeterpresisjon (61,9 mot 61,7). To retninger peker seg ut:
+Problemet er ikke at vurdering har støy, men at opptakssystemet behandler karakterpoeng som om de måler med millimeterpresisjon (61,9 mot 61,7). Tre retninger peker seg ut:
 
 - **Jevnere standpunktvurdering** på tvers av lærere og skoler – gjennom kalibrering, fellessensur eller ekstern kvalitetskontroll – treffer der mesteparten av variansen faktisk ligger.
-- **Vektet loddtrekning over en faglig terskel** (slik Nederland har brukt ved medisinopptak) fjerner ikke flaksen, men slutter å omtale tilfeldigheter som fortjeneste.
+- **Ekstern sensur** på flere karakterer (eller større vekt på anonymisert, ekstern vurdering) reduserer betydningen av den enkelte skolens og lærerens lokale målestokk, men har egne kostnader og tar ikke bort sensor- og dagsformstøy.
+- **Vektet loddtrekning over en faglig terskel** (slik Nederland har brukt ved medisinopptak) fjerner ikke flaksen, men kan være redeligere enn å behandle små tilfeldige utslag som dokumentert kompetanseforskjell.
+
+Ingen av alternativene er perfekte, men de er verdt å diskutere.
 
 ## 7. Kilder
 

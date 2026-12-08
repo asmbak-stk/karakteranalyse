@@ -121,11 +121,11 @@ details summary{cursor:pointer;color:var(--text-secondary);font-size:13.5px;marg
     <table class="assump">
       <tr><th>Faktor</th><th>Verdi i modellen</th><th>Grunnlag</th></tr>
       <tr><td>Trekk</td><td>Vg1: 20 % trekkes til én eksamen. Vg2: én eksamen. Vg3: norsk hovedmål skriftlig + to skriftlige + én muntlig. Fysikk 1 og Kjemi 1 har bare muntlig(-praktisk) eksamen.</td><td><span class="tag">Regelverk, forenklet</span></td></tr>
-      <tr><td>Eksamen mot standpunkt</td><td>Skriftlig eksamen ligger lavere enn standpunkt, per fag: norsk hovedmål −0,45, sidemål −0,4, engelsk −0,3, spansk −0,55, 1T og R1 −0,6, Kjemi 2 −0,65, Fysikk 2 −0,7, R2 −0,75. Muntlig ligger på ±0.</td><td><span class="tag">Statistikk</span> Udir, landstall 2023–26.</td></tr>
+      <tr><td>Eksamen mot standpunkt</td><td>Skriftlig eksamen ligger lavere enn standpunkt, per fag: norsk hovedmål −0,44, sidemål −0,39, engelsk −0,23, spansk −0,55, 1T −0,57, R1 −0,60, Fysikk 2 −0,65, Kjemi 2 −0,72, R2 −0,75. Muntlig ligger på ±0.</td><td><span class="tag">Statistikk</span> Udir, landstall 2023–26.</td></tr>
       <tr><td>Sensorstøy (SD)</td><td>Norsk og engelsk 0,42, samfunnsfag 0,46, realfag 0,17, muntlig 0,55.</td><td><span class="tag">Kalibrert</span> Björnsson & Skar (2021): de to sensorene ga samme karakter i 42,7 % av besvarelsene i norsk hovedmål, 42,8 % i engelsk, 39,6 % i sosialkunnskap og 72–77 % i Kjemi 2 og R1. Omregnet til SD per sensor og delt på √2 etter fellessensur. Muntlig: 37 lærere som vurderte samme muntlige eksamen på 10. trinn, spriket med SD 0,66–0,88.</td></tr>
       <tr><td>Skolens karakterpraksis (SD)</td><td>0,13, felles for alle fag på skolen</td><td><span class="tag">Udir-data, egen analyse</span> Grunnlaget er 14 021 kombinasjoner av skole, fag og år i videregående (380 skoler, 2022–23 til 2025–26). Når en skole er snillere enn snittet i ett fag ett år, er den det også i andre fag andre år. Den delen tilsvarer SD 0,13 (0,10–0,16 i følsomhetssjekkene). SSBs tall for ungdomsskolen gir ≈ 0,12.</td></tr>
       <tr><td>Lærer, per fag (SD)</td><td>0,30</td><td><span class="tag">Udir-data og forskning</span> Skolens snillhet i et bestemt fag går igjen fra år til år med SD 0,26, og av det er 0,23 spesifikt for faget. Det er et snitt over alle lærerne i faget, så for den enkelte lærer er spredningen større. Et fransk eksperiment gir ≈ 0,3.</td></tr>
-      <tr><td>Muntlig eksamen og skolen</td><td>Muntlig eksamen får 0,6 × skolens karakterpraksis.</td><td><span class="tag">Udir-data, egen analyse</span> Skolenes muntlige eksamensresultater følger skolens standpunktnivå (vekt ≈ 0,6) mye tettere enn skriftlig nivå (≈ 0,1–0,2). Eksaminatoren kommer fra elevens egen skole.</td></tr>
+      <tr><td>Muntlig eksamen og skolen</td><td>Muntlig eksamen får 0,6 × skolens karakterpraksis.</td><td><span class="tag">Udir-data, egen analyse</span> Skolenes muntlige eksamensresultater ligger omtrent midt mellom standpunkt og skriftlig etter kontroll for fagoverlapp og målefeil (2SLS: 0,37 vs. 0,40), og rundt halvparten (disattenuert ≈ 0,55) av skolens varige standpunktavvik går igjen på muntlig året etter. Eksaminatoren kommer fra elevens egen skole.</td></tr>
       <tr><td>Dagsform og oppgavesett (SD)</td><td>0,30 per eksamen og 0,15 per skriftlig fag</td><td><span class="tag">Anslag</span> Årssnittet i norsk hovedmål svinger med ~0,1.</td></tr>
       <tr><td>Poenggrense</td><td>NTNU medisin (Trondheim), førstegangsvitnemål: 62,0 · 62,0 · 62,5 · 61,9 · 61,6 · 61,0 (2020–2025). Hvert år er like sannsynlig.</td><td><span class="tag">Statistikk</span></td></tr>
     </table>
@@ -148,8 +148,8 @@ details summary{cursor:pointer;color:var(--text-secondary);font-size:13.5px;marg
 // ---- Simuleringsmodell: tilfeldigheter i vitnemålet (studiespesialisering, realfag) ----
 const SUBJ = [
   // off = landssnitt skriftlig eksamen minus standpunkt (Udir 2023–26); muntlig ≈ 0
-  {id:'eng', n:'Engelsk', y:1, g:'spraak', f:['s','m'], off:-0.3},
-  {id:'1t',  n:'Matematikk 1T', y:1, g:'real', f:['s','m'], off:-0.6},
+  {id:'eng', n:'Engelsk', y:1, g:'spraak', f:['s','m'], off:-0.23},
+  {id:'1t',  n:'Matematikk 1T', y:1, g:'real', f:['s','m'], off:-0.57},
   {id:'nat', n:'Naturfag', y:1, g:'real', f:['m'], off:0},
   {id:'sam', n:'Samfunnskunnskap', y:1, g:'samf', f:['m'], off:0},
   {id:'geo', n:'Geografi', y:1, g:'samf', f:['m'], off:0},
@@ -157,15 +157,15 @@ const SUBJ = [
   {id:'r1',  n:'Matematikk R1', y:2, g:'real', f:['s','m'], off:-0.6},
   {id:'fy1', n:'Fysikk 1', y:2, g:'real', f:['m'], off:0},
   {id:'ke1', n:'Kjemi 1', y:2, g:'real', f:['m'], off:0},
-  {id:'nhs', n:'Norsk hovedmål', y:3, g:'norsk', f:['s'], off:-0.45},
-  {id:'nsm', n:'Norsk sidemål', y:3, g:'norsk', f:['s'], off:-0.4},
+  {id:'nhs', n:'Norsk hovedmål', y:3, g:'norsk', f:['s'], off:-0.44},
+  {id:'nsm', n:'Norsk sidemål', y:3, g:'norsk', f:['s'], off:-0.39},
   {id:'nmu', n:'Norsk muntlig', y:3, g:'norsk', f:['m'], off:0},
   {id:'his', n:'Historie', y:3, g:'samf', f:['m'], off:0},
   {id:'rle', n:'Religion og etikk', y:3, g:'samf', f:['m'], off:0},
   {id:'kro', n:'Kroppsøving', y:3, g:'kro', f:[], off:0},
   {id:'r2',  n:'Matematikk R2', y:3, g:'real', f:['s','m'], off:-0.75},
-  {id:'ke2', n:'Kjemi 2', y:3, g:'real', f:['s','m'], off:-0.65},
-  {id:'fy2', n:'Fysikk 2', y:3, g:'real', f:['s','m'], off:-0.7},
+  {id:'ke2', n:'Kjemi 2', y:3, g:'real', f:['s','m'], off:-0.72},
+  {id:'fy2', n:'Fysikk 2', y:3, g:'real', f:['s','m'], off:-0.65},
 ];
 const BY = Object.fromEntries(SUBJ.map(s => [s.id, s]));
 // Fast, elevspesifikk variasjon mellom fag (samme i alle simuleringer), så ikke alle fag ligger på samme avrundingsgrense

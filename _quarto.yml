@@ -37,7 +37,7 @@ website:
         href: https://github.com/asmbak-stk/karakteranalyse
         aria-label: GitHub-arkiv
   page-footer:
-    left: "Versjon 1.0 · Tekst: CC BY 4.0 · Kode: MIT"
+    left: "Versjon 0.1 · Tekst: CC BY 4.0 · Kode: MIT"
     right: "Bygget med Quarto · Reproduserbar fra åpne Udir- og DBH-data"
 
 format:

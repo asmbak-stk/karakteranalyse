@@ -1,8 +1,8 @@
 // ---- Simuleringsmodell: tilfeldigheter i vitnemålet (studiespesialisering, realfag) ----
 const SUBJ = [
   // off = landssnitt skriftlig eksamen minus standpunkt (Udir 2023–26); muntlig ≈ 0
-  {id:'eng', n:'Engelsk', y:1, g:'spraak', f:['s','m'], off:-0.3},
-  {id:'1t',  n:'Matematikk 1T', y:1, g:'real', f:['s','m'], off:-0.6},
+  {id:'eng', n:'Engelsk', y:1, g:'spraak', f:['s','m'], off:-0.23},
+  {id:'1t',  n:'Matematikk 1T', y:1, g:'real', f:['s','m'], off:-0.57},
   {id:'nat', n:'Naturfag', y:1, g:'real', f:['m'], off:0},
   {id:'sam', n:'Samfunnskunnskap', y:1, g:'samf', f:['m'], off:0},
   {id:'geo', n:'Geografi', y:1, g:'samf', f:['m'], off:0},
@@ -10,15 +10,15 @@ const SUBJ = [
   {id:'r1',  n:'Matematikk R1', y:2, g:'real', f:['s','m'], off:-0.6},
   {id:'fy1', n:'Fysikk 1', y:2, g:'real', f:['m'], off:0},
   {id:'ke1', n:'Kjemi 1', y:2, g:'real', f:['m'], off:0},
-  {id:'nhs', n:'Norsk hovedmål', y:3, g:'norsk', f:['s'], off:-0.45},
-  {id:'nsm', n:'Norsk sidemål', y:3, g:'norsk', f:['s'], off:-0.4},
+  {id:'nhs', n:'Norsk hovedmål', y:3, g:'norsk', f:['s'], off:-0.44},
+  {id:'nsm', n:'Norsk sidemål', y:3, g:'norsk', f:['s'], off:-0.39},
   {id:'nmu', n:'Norsk muntlig', y:3, g:'norsk', f:['m'], off:0},
   {id:'his', n:'Historie', y:3, g:'samf', f:['m'], off:0},
   {id:'rle', n:'Religion og etikk', y:3, g:'samf', f:['m'], off:0},
   {id:'kro', n:'Kroppsøving', y:3, g:'kro', f:[], off:0},
   {id:'r2',  n:'Matematikk R2', y:3, g:'real', f:['s','m'], off:-0.75},
-  {id:'ke2', n:'Kjemi 2', y:3, g:'real', f:['s','m'], off:-0.65},
-  {id:'fy2', n:'Fysikk 2', y:3, g:'real', f:['s','m'], off:-0.7},
+  {id:'ke2', n:'Kjemi 2', y:3, g:'real', f:['s','m'], off:-0.72},
+  {id:'fy2', n:'Fysikk 2', y:3, g:'real', f:['s','m'], off:-0.65},
 ];
 const BY = Object.fromEntries(SUBJ.map(s => [s.id, s]));
 // Fast, elevspesifikk variasjon mellom fag (samme i alle simuleringer), så ikke alle fag ligger på samme avrundingsgrense

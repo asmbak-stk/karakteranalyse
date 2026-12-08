@@ -178,6 +178,18 @@ def analyze_standpunkt_vs_skriftlig(raw_df: pd.DataFrame) -> tuple[pd.DataFrame,
     res["ny_laereplan_2023_2026"] = decompose(d_ny, "2023-2026 (4 år)")
     res["alle_9_aar_2015_2026"] = decompose(d, "2015-2026 (9 år)")
 
+    # Robusthet: kun realfagsskoler (tilbyr R2/Kjemi 2/Fysikk 2) × studieforberedende fag
+    realfag_skoler = raw_df[(raw_df.y >= 2023) & (raw_df.fagkode.isin(["REA3058", "REA3046", "REA3039"]))].orgnr.unique()
+    studspes_koder = [c for c in d_ny.fagkode.unique() if c.startswith(("NOR126", "ENG1007", "MAT1021", "REA", "FSP", "SAM", "POS", "SOC", "HIS", "REL"))]
+    res["realfagsskoler_studieforberedende_2023_2026"] = decompose(
+        d_ny[d_ny.orgnr.isin(realfag_skoler) & d_ny.fagkode.isin(studspes_koder)],
+        "Realfagsskoler × studieforberedende (2023–26)",
+    )
+    res["store_grupper_ex_n30_2023_2026"] = decompose(
+        d_ny[d_ny.ex_n >= 30],
+        "Store eksamensgrupper ex_n>=30 (2023–26)",
+    )
+
     # Skolenivå persistens etter tidsavstand (alle 9 år)
     d["rw"] = d.r * d.ex_n
     sch_yr = d.groupby(["orgnr", "y"]).agg(rw=("rw", "sum"), w=("ex_n", "sum"), k=("r", "size"))
@@ -238,17 +250,33 @@ def analyze_seksere(d: pd.DataFrame) -> dict:
         if len(x) > 20:
             norsk_corrs.append(float(x[a].corr(x[b])))
 
+    # Spesifikt realfag (REA* + MAT*, lag <= 3)
+    real_corrs, real_covs = [], []
+    dr = d6[d6.fagkode.str.startswith(("REA", "MAT"))]
+    wr = dr.pivot_table(index="key", columns="y", values="r6")
+    for a, b in itertools.combinations(sorted(wr.columns), 2):
+        if b - a > 3:
+            continue
+        x = wr[[a, b]].dropna()
+        if len(x) >= 15:
+            real_corrs.append(float(x[a].corr(x[b])))
+            real_covs.append(float(np.cov(x[a], x[b])[0, 1]))
+
     out = {
         "rader_med_fordeling": int(len(d6)),
         "utvalgte_fag_2023_2026": utvalgte,
         "skole_x_fag_persistent_sd_pp": round(float(np.sqrt(max(np.mean(cv), 0.0))), 1),
         "skole_x_fag_korr": round(float(np.mean(co)), 2),
         "norsk_NOR1267_korr_snitt": round(float(np.mean(norsk_corrs)), 2) if norsk_corrs else None,
+        "realfag_korr_snitt": round(float(np.mean(real_corrs)), 2) if real_corrs else None,
+        "realfag_persistent_sd_pp": round(float(np.sqrt(max(np.mean(real_covs), 0.0))), 1) if real_covs else None,
     }
     print(
         f"  Skole×fag sekser-avvik: persistent SD={out['skole_x_fag_persistent_sd_pp']} pp, "
         f"korr={out['skole_x_fag_korr']}\n"
-        f"  Norsk hovedmål (NOR1267) korr mellom år = {out['norsk_NOR1267_korr_snitt']}"
+        f"  Norsk hovedmål (NOR1267) korr mellom år = {out['norsk_NOR1267_korr_snitt']}\n"
+        f"  Realfag (REA/MAT) korr mellom år = {out['realfag_korr_snitt']} "
+        f"(persistent SD={out['realfag_persistent_sd_pp']} pp)"
     )
     return out
 
@@ -298,16 +326,29 @@ def analyze_muntlig(raw_sp_ex: pd.DataFrame, raw_mu: pd.DataFrame) -> dict:
     sp_comb = sp_comb[sp_comb.sp_n >= 15].copy()
     sp_comb["r"] = weighted_residual(sp_comb, "sp_snitt", "sp_n")
 
+    # Standpunktnivå kun på skriftlige fag (ingen fagoverlapp med muntlig)
+    sp_skrift = raw_sp_ex.dropna(subset=["sp_snitt", "sp_n"]).copy()
+    sp_skrift = sp_skrift[sp_skrift.sp_n >= 15].copy()
+    sp_skrift["r"] = weighted_residual(sp_skrift, "sp_snitt", "sp_n")
+
     def sch_mean(df: pd.DataFrame) -> pd.Series:
         return df.groupby(["orgnr", "y"]).r.mean()
 
     L = pd.concat(
-        [sch_mean(sp_comb).rename("sp"), sch_mean(ex_lvl).rename("ex"), sch_mean(mu_lvl).rename("mu")],
+        [
+            sch_mean(sp_comb).rename("sp"),
+            sch_mean(sp_skrift).rename("sp_skrift"),
+            sch_mean(ex_lvl).rename("ex"),
+            sch_mean(mu_lvl).rename("mu"),
+        ],
         axis=1,
     ).dropna()
 
     X = np.c_[np.ones(len(L)), L.sp, L.ex]
     beta_same = la.lstsq(X, L.mu, rcond=None)[0]
+
+    X_sk = np.c_[np.ones(len(L)), L.sp_skrift, L.ex]
+    beta_same_sk = la.lstsq(X_sk, L.mu, rcond=None)[0]
 
     # Kryss-år: sp/ex år t -> mu år t+1..t+3
     Lr = L.reset_index()
@@ -320,6 +361,21 @@ def analyze_muntlig(raw_sp_ex: pd.DataFrame, raw_mu: pd.DataFrame) -> dict:
             pr.append(la.lstsq(Xz, z.mu_y, rcond=None)[0][1:])
     beta_cross = np.mean(pr, axis=0)
 
+    # 2SLS / IV (korrigerer for målefeil i sp og ex, og uten fagoverlapp med muntlig)
+    z1 = Lr.merge(Lr, on="orgnr")
+    z1 = z1[z1.y_y - z1.y_x == 1]
+    Z_iv = np.c_[np.ones(len(z1)), z1.sp_skrift_x, z1.ex_x]
+    X_iv = np.c_[np.ones(len(z1)), z1.sp_skrift_y, z1.ex_y]
+    beta_iv_sk = la.solve(Z_iv.T @ X_iv, Z_iv.T @ z1.mu_y)
+
+    # Ren kryss-år-test: (sp_skrift - ex)_t -> (mu - ex)_{t+1}, disattenuert for 1-års reliabilitet
+    gap_sp_x = z1.sp_skrift_x - z1.ex_x
+    gap_sp_y = z1.sp_skrift_y - z1.ex_y
+    gap_mu_y = z1.mu_y - z1.ex_y
+    rel_gap = float(gap_sp_x.corr(gap_sp_y))
+    slope_gap = float(np.cov(gap_sp_x, gap_mu_y)[0, 1] / np.var(gap_sp_x))
+    disatt_slope = slope_gap / rel_gap if rel_gap > 0 else None
+
     out = {
         "samlet_mu_minus_sp_2023_2026": round(samlet_diff, 3),
         "mu_minus_sp_skole_x_fag_persistent_sd": round(float(np.sqrt(max(np.mean(cv), 0.0))), 2),
@@ -329,12 +385,17 @@ def analyze_muntlig(raw_sp_ex: pd.DataFrame, raw_mu: pd.DataFrame) -> dict:
         "korr_ex_mu": round(float(L.ex.corr(L.mu)), 2),
         "regresjon_samme_aar": {"beta_sp": round(float(beta_same[1]), 2), "beta_ex": round(float(beta_same[2]), 2)},
         "regresjon_kryss_aar": {"beta_sp": round(float(beta_cross[0]), 2), "beta_ex": round(float(beta_cross[1]), 2)},
+        "regresjon_uten_fagoverlapp_ols": {"beta_sp": round(float(beta_same_sk[1]), 2), "beta_ex": round(float(beta_same_sk[2]), 2)},
+        "regresjon_uten_fagoverlapp_2sls": {"beta_sp": round(float(beta_iv_sk[1]), 2), "beta_ex": round(float(beta_iv_sk[2]), 2)},
+        "kryss_aar_gap_disattenuert_slope": round(float(disatt_slope), 2) if disatt_slope is not None else None,
     }
     print(
         f"  Samlet muntlig − standpunkt (2023–26): {out['samlet_mu_minus_sp_2023_2026']:+.3f}\n"
         f"  Skole-år (n={out['skole_aar_n']}): korr(sp,mu)={out['korr_sp_mu']}, korr(ex,mu)={out['korr_ex_mu']}\n"
-        f"  Samme år: mu = {out['regresjon_samme_aar']['beta_sp']:.2f}*sp + {out['regresjon_samme_aar']['beta_ex']:.2f}*ex\n"
-        f"  Kryss-år: mu = {out['regresjon_kryss_aar']['beta_sp']:.2f}*sp + {out['regresjon_kryss_aar']['beta_ex']:.2f}*ex"
+        f"  Samme år (alle fag OLS): mu = {out['regresjon_samme_aar']['beta_sp']:.2f}*sp + {out['regresjon_samme_aar']['beta_ex']:.2f}*ex\n"
+        f"  Kryss-år (alle fag OLS): mu = {out['regresjon_kryss_aar']['beta_sp']:.2f}*sp + {out['regresjon_kryss_aar']['beta_ex']:.2f}*ex\n"
+        f"  Uten fagoverlapp + 2SLS (målefeilkorrigert): mu = {out['regresjon_uten_fagoverlapp_2sls']['beta_sp']:.2f}*sp + {out['regresjon_uten_fagoverlapp_2sls']['beta_ex']:.2f}*ex\n"
+        f"  Ren kryss-år-test (sp-ex)_t -> (mu-ex)_{{t+1}} disattenuert stigningstall: {out['kryss_aar_gap_disattenuert_slope']:.2f}"
     )
     return out
 
@@ -386,6 +447,15 @@ def analyze_skolebidrag(d: pd.DataFrame) -> dict:
     ra_cor, ra_sd, _ = pers("r_adj")
     var_andel_inntak = 1.0 - (ra_sd**2) / (r_sd**2) if r_sd > 0 else 0.0
 
+    # Froskedam-effekt: snitt avvik i svakeste vs. sterkeste inntakskvartil, samt persistens i øvre halvdel
+    M["forv_q"] = pd.qcut(M.forv, 4, labels=["q1", "q2", "q3", "q4"])
+    q_means = M.groupby("forv_q", observed=True).r.mean()
+    M_hi = M[M.forv >= M.forv.median()]
+    a_hi = M_hi[M_hi.y <= 2017].groupby("orgnr").r.mean()
+    c_hi = M_hi[M_hi.y >= 2018].groupby("orgnr").r.mean()
+    j_hi = pd.concat([a_hi, c_hi], axis=1).dropna()
+    hi_sd = float(np.sqrt(max(np.cov(j_hi.iloc[:, 0], j_hi.iloc[:, 1])[0, 1], 0.0)))
+
     out = {
         "skole_aar_koblet": int(len(M)),
         "skoler": int(M.orgnr.nunique()),
@@ -398,13 +468,18 @@ def analyze_skolebidrag(d: pd.DataFrame) -> dict:
         "r_adj_korr": round(ra_cor, 2),
         "r_adj_persistent_sd": round(ra_sd, 3),
         "andel_varig_varians_forklart_av_inntak": round(float(var_andel_inntak), 2),
+        "froskedam_q1_svakest_inntak_r": round(float(q_means["q1"]), 3),
+        "froskedam_q4_sterkest_inntak_r": round(float(q_means["q4"]), 3),
+        "ovre_halvdel_inntak_persistent_sd": round(hi_sd, 3),
     }
     print(
         f"  Koblet: {out['skole_aar_koblet']} skole-år ({out['skoler']} skoler)\n"
         f"  korr(avvik r, skolebidrag sb) = {out['korr_r_sb']}\n"
         f"  korr(avvik r, forventede poeng) = {out['korr_r_forv']}\n"
         f"  Varig SD før/etter kontroll for elevgrunnlag: {out['r_raw_persistent_sd']:.3f} → {out['r_adj_persistent_sd']:.3f} "
-        f"(inntak forklarer ~{out['andel_varig_varians_forklart_av_inntak']*100:.0f}% av varig varians)"
+        f"(inntak forklarer ~{out['andel_varig_varians_forklart_av_inntak']*100:.0f}% av varig varians)\n"
+        f"  Froskedam (svakeste vs. sterkeste inntakskvartil): {out['froskedam_q1_svakest_inntak_r']:+.3f} vs. {out['froskedam_q4_sterkest_inntak_r']:+.3f} "
+        f"(varig SD i øvre halvdel: {out['ovre_halvdel_inntak_persistent_sd']:.3f})"
     )
     return out
 
@@ -489,7 +564,7 @@ def analyze_kjonn() -> dict:
         }
 
     # Fag-offsets for modellfagene (ex - sp)
-    modellfag = ["NOR1267", "NOR1268", "ENG1007", "FSP6237", "MAT1021", "REA3056", "REA3058", "REA3046", "REA3049"]
+    modellfag = ["NOR1267", "NOR1268", "ENG1007", "FSP6222", "MAT1021", "REA3056", "REA3058", "REA3046", "REA3039"]
     offsets = {}
     for fk in modellfag:
         hit = fag_agg.reset_index()

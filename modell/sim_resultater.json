@@ -10,7 +10,7 @@
     "5.6": 4.8,
     "5.7": 13.9,
     "5.8": 30.2,
-    "5.9": 52.4,
+    "5.9": 52.3,
     "6.0": 73.6,
     "6.1": 88.1,
     "6.2": 95.8
@@ -18,8 +18,28 @@
   "fem_8_slaar_seks_0_pst": 15.1,
   "fem_8_slaar_seks_0_halvert_laerer_skole_pst": 12.1,
   "streng_vs_snill_skole_5_9_pst": {
-    "streng": 18.6,
+    "streng": 18.5,
     "snill": 81
+  },
+  "streng_vs_snill_skole_5_9_inntaksjustert_pst": {
+    "streng": 22.4,
+    "snill": 78.6
+  },
+  "streng_vs_snill_skole_5_9_konservativ_pst": {
+    "streng": 31.2,
+    "snill": 73
+  },
+  "likevekt_634_sokere_158_plasser": {
+    "basis": {
+      "utskifting_sann_topp_158_pst": 20.8,
+      "grenseelev_streng_skole_pst": 5.7,
+      "grenseelev_snill_skole_pst": 85.9
+    },
+    "inntaksjustert": {
+      "utskifting_sann_topp_158_pst": 18.9,
+      "grenseelev_streng_skole_pst": 6.3,
+      "grenseelev_snill_skole_pst": 84.7
+    }
   },
   "gruppert_spenn_p5_p95_poeng": {
     "standpunkt_laerer_og_skole": 2.6,
