@@ -32,7 +32,7 @@ I simuleringen ([kjørbar her](simulator.qmd), kildekode i `modell/3_modell_sim.
 
 Alle poengtall i simuleringen gjelder **kvoten for førstegangsvitnemål** under dagens regler (snitt × 10 + 4 realfagspoeng for studiespesialisering med R1, R2, Fysikk 1 og 2, Kjemi 1 og 2; 18 standpunktkarakterer inkludert kroppsøving + 5–6 eksamener). Fra opptaket i 2028 halveres realfagspoengene, slik at grensene trolig faller med rundt to poeng – mens karaktersnittet som kreves, og dermed effekten av flaks, endres lite. Opptaksgrensen trekkes likt blant NTNU medisin Trondheim 2020–2025: 62,0 · 62,0 · 62,5 · 61,9 · 61,6 · 61,0.
 
-## 3. Helt i toppen blir det nesten myntkast
+## 3. Helt i toppen blir det nesten kron og mynt
 
 Ta en helt jevn elev med underliggende nivå 5,9 (kompetanse på karakterskalaen før avrunding og støy). Uten noen tilfeldigheter, og med et fast, typisk eksamenstrekk, får eleven 6 i samtlige 18 standpunktfag, et samlet snitt på **5,91** og **63,1 skolepoeng** – over inntaksgrensen til NTNU medisin hvert eneste år i perioden. Med realistisk vurderingsstøy kommer den samme eleven likevel inn i bare rundt halvparten (**52 %**) av simuleringene.
 
@@ -87,14 +87,17 @@ Seks viktige begrensninger må likevel leses sammen med resultatene:
 5. **Ukjent søkerfordeling rundt grensen:** Fordelingen av avviste søkere rett under grensen er ikke offentlig.
 6. **Etikk og enkeltskoler:** På små skoler med én faglærer tilsvarer skolenivået enkeltpersoner. Ingen enkeltskoler navngis i denne analysen.
 
-**Åpenhet om KI-bruk:** Analyseoppsett, Python-/JavaScript-kode, tekstbearbeiding og to runder med kritisk metode- og kildekontroll er gjennomført i samarbeid med språkmodeller (Claude Opus 5.5 og Gemini 4 Neon). Alle tall i dette notatet og på metodesiden er deterministisk reprodusert direkte fra åpne CSV-filer fra Udir og DBH og verifisert mot primærkildene under.
+**Åpenhet om KI-bruk:** Analyseoppsett, Python-/JavaScript-kode og tekstbearbeiding er gjennomført i samarbeid med språkmodeller. Underveis har **Gemini 4 Neon (High/Medium)** og **Claude Code Opus 5.5 (Medium)** blitt kjørt gjentatte ganger *mot hverandre* i flere runder med kritisk metode-, kode- og kildekontroll for å avdekke regnefeil, metodehull og overtolkninger. Slik gjensidig modellkontroll erstatter ikke menneskelig fagfellevurdering, men alle tall i dette notatet og på metodesiden er deterministisk reprodusert direkte fra åpne CSV-filer fra Udir og DBH og verifisert mot primærkildene under.
 
 ## 6. Implikasjoner
 
-Problemet er ikke at vurdering har støy, men at opptakssystemet behandler karakterpoeng som om de måler med millimeterpresisjon (61,9 mot 61,7). To retninger peker seg ut:
+Problemet er ikke at vurdering har støy, men at opptakssystemet behandler karakterpoeng som om de måler med millimeterpresisjon (61,9 mot 61,7). Tre retninger peker seg ut:
 
 - **Jevnere standpunktvurdering** på tvers av lærere og skoler – gjennom kalibrering, fellessensur eller ekstern kvalitetskontroll – treffer der mesteparten av variansen faktisk ligger.
-- **Vektet loddtrekning over en faglig terskel** (slik Nederland har brukt ved medisinopptak) fjerner ikke flaksen, men slutter å omtale tilfeldigheter som fortjeneste.
+- **Ekstern sensur** på flere karakterer (eller større vekt på anonymisert, ekstern vurdering) reduserer betydningen av den enkelte skolens og lærerens lokale målestokk, men har egne kostnader og tar ikke bort sensor- og dagsformstøy.
+- **Vektet loddtrekning over en faglig terskel** (slik Nederland har brukt ved medisinopptak) fjerner ikke flaksen, men kan være redeligere enn å behandle små tilfeldige utslag som dokumentert kompetanseforskjell.
+
+Ingen av alternativene er perfekte, men de er verdt å diskutere.
 
 ## 7. Kilder
 
