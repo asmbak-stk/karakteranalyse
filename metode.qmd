@@ -56,15 +56,15 @@ rows = [
     ("Varig skole×fag-komponent (SD)", f"{ny['skole_x_fag_sd_persistent']:.3f} (fagspesifikk {ny['fagspesifikk_sd_persistent']:.3f})"),
     ("Varig skolefelles komponent (SD)", f"{ny['skolefelles_sd_persistent']:.3f}"),
     ("Persistens over tid (1 år → 10 år)", f"{res['standpunkt_vs_skriftlig']['skole_persistens_per_avstand_aar']['1']['korr']:.2f} → {res['standpunkt_vs_skriftlig']['skole_persistens_per_avstand_aar']['10']['korr']:.2f}"),
-    ("Norsk hovedmål seksere (korr mellom år)", f"{res['seksere']['norsk_NOR1267_korr_snitt']:.2f}"),
+    ("Norsk hovedmål / realfag seksere (korr mellom år)", f"NOR1267 {res['seksere']['norsk_NOR1267_korr_snitt']:.2f} · realfag {res['seksere']['realfag_korr_snitt']:.2f} (varig SD {res['seksere']['realfag_persistent_sd_pp']:.1f} pp)"),
     ("Muntlig − standpunkt (2023–26)", f"{mu['samlet_mu_minus_sp_2023_2026']:+.3f}"),
-    ("Muntlig regresjon (samme år)", f"mu = {mu['regresjon_samme_aar']['beta_sp']:.2f}·sp + {mu['regresjon_samme_aar']['beta_ex']:.2f}·ex"),
+    ("Muntlig regresjon (OLS / 2SLS uten fagoverlapp)", f"OLS {mu['regresjon_samme_aar']['beta_sp']:.2f}·sp + {mu['regresjon_samme_aar']['beta_ex']:.2f}·ex · 2SLS {mu['regresjon_uten_fagoverlapp_2sls']['beta_sp']:.2f}·sp + {mu['regresjon_uten_fagoverlapp_2sls']['beta_ex']:.2f}·ex (kryss-år disatt. {mu['kryss_aar_gap_disattenuert_slope']:.2f})"),
     ("Skolebidrag vs. avvik (korrelasjon)", f"{sb['korr_r_sb']:.2f} (inntak forklarer ~{sb['andel_varig_varians_forklart_av_inntak']*100:.0f} % av varig varians)"),
     ("Kjønn: jenter større gap (≥200 per kjønn/år)", f"{kj['jenter_storre_gap']} av {kj['antall_fag']} fag (snitt {kj['snitt_diff_uvektet']:+.3f})"),
     ("DBH NTNU medisin 2025", f"{dbh25['forstevalgsokere']} søkere, {dbh25['mott']} møtt, snitt {dbh25['mott_snittkarakter']:.2f}"),
     ("Simulering 5,9 uten støy", f"snitt {sim['uten_tilfeldigheter_5_9']['snitt']:.2f} ({sim['uten_tilfeldigheter_5_9']['poeng']:.1f} poeng)"),
     ("Simulering 5,9 opptakssjanse", f"{sim['kurve_medisin_pst']['5.9']:.1f} %"),
-    ("Streng vs. snill skole (±1,28 SD)", f"{sim['streng_vs_snill_skole_5_9_pst']['streng']:.1f} % vs. {sim['streng_vs_snill_skole_5_9_pst']['snill']:.1f} %"),
+    ("Streng vs. snill skole (±1,28 SD)", f"{sim['streng_vs_snill_skole_5_9_pst']['streng']:.1f} % vs. {sim['streng_vs_snill_skole_5_9_pst']['snill']:.1f} % (inntaksjustert: {sim['streng_vs_snill_skole_5_9_inntaksjustert_pst']['streng']:.1f} % vs. {sim['streng_vs_snill_skole_5_9_inntaksjustert_pst']['snill']:.1f} %)"),
     ("5,8 slår 6,0 (normal / halvert lærer+skole)", f"{sim['fem_8_slaar_seks_0_pst']:.1f} % / {sim['fem_8_slaar_seks_0_halvert_laerer_skole_pst']:.1f} %"),
     ("Gruppert spenn P5–P95 (standpunkt / eksamen / trekk)", f"{sim['gruppert_spenn_p5_p95_poeng']['standpunkt_laerer_og_skole']:.1f} / {sim['gruppert_spenn_p5_p95_poeng']['eksamen_samlet']:.1f} / {sim['gruppert_spenn_p5_p95_poeng']['trekk_alene']:.1f} poeng"),
 ]
@@ -76,7 +76,7 @@ pd.DataFrame(rows, columns=["Størrelse", "Verdi"])
 
 | Parameter | Verdi | Grunnlag |
 |---|---|---|
-| Skriftlig eksamen − standpunkt | Norsk hovedmål −0,45, sidemål −0,40, engelsk −0,30, spansk −0,55, 1T/R1 −0,60, Kjemi 2 −0,65, Fysikk 2 −0,70, R2 −0,75 | Udir landstall 2023–26 |
+| Skriftlig eksamen − standpunkt | Norsk hovedmål −0,44, sidemål −0,39, engelsk −0,23, spansk −0,55, 1T −0,57, R1 −0,60, Fysikk 2 −0,65, Kjemi 2 −0,72, R2 −0,75 | Udir landstall 2023–26 (`modellfag_offsets_ex_minus_sp`) |
 | Sensorstøy (SD etter fellessensur) | Norsk/engelsk 0,42; samfunnsfag 0,46; realfag 0,17; muntlig 0,55 | Kalibrert fra Björnsson & Skar (2021) og Bueie & Skovholt (2025) |
 | Skole (felles alle fag, SD) | 0,13 (muntlig får i tillegg 0,6 × skole) | Egen Udir-analyse (380 skoler) + Galloway mfl. (2011) |
 | Lærer per fag (SD) | 0,30 | Dagorn, Parkes & Prati (2026) + nedre grense fra norsk `skole × fag` (0,23–0,27) |

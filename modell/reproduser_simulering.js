@@ -58,11 +58,22 @@ function probBeat(sdOverride = {}) {
 const beatNormal = probBeat();
 const beatHalf = probBeat({ laerer: 0.15, skole: 0.065 });
 
-// 4. Streng vs snill skole (±1,28 * 0,13) for nivå 5,9
+// 4. Streng vs snill skole (±1,28 * sd.skole) for nivå 5,9
 const pStreng = baseParams({ fixedSkole: -1.28 * 0.13 });
 const pSnill = baseParams({ fixedSkole: +1.28 * 0.13 });
 const strengPst = +(pInn(simulate(pStreng, N, SEED), pStreng) * 100).toFixed(1);
 const snillPst = +(pInn(simulate(pSnill, N, SEED), pSnill) * 100).toFixed(1);
+
+// 4b. Følsomhet: inntaksjustert (sd.skole=0.114, -23% varians) og konservativ (sd.skole=0.08)
+const pStrengAdj = baseParams({ fixedSkole: -1.28 * 0.114, sd: { ...baseParams().sd, skole: 0.114 } });
+const pSnillAdj = baseParams({ fixedSkole: +1.28 * 0.114, sd: { ...baseParams().sd, skole: 0.114 } });
+const strengAdjPst = +(pInn(simulate(pStrengAdj, N, SEED), pStrengAdj) * 100).toFixed(1);
+const snillAdjPst = +(pInn(simulate(pSnillAdj, N, SEED), pSnillAdj) * 100).toFixed(1);
+
+const pStrengKons = baseParams({ fixedSkole: -1.28 * 0.08, sd: { ...baseParams().sd, skole: 0.08 } });
+const pSnillKons = baseParams({ fixedSkole: +1.28 * 0.08, sd: { ...baseParams().sd, skole: 0.08 } });
+const strengKonsPst = +(pInn(simulate(pStrengKons, N, SEED), pStrengKons) * 100).toFixed(1);
+const snillKonsPst = +(pInn(simulate(pSnillKons, N, SEED), pSnillKons) * 100).toFixed(1);
 
 // 5. Grupperte spenn (P5–P95) ved nivå 5,9
 const onlyStand = simulate(
@@ -89,6 +100,8 @@ const out = {
   fem_8_slaar_seks_0_pst: beatNormal,
   fem_8_slaar_seks_0_halvert_laerer_skole_pst: beatHalf,
   streng_vs_snill_skole_5_9_pst: { streng: strengPst, snill: snillPst },
+  streng_vs_snill_skole_5_9_inntaksjustert_pst: { streng: strengAdjPst, snill: snillAdjPst },
+  streng_vs_snill_skole_5_9_konservativ_pst: { streng: strengKonsPst, snill: snillKonsPst },
   gruppert_spenn_p5_p95_poeng: {
     standpunkt_laerer_og_skole: spanP5P95(onlyStand),
     eksamen_samlet: spanP5P95(onlyExam),

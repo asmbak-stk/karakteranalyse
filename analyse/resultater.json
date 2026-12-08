@@ -126,13 +126,15 @@
     },
     "skole_x_fag_persistent_sd_pp": 3.2,
     "skole_x_fag_korr": 0.27,
-    "norsk_NOR1267_korr_snitt": 0.08
+    "norsk_NOR1267_korr_snitt": 0.08,
+    "realfag_korr_snitt": 0.44,
+    "realfag_persistent_sd_pp": 5.9
   },
   "muntlig": {
     "samlet_mu_minus_sp_2023_2026": -0.001,
     "mu_minus_sp_skole_x_fag_persistent_sd": 0.16,
     "mu_minus_sp_skole_x_fag_korr": 0.2,
-    "skole_aar_n": 2094,
+    "skole_aar_n": 2091,
     "korr_sp_mu": 0.59,
     "korr_ex_mu": 0.52,
     "regresjon_samme_aar": {
@@ -142,7 +144,16 @@
     "regresjon_kryss_aar": {
       "beta_sp": 0.47,
       "beta_ex": 0.19
-    }
+    },
+    "regresjon_uten_fagoverlapp_ols": {
+      "beta_sp": 0.39,
+      "beta_ex": 0.3
+    },
+    "regresjon_uten_fagoverlapp_2sls": {
+      "beta_sp": 0.37,
+      "beta_ex": 0.4
+    },
+    "kryss_aar_gap_disattenuert_slope": 0.55
   },
   "skolebidrag": {
     "skole_aar_koblet": 1173,
@@ -191,6 +202,10 @@
         "fag": "Engelsk vg1 studieforberedende utdanningsprogram",
         "ex_minus_sp": -0.23
       },
+      "FSP6222": {
+        "fag": "Spansk II",
+        "ex_minus_sp": -0.55
+      },
       "MAT1021": {
         "fag": "Matematikk 1T",
         "ex_minus_sp": -0.57
@@ -207,9 +222,9 @@
         "fag": "Kjemi 2",
         "ex_minus_sp": -0.72
       },
-      "REA3049": {
-        "fag": "Informasjonsteknologi 2",
-        "ex_minus_sp": -1.11
+      "REA3039": {
+        "fag": "Fysikk 2",
+        "ex_minus_sp": -0.65
       }
     }
   },
