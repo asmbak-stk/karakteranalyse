@@ -5,8 +5,9 @@ date: 2026-11-28
 ---
 
 ::: {.callout-note appearance="minimal"}
-**Fire innganger til undersøkelsen:**
+**Fem innganger til undersøkelsen:**
 [Kortversjon (denne siden)](index.qmd) ·
+[Forklaringsvideo (2 min)](video.qmd) ·
 [Fullt arbeidsnotat](rapport.qmd) ·
 [Interaktiv simulator](simulator.qmd) ·
 [Metode, tall og reproduserbar kode](metode.qmd)
