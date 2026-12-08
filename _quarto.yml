@@ -5,10 +5,13 @@ project:
     - modell/2_dashbord.html
     - analyse/resultater.json
     - modell/sim_resultater.json
+    - media/blant_de_beste.mp4
+    - media/blant_de_beste_poster.jpg
     - "!arkiv/**"
     - "!docs/**"
   render:
     - index.qmd
+    - video.qmd
     - rapport.qmd
     - simulator.qmd
     - metode.qmd
@@ -26,6 +29,8 @@ website:
     left:
       - text: "Kortversjon"
         href: index.qmd
+      - text: "Video"
+        href: video.qmd
       - text: "Arbeidsnotat"
         href: rapport.qmd
       - text: "Simulator"

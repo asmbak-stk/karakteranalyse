@@ -1,0 +1,52 @@
+---
+title: "Blant de beste avgjør flaksen"
+subtitle: "Forklaringsvideo – hovedpoengene på to minutter"
+toc: false
+---
+
+```{=html}
+<figure class="video-figure">
+  <video
+    id="forklaringsvideo"
+    class="video-player"
+    controls
+    playsinline
+    preload="metadata"
+    poster="media/blant_de_beste_poster.jpg">
+    <source src="media/blant_de_beste.mp4" type="video/mp4">
+    Nettleseren din støtter ikke HTML5-video. Du kan <a href="media/blant_de_beste.mp4" download>laste ned videoen (MP4)</a> i stedet.
+  </video>
+  <figcaption class="video-caption">
+    Varighet: 2 min 10 sek · 1080p · <a href="media/blant_de_beste.mp4" download>Last ned MP4 (19 MB)</a>
+  </figcaption>
+</figure>
+```
+
+## Kapitler
+
+```{=html}
+<ol class="chapter-list">
+  <li><button type="button" class="chapter-link" data-t="0"><span>0:00</span> Medisinopptaket ved NTNU — 634 søkere til 158 plasser</button></li>
+  <li><button type="button" class="chapter-link" data-t="21.7"><span>0:22</span> Tjue tusen forsøk — og taket på seks</button></li>
+  <li><button type="button" class="chapter-link" data-t="56.05"><span>0:56</span> Standpunkt mot eksamen</button></li>
+  <li><button type="button" class="chapter-link" data-t="78.0"><span>1:18</span> 380 skoler i åpne Udir-tall</button></li>
+  <li><button type="button" class="chapter-link" data-t="98.65"><span>1:39</span> Hva er et rettferdig opptakssystem?</button></li>
+</ol>
+<script>
+document.querySelectorAll('.chapter-link').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const v = document.getElementById('forklaringsvideo');
+    if (!v) return;
+    v.currentTime = parseFloat(btn.dataset.t || '0');
+    v.play();
+  });
+});
+</script>
+```
+
+## Videre lesning
+
+- [Kortversjon (TL;DR)](index.qmd) — hovedfunnene i åtte punkter.
+- [Fullt arbeidsnotat](rapport.qmd) — hele analysen med forbehold, tall og drøfting.
+- [Interaktiv simulator](simulator.qmd) — test selv hvordan nivå, fagprofil og vurderingsstøy påvirker sjansen.
+- [Metode & data](metode.qmd) — åpne Udir- og DBH-tall og reproduserbar kode.
