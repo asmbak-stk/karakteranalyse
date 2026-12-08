@@ -29,6 +29,18 @@
     "streng": 31.2,
     "snill": 73
   },
+  "likevekt_634_sokere_158_plasser": {
+    "basis": {
+      "utskifting_sann_topp_158_pst": 20.8,
+      "grenseelev_streng_skole_pst": 5.7,
+      "grenseelev_snill_skole_pst": 85.9
+    },
+    "inntaksjustert": {
+      "utskifting_sann_topp_158_pst": 18.9,
+      "grenseelev_streng_skole_pst": 6.3,
+      "grenseelev_snill_skole_pst": 84.7
+    }
+  },
   "gruppert_spenn_p5_p95_poeng": {
     "standpunkt_laerer_og_skole": 2.6,
     "eksamen_samlet": 1.7,

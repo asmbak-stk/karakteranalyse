@@ -178,6 +178,18 @@ def analyze_standpunkt_vs_skriftlig(raw_df: pd.DataFrame) -> tuple[pd.DataFrame,
     res["ny_laereplan_2023_2026"] = decompose(d_ny, "2023-2026 (4 år)")
     res["alle_9_aar_2015_2026"] = decompose(d, "2015-2026 (9 år)")
 
+    # Robusthet: kun realfagsskoler (tilbyr R2/Kjemi 2/Fysikk 2) × studieforberedende fag
+    realfag_skoler = raw_df[(raw_df.y >= 2023) & (raw_df.fagkode.isin(["REA3058", "REA3046", "REA3039"]))].orgnr.unique()
+    studspes_koder = [c for c in d_ny.fagkode.unique() if c.startswith(("NOR126", "ENG1007", "MAT1021", "REA", "FSP", "SAM", "POS", "SOC", "HIS", "REL"))]
+    res["realfagsskoler_studieforberedende_2023_2026"] = decompose(
+        d_ny[d_ny.orgnr.isin(realfag_skoler) & d_ny.fagkode.isin(studspes_koder)],
+        "Realfagsskoler × studieforberedende (2023–26)",
+    )
+    res["store_grupper_ex_n30_2023_2026"] = decompose(
+        d_ny[d_ny.ex_n >= 30],
+        "Store eksamensgrupper ex_n>=30 (2023–26)",
+    )
+
     # Skolenivå persistens etter tidsavstand (alle 9 år)
     d["rw"] = d.r * d.ex_n
     sch_yr = d.groupby(["orgnr", "y"]).agg(rw=("rw", "sum"), w=("ex_n", "sum"), k=("r", "size"))
@@ -435,6 +447,15 @@ def analyze_skolebidrag(d: pd.DataFrame) -> dict:
     ra_cor, ra_sd, _ = pers("r_adj")
     var_andel_inntak = 1.0 - (ra_sd**2) / (r_sd**2) if r_sd > 0 else 0.0
 
+    # Froskedam-effekt: snitt avvik i svakeste vs. sterkeste inntakskvartil, samt persistens i øvre halvdel
+    M["forv_q"] = pd.qcut(M.forv, 4, labels=["q1", "q2", "q3", "q4"])
+    q_means = M.groupby("forv_q", observed=True).r.mean()
+    M_hi = M[M.forv >= M.forv.median()]
+    a_hi = M_hi[M_hi.y <= 2017].groupby("orgnr").r.mean()
+    c_hi = M_hi[M_hi.y >= 2018].groupby("orgnr").r.mean()
+    j_hi = pd.concat([a_hi, c_hi], axis=1).dropna()
+    hi_sd = float(np.sqrt(max(np.cov(j_hi.iloc[:, 0], j_hi.iloc[:, 1])[0, 1], 0.0)))
+
     out = {
         "skole_aar_koblet": int(len(M)),
         "skoler": int(M.orgnr.nunique()),
@@ -447,13 +468,18 @@ def analyze_skolebidrag(d: pd.DataFrame) -> dict:
         "r_adj_korr": round(ra_cor, 2),
         "r_adj_persistent_sd": round(ra_sd, 3),
         "andel_varig_varians_forklart_av_inntak": round(float(var_andel_inntak), 2),
+        "froskedam_q1_svakest_inntak_r": round(float(q_means["q1"]), 3),
+        "froskedam_q4_sterkest_inntak_r": round(float(q_means["q4"]), 3),
+        "ovre_halvdel_inntak_persistent_sd": round(hi_sd, 3),
     }
     print(
         f"  Koblet: {out['skole_aar_koblet']} skole-år ({out['skoler']} skoler)\n"
         f"  korr(avvik r, skolebidrag sb) = {out['korr_r_sb']}\n"
         f"  korr(avvik r, forventede poeng) = {out['korr_r_forv']}\n"
         f"  Varig SD før/etter kontroll for elevgrunnlag: {out['r_raw_persistent_sd']:.3f} → {out['r_adj_persistent_sd']:.3f} "
-        f"(inntak forklarer ~{out['andel_varig_varians_forklart_av_inntak']*100:.0f}% av varig varians)"
+        f"(inntak forklarer ~{out['andel_varig_varians_forklart_av_inntak']*100:.0f}% av varig varians)\n"
+        f"  Froskedam (svakeste vs. sterkeste inntakskvartil): {out['froskedam_q1_svakest_inntak_r']:+.3f} vs. {out['froskedam_q4_sterkest_inntak_r']:+.3f} "
+        f"(varig SD i øvre halvdel: {out['ovre_halvdel_inntak_persistent_sd']:.3f})"
     )
     return out
 
