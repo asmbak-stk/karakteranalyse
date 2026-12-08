@@ -1,6 +1,6 @@
 ---
 title: "Blant de beste avgjør flaksen"
-subtitle: "Forklaringsvideo – hovedpoengene på to minutter"
+subtitle: "Kort forklaringsvideo (~2 minutter)"
 toc: false
 ---
 
