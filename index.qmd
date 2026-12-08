@@ -7,7 +7,7 @@ date: 2026-11-28
 ::: {.callout-note appearance="minimal"}
 **Fire innganger til undersøkelsen:**
 [Kortversjon (denne siden)](index.qmd) ·
-[Fullt arbeidsnotat (HTML + PDF)](rapport.qmd) ·
+[Fullt arbeidsnotat](rapport.qmd) ·
 [Interaktiv simulator](simulator.qmd) ·
 [Metode, tall og reproduserbar kode](metode.qmd)
 :::
@@ -29,4 +29,4 @@ date: 2026-11-28
 
 | Versjon | Dato | Endring |
 |---|---|---|
-| `v0.1` | 2026-11-28 | Første åpne arbeidsversjon med reproduserbar Python-analyse (`analyse/reproduser_analyser.py`), Node-verifisering av simuleringen, arbeidsnotat (HTML/PDF) og interaktiv simulator. |
+| `v0.1` | 2026-11-28 | Første åpne arbeidsversjon med reproduserbar Python-analyse (`analyse/reproduser_analyser.py`), Node-verifisering av simuleringen, arbeidsnotat og interaktiv simulator. |

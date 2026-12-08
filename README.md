@@ -5,7 +5,7 @@
 Undersøkelse av karakterstøy, standpunktpraksis og opptak til prestisjestudier (eksempel: medisin ved NTNU), bygget med [Quarto](https://quarto.org) og publisert på [asmbak-stk.github.io/karakteranalyse](https://asmbak-stk.github.io/karakteranalyse/):
 
 1. **Kortversjon (TL;DR):** `index.qmd`
-2. **Arbeidsnotat (HTML + PDF):** `rapport.qmd`
+2. **Arbeidsnotat:** `rapport.qmd`
 3. **Interaktiv simulator og reproduserbar metode:** `simulator.qmd`, `metode.qmd`
 
 ## Kjør analysene selv
@@ -17,7 +17,7 @@ uv run analyse/reproduser_analyser.py
 # 2. Reproduser alle Monte Carlo-simuleringer (20 000 kjøringer)
 node modell/reproduser_simulering.js
 
-# 3. Bygg nettside og PDF (krever Quarto)
+# 3. Bygg nettside (krever Quarto; academic-typst-utvidelsen ligger også klar under _extensions/academic/)
 quarto render
 ```
 

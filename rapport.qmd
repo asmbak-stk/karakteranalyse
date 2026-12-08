@@ -19,10 +19,6 @@ code-repo: "https://github.com/asmbak-stk/karakteranalyse"
 format:
   html:
     number-sections: true
-  academic-typst:
-    papersize: a4
-    section-numbering: "1.1"
-    toc: false
 ---
 
 # Problemstilling

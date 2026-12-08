@@ -1,29 +1,30 @@
-/* Nøktern, akademisk arbeidsnotat-stil */
+/* Akademisk arbeidsnotat-stil inspirert av quarto-academic-typst og forklaringsvideoen */
 :root {
-  --bg: #FFFFFF;
-  --ink: #1A1A1A;
-  --ink-soft: #525252;
-  --accent: #1D4ED8;
-  --rule: #E5E5E5;
-  --tint: #F8F8F8;
+  --bg: #FAFAF7;
+  --surface: #F2F2EE;
+  --ink: #18181B;
+  --ink-soft: #52525B;
+  --muted: #71717A;
+  --accent: #1E40AF;
+  --rule: #E0E0DC;
 }
 
 body {
   background-color: var(--bg);
   color: var(--ink);
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 1.05rem;
-  line-height: 1.7;
+  font-family: "Libertinus Serif", "Liberation Serif", Georgia, "Times New Roman", serif;
+  font-size: 1.07rem;
+  line-height: 1.72;
   -webkit-font-smoothing: antialiased;
 }
 
 /* Lys, diskré toppmeny */
 .navbar {
-  background-color: #FFFFFF !important;
+  background-color: var(--bg) !important;
   border-bottom: 1px solid var(--rule);
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  padding-top: 0.6rem;
-  padding-bottom: 0.6rem;
+  font-family: "Libertinus Sans", "Liberation Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  padding-top: 0.65rem;
+  padding-bottom: 0.65rem;
 }
 
 .navbar-brand,
@@ -35,16 +36,15 @@ body {
 
 .navbar-brand,
 .navbar-title {
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   font-weight: 600;
-  font-size: 1rem;
+  font-size: 0.98rem;
   letter-spacing: -0.01em;
 }
 
 .navbar .nav-link {
   font-size: 0.9rem;
   font-weight: 400;
-  color: var(--ink-soft) !important;
+  color: var(--muted) !important;
 }
 
 .navbar .nav-link:hover,
@@ -56,39 +56,73 @@ body {
   filter: invert(1);
 }
 
-/* Overskrifter */
+/* Overskrifter og tittelblokk (academic-typst-hierarki) */
 h1, .title, h2, h3, h4 {
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-family: "Libertinus Sans", "Liberation Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   color: var(--ink);
   letter-spacing: -0.015em;
 }
 
 h1.title {
-  font-size: clamp(1.85rem, 3.5vw, 2.4rem);
-  font-weight: 700;
+  font-size: clamp(1.85rem, 3.6vw, 2.35rem);
+  font-weight: 600;
   line-height: 1.18;
-  margin-bottom: 0.4rem;
+  margin-bottom: 0.35rem;
 }
 
 .subtitle.lead {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Libertinus Serif", "Liberation Serif", Georgia, serif;
+  font-style: italic;
   color: var(--ink-soft);
   font-size: 1.12rem;
-  line-height: 1.5;
+  line-height: 1.48;
 }
 
-h2 {
-  font-size: 1.35rem;
+.quarto-title-meta,
+.abstract,
+.keywords {
+  font-family: "Libertinus Sans", "Liberation Sans", system-ui, -apple-system, sans-serif;
+}
+
+.abstract {
+  background-color: var(--surface);
+  border-left: 3px solid var(--accent);
+  padding: 1rem 1.25rem;
+  margin: 1.4rem 0 1.8rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--ink);
+}
+
+.abstract .block-title {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.35rem;
+}
+
+h1:not(.title) {
+  font-size: 1.42rem;
   font-weight: 600;
-  margin-top: 2.2rem;
+  margin-top: 2.3rem;
   padding-bottom: 0.3rem;
   border-bottom: 1px solid var(--rule);
 }
 
-h3 {
-  font-size: 1.12rem;
+h2 {
+  font-size: 1.25rem;
   font-weight: 600;
-  margin-top: 1.6rem;
+  margin-top: 2rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+h3 {
+  font-size: 1.08rem;
+  font-weight: 600;
+  margin-top: 1.5rem;
 }
 
 /* Lesbar spaltebredde på tekstsider (beholder full bredde på simulatoren) */
@@ -99,17 +133,17 @@ main.content:not(.column-page) {
 /* Lenker */
 main a {
   color: var(--accent);
-  text-decoration-color: rgba(29, 78, 216, 0.35);
+  text-decoration-color: rgba(30, 64, 175, 0.35);
   text-underline-offset: 2px;
 }
 main a:hover {
-  color: #1E40AF;
+  color: #1E3A8A;
   text-decoration-color: currentColor;
 }
 
 /* Tabeller, TOC, metadata, callouts i ren sans-serif */
-#TOC, .sidebar, .quarto-title-meta, .nav-footer, table, .callout {
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+#TOC, .sidebar, .nav-footer, table, .callout {
+  font-family: "Libertinus Sans", "Liberation Sans", system-ui, -apple-system, sans-serif;
 }
 
 #TOC {
@@ -124,12 +158,12 @@ table {
 
 table thead th {
   font-weight: 600;
-  border-bottom: 2px solid #D4D4D4;
-  background-color: var(--tint);
+  border-bottom: 2px solid #CFCFC9;
+  background-color: var(--surface);
 }
 
 blockquote {
-  border-left: 3px solid #D4D4D4;
+  border-left: 3px solid var(--rule);
   color: var(--ink-soft);
   background: transparent;
   padding: 0.2rem 0 0.2rem 1.1rem;
@@ -137,7 +171,7 @@ blockquote {
 }
 
 .callout {
-  background-color: var(--tint);
+  background-color: var(--surface);
   border-color: var(--rule);
   font-size: 0.92rem;
 }
@@ -148,15 +182,15 @@ code, pre {
 }
 
 code:not(pre code) {
-  background-color: #F3F4F6;
+  background-color: var(--surface);
   color: var(--ink);
-  padding: 0.1em 0.3em;
+  padding: 0.1em 0.32em;
   border-radius: 3px;
 }
 
 .nav-footer {
-  background-color: #FFFFFF;
+  background-color: var(--bg);
   border-top: 1px solid var(--rule);
-  color: var(--ink-soft);
+  color: var(--muted);
   font-size: 0.85rem;
 }
