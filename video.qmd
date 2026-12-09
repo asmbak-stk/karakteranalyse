@@ -26,8 +26,8 @@ toc: false
 
 ```{=html}
 <ol class="chapter-list">
-  <li><button type="button" class="chapter-link" data-t="0"><span>0:00</span> Medisinopptaket ved NTNU — 634 søkere til 158 plasser</button></li>
-  <li><button type="button" class="chapter-link" data-t="21.7"><span>0:22</span> Tjue tusen forsøk — og taket på seks</button></li>
+  <li><button type="button" class="chapter-link" data-t="0"><span>0:00</span> Medisinopptaket ved NTNU (634 søkere til 158 plasser)</button></li>
+  <li><button type="button" class="chapter-link" data-t="21.7"><span>0:22</span> Tjue tusen forsøk</button></li>
   <li><button type="button" class="chapter-link" data-t="56.05"><span>0:56</span> Standpunkt mot eksamen</button></li>
   <li><button type="button" class="chapter-link" data-t="78.0"><span>1:18</span> 380 skoler i åpne Udir-tall</button></li>
   <li><button type="button" class="chapter-link" data-t="98.65"><span>1:39</span> Hva er et rettferdig opptakssystem?</button></li>
@@ -46,7 +46,7 @@ document.querySelectorAll('.chapter-link').forEach((btn) => {
 
 ## Videre lesning
 
-- [Kortversjon (TL;DR)](index.qmd) — hovedfunnene i åtte punkter.
-- [Fullt arbeidsnotat](rapport.qmd) — hele analysen med forbehold, tall og drøfting.
-- [Interaktiv simulator](simulator.qmd) — test selv hvordan nivå, fagprofil og vurderingsstøy påvirker sjansen.
-- [Metode & data](metode.qmd) — åpne Udir- og DBH-tall og reproduserbar kode.
+- [Kortversjon (TL;DR)](index.qmd) – hovedfunnene i åtte punkter.
+- [Fullt arbeidsnotat](rapport.qmd) – hele analysen med forbehold, tall og drøfting.
+- [Interaktiv simulator](simulator.qmd) – test selv hvordan nivå, fagprofil og vurderingsstøy påvirker sjansen.
+- [Metode & data](metode.qmd) – åpne Udir- og DBH-tall og reproduserbar kode.
