@@ -8,6 +8,7 @@ __pycache__/
 # Arbeidsnotater, tidligere versjoner og kronikk som holdes tilbake
 docs/
 arkiv/
+utkast/
 analyse/4_analyseskript.py
 kronikk.qmd
 
